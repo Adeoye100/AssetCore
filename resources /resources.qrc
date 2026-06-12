@@ -1,0 +1,36 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/">
+    <!-- Stylesheet -->
+    <file>styles/app.qss</file>
+
+    <!-- Fonts -->
+    <file>fonts/EBGaramond-Regular.ttf</file>
+    <file>fonts/EBGaramond-Medium.ttf</file>
+
+    <!-- Icons (Lucide SVG exports) -->
+    <file>icons/layout-dashboard.svg</file>
+    <file>icons/package.svg</file>
+    <file>icons/tag.svg</file>
+    <file>icons/user-check.svg</file>
+    <file>icons/wrench.svg</file>
+    <file>icons/bar-chart-3.svg</file>
+    <file>icons/settings.svg</file>
+    <file>icons/archive.svg</file>
+    <file>icons/plus.svg</file>
+    <file>icons/pencil.svg</file>
+    <file>icons/eye.svg</file>
+    <file>icons/x.svg</file>
+    <file>icons/download.svg</file>
+    <file>icons/upload.svg</file>
+    <file>icons/check.svg</file>
+    <file>icons/bell.svg</file>
+    <file>icons/search.svg</file>
+
+    <!-- SQL migrations — same file as web backend -->
+    <file alias="migrations/001_init.sql">
+      ../server/src/db/migrations/001_init.sql
+    </file>
+
+  </qresource>
+</RCC>

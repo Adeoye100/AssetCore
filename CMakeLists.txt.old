@@ -1,0 +1,106 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(AssetCore VERSION 1.0.0 LANGUAGES CXX)
+
+# C++ standard
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Qt auto-generation (MANDATORY for Qt apps)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTOUIC ON)
+set(CMAKE_AUTORCC ON)
+
+# Find Qt6 — all the modules you use
+find_package(Qt6 REQUIRED COMPONENTS
+    Core
+    Gui
+    Widgets
+    Sql
+    Charts
+    PrintSupport
+)
+
+# ALL source files — ONLY files that actually exist on disk
+set(SOURCES
+    src/main.cpp
+    src/core/types.cpp
+    src/core/database.cpp
+
+    src/services/assetservice.cpp
+
+    src/models/assettablemodel.cpp
+    src/models/assignmentmodel.cpp
+    src/models/maintenancemodel.cpp
+
+    src/ui/mainwindow.cpp
+    src/ui/sidebar.cpp
+
+    src/ui/dashboard/dashboardpage.cpp
+    src/ui/dashboard/kpicard.cpp
+    src/ui/dashboard/activityfeed.cpp
+
+    src/ui/assets/assetlistpage.cpp
+
+    src/ui/components/toastwidget.cpp
+    src/ui/components/searchbar.cpp
+    src/ui/components/filtercombo.cpp
+)
+
+# ALL header files (AUTOMOC needs to see these)
+set(HEADERS
+    src/core/types.h
+    src/core/database.h
+
+    src/services/assetservice.h
+
+    src/models/assettablemodel.h
+    src/models/assignmentmodel.h
+    src/models/maintenancemodel.h
+
+    src/ui/mainwindow.h
+    src/ui/sidebar.h
+
+    src/ui/dashboard/dashboardpage.h
+    src/ui/dashboard/kpicard.h
+    src/ui/dashboard/activityfeed.h
+
+    src/ui/assets/assetlistpage.h
+
+    src/ui/components/toastwidget.h
+    src/ui/components/searchbar.h
+    src/ui/components/filtercombo.h
+)
+
+# UI files (if any .ui files exist, list them here)
+set(UI_FILES
+    widget.ui
+)
+
+# Resource files
+set(RESOURCES
+    resources/resources.qrc
+)
+
+# Create ONE executable with ONE clear target name
+qt_add_executable(AssetCore
+    ${SOURCES}
+    ${HEADERS}
+    ${UI_FILES}
+    ${RESOURCES}
+)
+
+# Link Qt libraries
+target_link_libraries(AssetCore PRIVATE
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Widgets
+    Qt6::Sql
+    Qt6::Charts
+    Qt6::PrintSupport
+)
+
+# Include directories for header search
+target_include_directories(AssetCore PRIVATE
+    ${CMAKE_SOURCE_DIR}/src
+)

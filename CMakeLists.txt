@@ -1,33 +1,114 @@
-cmake_minimum_required(VERSION 3.19)
-project(AMS LANGUAGES CXX)
+cmake_minimum_required(VERSION 3.16)
 
-find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets)
+project(AssetCore VERSION 1.0.0 LANGUAGES CXX)
 
-qt_standard_project_setup()
+# C++ standard
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-qt_add_executable(AMS
-    WIN32 MACOSX_BUNDLE
-    main.cpp
-    widget.cpp
-    widget.h
+# Qt auto-generation (MANDATORY for Qt apps)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTOUIC ON)
+set(CMAKE_AUTORCC ON)
+
+# Find Qt6 — all the modules you use
+find_package(Qt6 REQUIRED COMPONENTS
+    Core
+    Gui
+    Widgets
+    Sql
+    Charts
+    PrintSupport
+)
+
+# ALL source files — ONLY files that actually exist on disk
+set(SOURCES
+    src/main.cpp
+
+    src/core/database.cpp
+
+    src/services/assetservice.cpp
+
+    src/models/assettablemodel.cpp
+    src/models/assignmentmodel.cpp
+    src/models/maintenancemodel.cpp
+
+    src/ui/mainwindow.cpp
+    src/ui/sidebar.cpp
+
+    src/ui/dashboard/dashboardpage.cpp
+    src/ui/dashboard/kpicard.cpp
+    src/ui/dashboard/activityfeed.cpp
+
+    src/ui/assets/assetlistpage.cpp
+
+    src/ui/components/toastwidget.cpp
+    src/ui/components/searchbar.cpp
+    src/ui/components/filtercombo.cpp
+)
+
+# ALL header files (AUTOMOC needs to see these)
+set(HEADERS
+
+    src/core/database.h
+
+    src/services/assetservice.h
+
+    src/models/assettablemodel.h
+    src/models/assignmentmodel.h
+    src/models/maintenancemodel.h
+
+    src/ui/mainwindow.h
+    src/ui/sidebar.h
+
+    src/ui/dashboard/dashboardpage.h
+    src/ui/dashboard/kpicard.h
+    src/ui/dashboard/activityfeed.h
+
+    src/ui/assets/assetlistpage.h
+
+    src/ui/components/toastwidget.h
+    src/ui/components/searchbar.h
+    src/ui/components/filtercombo.h
+)
+
+# UI files (if any .ui files exist, list them here)
+set(UI_FILES
     widget.ui
 )
 
-target_link_libraries(AMS
-    PRIVATE
-        Qt::Core
-        Qt::Widgets
+# Create ONE executable with ONE clear target name
+qt_add_executable(AssetCore
+    ${SOURCES}
+    ${HEADERS}
+    ${UI_FILES}
+    src/core/AppSettings.cpp
+    src/core/AppSettings.h
+    src/core/Types.h
+    src/services/categoryservice.h src/services/categoryservice.cpp
+    src/services/employeeservice.h src/services/employeeservice.cpp
+    src/services/assignmentservice.h src/services/assignmentservice.cpp
+    src/services/maintenanceservice.h src/services/maintenanceservice.cpp
+    src/services/reportservice.h src/services/reportservice.cpp
+    src/ui/topbar.h src/ui/topbar.cpp
+    src/ui/assets/assetdetailpage.h src/ui/assets/assetdetailpage.cpp
+    src/ui/assets/assetformdialog.h src/ui/assets/assetformdialog.cpp
+    src/ui/assets/statusbadge.h src/ui/assets/statusbadge.cpp
+    "src/ui/assignments /AssignDialog.cpp" "src/ui/assignments /AssignmentPage.cpp" "src/ui/maintenace /MaintenanceLogDialog.cpp" "src/ui/maintenace /MaintenancePage.cpp" "src/ui/reports /ReportsPage.cpp"
+    "src/ui/assignments /AssignDialog.cpp" "src/ui/assignments /AssignmentPage.cpp" "src/ui/maintenace /MaintenanceLogDialog.cpp" "src/ui/maintenace /MaintenancePage.cpp" "src/ui/reports /ReportsPage.cpp"
 )
 
-install(TARGETS AMS
-    BUNDLE  DESTINATION .
-    RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
-    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+# Link Qt libraries
+target_link_libraries(AssetCore PRIVATE
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Widgets
+    Qt6::Sql
+    Qt6::Charts
+    Qt6::PrintSupport
 )
 
-qt_generate_deploy_app_script(
-    TARGET AMS
-    OUTPUT_SCRIPT deploy_script
-    NO_UNSUPPORTED_PLATFORM_ERROR
+# Include directories for header search
+target_include_directories(AssetCore PRIVATE
+    ${CMAKE_SOURCE_DIR}/src
 )
-install(SCRIPT ${deploy_script})

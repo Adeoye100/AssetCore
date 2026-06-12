@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+68f93ff75aea3f7239fbcba2ed008503 AssetCore_autogen/timestamp
+3742e14eac2d148a2095faee0aec0d04 CMakeFiles/AssetCore_autogen
+3742e14eac2d148a2095faee0aec0d04 CMakeFiles/AssetCore_autogen_timestamp_deps

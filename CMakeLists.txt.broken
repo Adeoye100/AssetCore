@@ -1,0 +1,132 @@
+cmake_minimum_required(VERSION 3.24)
+project(AssetCore VERSION 1.0.0 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Qt auto-generation
+set(CMAKE_AUTOMOC ON)
+
+target_sources(AMS
+  PRIVATE
+    src/core/types.h src/core/types.cpp
+    src/core/database.h src/core/database.cpp
+    src/services/assetservice.h src/services/assetservice.cpp
+    src/models/assettablemodel.h src/models/assettablemodel.cpp
+    src/models/assignmentmodel.h src/models/assignmentmodel.cpp
+    src/models/maintenancemodel.h src/models/maintenancemodel.cpp
+    src/ui/sidebar.h src/ui/sidebar.cpp
+    src/ui/mainwindow.h src/ui/mainwindow.cpp
+    src/ui/assets/assetlistpage.h src/ui/assets/assetlistpage.cpp
+    "resources /styles/app.qrc"
+    src/main.cpp
+    resources/resources.qrc
+    src/ui/dashboard/kpicard.h src/ui/dashboard/kpicard.cpp
+    src/ui/dashboard/dashboardpage.h src/ui/dashboard/dashboardpage.cpp
+    src/ui/dashboard/activityfeed.h src/ui/dashboard/activityfeed.cpp
+    src/ui/components/toastwidget.h src/ui/components/toastwidget.cpp
+    src/ui/components/searchbar.h src/ui/components/searchbar.cpp
+    src/ui/components/filtercombo.h src/ui/components/filtercombo.cpp
+)
+set(CMAKE_AUTOUIC ON)
+set(CMAKE_AUTORCC ON)
+
+# Qt6 modules — must all be installed
+find_package(Qt6 REQUIRED COMPONENTS
+    Core Widgets Sql Charts Gui PrintSupport
+)
+
+# Source files
+set(SOURCES
+    src/main.cpp
+    src/core/Database.cpp
+    src/core/AppSettings.cpp
+    src/services/AssetService.cpp
+    src/services/CategoryService.cpp
+    src/services/EmployeeService.cpp
+    src/services/AssignmentService.cpp
+    src/services/MaintenanceService.cpp
+    src/services/ReportService.cpp
+    src/models/AssetTableModel.cpp
+    src/models/AssignmentModel.cpp
+    src/models/MaintenanceModel.cpp
+    src/ui/MainWindow.cpp
+    src/ui/Sidebar.cpp
+    src/ui/TopBar.cpp
+    src/ui/dashboard/DashboardPage.cpp
+    src/ui/dashboard/KpiCard.cpp
+    src/ui/dashboard/ActivityFeed.cpp
+    src/ui/assets/AssetListPage.cpp
+    src/ui/assets/AssetDetailPage.cpp
+    src/ui/assets/AssetFormDialog.cpp
+    src/ui/assets/StatusBadge.cpp
+    src/ui/assignments/AssignmentPage.cpp
+    src/ui/assignments/AssignDialog.cpp
+    src/ui/maintenance/MaintenancePage.cpp
+    src/ui/maintenance/MaintenanceLogDialog.cpp
+    src/ui/reports/ReportsPage.cpp
+    src/ui/components/ToastWidget.cpp
+    src/ui/components/SearchBar.cpp
+)
+
+# Header files (AUTOMOC needs to see them)
+set(HEADERS
+    src/core/Database.h
+    src/core/AppSettings.h
+    src/core/Types.h
+    src/services/AssetService.h
+    src/services/CategoryService.h
+    src/services/EmployeeService.h
+    src/services/AssignmentService.h
+    src/services/MaintenanceService.h
+    src/services/ReportService.h
+    src/models/AssetTableModel.h
+    src/models/AssignmentModel.h
+    src/models/MaintenanceModel.h
+    src/ui/MainWindow.h
+    src/ui/Sidebar.h
+    src/ui/TopBar.h
+    src/ui/dashboard/DashboardPage.h
+    src/ui/dashboard/KpiCard.h
+    src/ui/dashboard/ActivityFeed.h
+    src/ui/assets/AssetListPage.h
+    src/ui/assets/AssetDetailPage.h
+    src/ui/assets/AssetFormDialog.h
+    src/ui/assets/StatusBadge.h
+    src/ui/assignments/AssignmentPage.h
+    src/ui/assignments/AssignDialog.h
+    src/ui/maintenance/MaintenancePage.h
+    src/ui/maintenance/MaintenanceLogDialog.h
+    src/ui/reports/ReportsPage.h
+    src/ui/components/ToastWidget.h
+    src/ui/components/SearchBar.h
+)
+
+# Qt resources
+set(RESOURCES resources/resources.qrc)
+
+qt_add_executable(AssetCore
+    ${SOURCES}
+    ${HEADERS}
+    ${RESOURCES}
+)
+
+# Link Qt modules
+target_link_libraries(AssetCore PRIVATE
+    Qt6::Core
+    Qt6::Widgets
+    Qt6::Sql
+    Qt6::Charts
+    Qt6::Gui
+    Qt6::PrintSupport
+)
+
+# Include paths
+target_include_directories(AssetCore PRIVATE
+    ${CMAKE_SOURCE_DIR}/src
+)
+
+# Copy database to build dir in debug
+if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+    file(MAKE_DIRECTORY ${CMAKE_BINARY_DIR}/data)
+endif()
