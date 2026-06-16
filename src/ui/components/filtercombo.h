@@ -6,7 +6,6 @@
 #include <QStringList>
 
 /**
- * FilterCombo — a styled QComboBox used in filter bars.
  * Wraps the "All X" placeholder logic and branded styling.
  * Reused across AssetListPage, AssignmentPage, ReportsPage.
  *

@@ -1,0 +1,4 @@
+#ifndef ASSIGNDIALOG_H
+#define ASSIGNDIALOG_H
+
+#endif // ASSIGNDIALOG_H

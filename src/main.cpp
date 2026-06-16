@@ -2,8 +2,8 @@
 #include <QFontDatabase>
 #include <QDir>
 #include <QStandardPaths>
-#include "core/Database.h"
-#include "ui/MainWindow.h"
+#include "core/database.h"
+#include "ui/mainwindow.h"
 
 int main(int argc, char* argv[]) {
     QApplication app(argc, argv);
@@ -42,4 +42,3 @@ int main(int argc, char* argv[]) {
     window.show();
     
     return app.exec();
-}

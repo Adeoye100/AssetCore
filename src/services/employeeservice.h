@@ -1,13 +1,13 @@
 #ifndef EMPLOYEESERVICE_H
 #define EMPLOYEESERVICE_H
 
+#include <QSqlQuery>
 #include "../core/Types.h"
 #include <QList>
 #include <QString>
 #include <optional>
 
 /**
- * EmployeeService — CRUD for employees.
  * Mirror of: server/src/routes/employees.ts
  * Soft-delete sets is_active = 0 (mirrors web backend).
  */

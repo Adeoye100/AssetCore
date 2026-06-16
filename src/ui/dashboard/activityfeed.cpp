@@ -1,4 +1,5 @@
-#include "ActivityFeed.h"
+  ✏️   activityfeed.cpp  →  ActivityFeed.h  ➜  activityfeed.h
+#include "activityfeed.h"
 #include <QHBoxLayout>
 #include <QFrame>
 #include <QDateTime>
@@ -124,4 +125,3 @@ QString ActivityFeed::relativeTime(const QString& isoTimestamp)
     if (secs < 86400)          return QString("%1 hr ago").arg(secs / 3600);
     if (secs < 86400 * 7)      return QString("%1 days ago").arg(secs / 86400);
     return dt.toString("d MMM yyyy");
-}

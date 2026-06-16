@@ -1,4 +1,5 @@
-#include "MaintenanceModel.h"
+  ✏️   maintenancemodel.cpp  →  MaintenanceModel.h  ➜  maintenancemodel.h
+#include "maintenancemodel.h"
 #include <QColor>
 #include <QLocale>
 
@@ -81,4 +82,3 @@ QColor MaintenanceModel::statusColor(const QString& status)
     if (status == "in_progress") return QColor("#E8C870");
     if (status == "resolved")    return QColor("#9FE870");
     return QColor("#A8AEA8");
-}

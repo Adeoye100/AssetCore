@@ -1,0 +1,18 @@
+[  0%] Built target AssetCore_autogen_timestamp_deps
+[  2%] Automatic MOC and UIC for target AssetCore
+AutoGen warning: "SRC:/tests/test_AssetService.cpp" is empty.
+
+AutoGen warning: "SRC:/tests/test_Database.cpp" is empty.
+
+AutoMoc: /home/ad/Documents/CPP/QT/AMS/src/ui/mainwindow.h:0:1: note: No relevant classes found. No output generated.
+[  2%] Built target AssetCore_autogen
+[  5%] Building CXX object CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o
+[  8%] Building CXX object CMakeFiles/AssetCore.dir/src/main.cpp.o
+In file included from /home/ad/Documents/CPP/QT/AMS/src/main.cpp:6:
+/home/ad/Documents/CPP/QT/AMS/src/ui/mainwindow.h:10:10: fatal error: maintenance/MaintenancePage.h: No such file or directory
+   10 | #include "maintenance/MaintenancePage.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/AssetCore.dir/build.make:97: CMakeFiles/AssetCore.dir/src/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:86: CMakeFiles/AssetCore.dir/all] Error 2
+gmake: *** [Makefile:91: all] Error 2

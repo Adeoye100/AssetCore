@@ -1,83 +1,136 @@
-#ifndef ASSETFORMDIALOG_H
-#define ASSETFORMDIALOG_H
-
-#include <QDialog>
-#include <QLineEdit>
-#include <QComboBox>
-#include <QDateEdit>
-#include <QDoubleSpinBox>
-#include <QTextEdit>
-#include <QPushButton>
+#include "AssignmentPage.h"
+#include "AssignDialog.h"
+#include "../../ui/components/toastwidget.h"
+  ✏️   assetformdialog.cpp  →  assignmentservice.h  ➜  AssignmentService.h
+#include "../../services/AssignmentService.h"
+#include <QVBoxLayout>
+#include <QHBoxLayout>
 #include <QLabel>
-#include "../core/Types.h"
-#include "../services/AssetService.h"
-#include "../services/CategoryService.h"
-#include "../services/EmployeeService.h"
+#include <QFont>
+#include <QHeaderView>
+#include <QMessageBox>
 
-/**
- * AssetFormDialog — modal dialog for creating and editing assets.
- * Handles both create (assetId = -1) and edit modes.
- * Two-column form layout mirrors the web AssetForm.tsx.
- *
- * Mirror of: client/src/routes/assets/AssetForm.tsx
- *            + shadcn/ui Dialog
- */
-class AssetFormDialog : public QDialog
+AssignmentPage::AssignmentPage(QWidget* parent) : QWidget(parent)
 {
-    Q_OBJECT
+    setupUi();
+    setupConnections();
+    m_model->refresh();
+}
 
-public:
-    // Create mode
-    explicit AssetFormDialog(QWidget* parent = nullptr);
-    // Edit mode — pre-populates fields from existing asset
-    explicit AssetFormDialog(int assetId, QWidget* parent = nullptr);
+void AssignmentPage::setupUi()
+{
+    auto* vl = new QVBoxLayout(this);
+    vl->setContentsMargins(24, 24, 24, 24);
+    vl->setSpacing(16);
 
-private slots:
-    void onSave();
-    void onCancel();
-    void onBrowseImage();
+    // ── Header ──
+    auto* headerRow = new QHBoxLayout();
+    auto* title = new QLabel("Assignments", this);
+    QFont tf("EB Garamond"); tf.setPointSize(22);
+    title->setFont(tf);
+    title->setStyleSheet("color:#F5F5F5;");
 
-private:
-    // Form fields — left column
-    QLineEdit*      m_assetTag;
-    QLineEdit*      m_name;
-    QLineEdit*      m_serialNumber;
-    QComboBox*      m_category;
-    QDateEdit*      m_purchaseDate;
-    QDoubleSpinBox* m_purchasePrice;
-    QLineEdit*      m_vendor;
-    QDateEdit*      m_warrantyExpiry;
+    m_assignBtn = new QPushButton("  + Assign Asset", this);
+    m_assignBtn->setObjectName("primaryBtn");
+    m_assignBtn->setCursor(Qt::PointingHandCursor);
 
-    // Form fields — right column
-    QLineEdit*      m_location;
-    QComboBox*      m_assignedTo;
-    QComboBox*      m_status;
-    QTextEdit*      m_notes;
-    QLabel*         m_imagePathLabel;
-    QPushButton*    m_imageBrowseBtn;
+    m_returnBtn = new QPushButton("Return Asset", this);
+    m_returnBtn->setObjectName("ghostBtn");
+    m_returnBtn->setCursor(Qt::PointingHandCursor);
+    m_returnBtn->setEnabled(false);
 
-    // Action buttons
-    QPushButton*    m_saveBtn;
-    QPushButton*    m_cancelBtn;
+    headerRow->addWidget(title);
+    headerRow->addStretch();
+    headerRow->addWidget(m_returnBtn);
+    headerRow->addWidget(m_assignBtn);
+    vl->addLayout(headerRow);
 
-    // State
-    int             m_editAssetId = -1;
-    QString         m_imagePath;
+    // ── Filter bar ──
+    auto* filterRow = new QHBoxLayout();
+    auto* filterLabel = new QLabel("Show:", this);
+    filterLabel->setStyleSheet("color:#A8AEA8;");
+    m_filterStatus = new QComboBox(this);
+    m_filterStatus->addItems({"All Assignments", "Active Only", "Returned"});
+    m_filterStatus->setFixedHeight(34);
+    filterRow->addWidget(filterLabel);
+    filterRow->addWidget(m_filterStatus);
+    filterRow->addStretch();
+    vl->addLayout(filterRow);
 
-    // Services
-    AssetService    m_assetService;
-    CategoryService m_categoryService;
-    EmployeeService m_employeeService;
+    // ── Table ──
+    m_model = new AssignmentModel(this);
+    m_table = new QTableView(this);
+    m_table->setModel(m_model);
+    m_table->setObjectName("assetTable");
+    m_table->setSelectionBehavior(QAbstractItemView::SelectRows);
+    m_table->setSelectionMode(QAbstractItemView::SingleSelection);
+    m_table->setEditTriggers(QAbstractItemView::NoEditTriggers);
+    m_table->verticalHeader()->hide();
+    m_table->horizontalHeader()->setStretchLastSection(true);
+    m_table->horizontalHeader()->setDefaultAlignment(Qt::AlignLeft | Qt::AlignVCenter);
+    m_table->setShowGrid(false);
+    m_table->verticalHeader()->setDefaultSectionSize(48);
+    m_table->setCursor(Qt::PointingHandCursor);
+    vl->addWidget(m_table);
+}
 
-    void setupUi();
-    void populateCombos();
-    void loadAsset(int id);
-    bool validateForm();
-    void setFieldError(QWidget* field, bool hasError);
-    Asset collectFormData() const;
+void AssignmentPage::setupConnections()
+{
+    connect(m_assignBtn, &QPushButton::clicked,
+            this, &AssignmentPage::onAssignAsset);
+    connect(m_returnBtn, &QPushButton::clicked,
+            this, &AssignmentPage::onReturnAsset);
+    connect(m_table->selectionModel(),
+            &QItemSelectionModel::selectionChanged,
+            this, &AssignmentPage::onSelectionChanged);
+}
 
-    static QLineEdit*      makeInput (const QString& placeholder = "");
-    static QLabel*         makeLabel (const QString& text);
-};
+void AssignmentPage::onAssignAsset()
+{
+    AssignDialog dlg(this);
+    if (dlg.exec() == QDialog::Accepted) refresh();
+}
 
-#endif // ASSETFORMDIALOG_H
+void AssignmentPage::onReturnAsset()
+{
+    int id = selectedAssignmentId();
+    if (id < 0) return;
+
+    auto reply = QMessageBox::question(this, "Return Asset",
+                                       "Mark this asset as returned?",
+                                       QMessageBox::Yes | QMessageBox::No);
+
+    if (reply == QMessageBox::Yes) {
+        AssignmentService svc;
+        if (svc.returnAsset(id)) {
+            ToastWidget::show(window(), "Asset returned successfully.",
+                              ToastWidget::Success);
+            refresh();
+        } else {
+            ToastWidget::show(window(), "Return failed.", ToastWidget::Error);
+        }
+    }
+}
+
+void AssignmentPage::onSelectionChanged()
+{
+    int id = selectedAssignmentId();
+    if (id < 0) { m_returnBtn->setEnabled(false); return; }
+
+    // Only enable Return for active (not yet returned) assignments
+    AssignmentService svc;
+    auto a = svc.getById(id);
+    m_returnBtn->setEnabled(a.has_value() && a->returned_date.isEmpty());
+}
+
+int AssignmentPage::selectedAssignmentId() const
+{
+    auto rows = m_table->selectionModel()->selectedRows();
+    if (rows.isEmpty()) return -1;
+    return m_model->assignmentAt(rows.first().row()).id;
+}
+
+void AssignmentPage::refresh()
+{
+    m_model->refresh();
+    m_returnBtn->setEnabled(false);

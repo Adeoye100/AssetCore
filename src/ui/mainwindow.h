@@ -2,10 +2,10 @@
 #include <QMainWindow>
 #include <QStackedWidget>
 #include "Sidebar.h"
-#include "TopBar.h"
-#include "dashboard/DashboardPage.h"
-#include "assets/AssetListPage.h"
-#include "assets/AssetDetailPage.h"
+#include "topbar.h"
+#include "dashboard/dashboardpage.h"
+#include "assets/assetlistpage.h"
+#include "assets/assetdetailpage.h"
 #include "assignments/AssignmentPage.h"
 #include "maintenance/MaintenancePage.h"
 #include "reports/ReportsPage.h"
@@ -34,4 +34,3 @@ private:
     void setupLayout();
     void setupConnections();
     void applyStyleSheet();
-};

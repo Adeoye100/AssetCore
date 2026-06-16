@@ -1,0 +1,152 @@
+#include "AssetService.h"
+  ✏️   AssetService.cpp  →  Database.h  ➜  database.h
+#include "../core/database.h"
+#include <QSqlQuery>
+#include <QSqlError>
+#include <QDebug>
+
+// ─── SQL CONSTANTS ──────────────────────────────────────────────────
+// QT_PORT: These are identical to server/src/db/queries.ts exports.
+// When updating one, update both.
+
+const QString AssetService::SQL_GET_ALL = R"(
+    SELECT a.*, c.name AS category_name,
+           e.full_name AS assigned_to_name,
+           asn.employee_id AS assigned_employee_id
+    FROM assets a
+    LEFT JOIN categories c ON a.category_id = c.id
+    LEFT JOIN assignments asn ON asn.asset_id = a.id
+        AND asn.returned_date IS NULL
+    LEFT JOIN employees e ON e.id = asn.employee_id
+    WHERE (:status = "" OR a.status = :status)
+      AND (:category = "" OR c.name = :category)
+      AND (:search = "" OR a.name LIKE :searchLike
+           OR a.asset_tag LIKE :searchLike2)
+    ORDER BY a.created_at DESC
+)";
+
+const QString AssetService::SQL_GET_BY_ID = R"(
+    SELECT a.*, c.name AS category_name,
+           e.full_name AS assigned_to_name,
+           asn.employee_id AS assigned_employee_id
+    FROM assets a
+    LEFT JOIN categories c ON a.category_id = c.id
+    LEFT JOIN assignments asn ON asn.asset_id = a.id
+        AND asn.returned_date IS NULL
+    LEFT JOIN employees e ON e.id = asn.employee_id
+    WHERE a.id = :id
+)";
+
+const QString AssetService::SQL_INSERT = R"(
+    INSERT INTO assets
+        (asset_tag, name, description, category_id, purchase_date,
+         purchase_price, vendor, warranty_expiry, status, location,
+         image_path, notes, created_at, updated_at)
+    VALUES
+        (:asset_tag, :name, :description, :category_id, :purchase_date,
+         :purchase_price, :vendor, :warranty_expiry, :status, :location,
+         :image_path, :notes, datetime("now"), datetime("now"))
+)";
+
+const QString AssetService::SQL_UPDATE_STATUS = R"(
+    UPDATE assets SET status = :status, updated_at = datetime("now")
+    WHERE id = :id
+)";
+
+const QString AssetService::SQL_SUMMARY = R"(
+    SELECT
+        COUNT(*) AS total,
+        SUM(CASE WHEN status="active" THEN 1 ELSE 0 END) AS active,
+        SUM(CASE WHEN status="assigned" THEN 1 ELSE 0 END) AS assigned,
+        SUM(CASE WHEN status="maintenance" THEN 1 ELSE 0 END) AS maintenance,
+        SUM(CASE WHEN status="retired" THEN 1 ELSE 0 END) AS retired
+    FROM assets
+)";
+QList<Asset> AssetService::getAll(const QString& statusFilter,
+                                  const QString& categoryFilter,
+                                  const QString& search) {
+    auto q = Database::instance().prepare(SQL_GET_ALL);
+    q.bindValue(":status",      statusFilter);
+    q.bindValue(":category",    categoryFilter);
+    q.bindValue(":search",      search);
+    q.bindValue(":searchLike",  "%" + search + "%");
+    q.bindValue(":searchLike2", "%" + search + "%");
+    
+    if (!q.exec()) {
+        qWarning() << "AssetService::getAll failed:" << q.lastError().text();
+        return {};
+    }
+    QList<Asset> results;
+    while (q.next()) results.append(rowToAsset(q));
+    return results;
+}
+
+std::optional<Asset> AssetService::getById(int id) {
+    auto q = Database::instance().prepare(SQL_GET_BY_ID);
+    q.bindValue(":id", id);
+    if (!q.exec() || !q.next()) return std::nullopt;
+    return rowToAsset(q);
+}
+
+int AssetService::create(const Asset& a) {
+    auto q = Database::instance().prepare(SQL_INSERT);
+    q.bindValue(":asset_tag",      a.asset_tag);
+    q.bindValue(":name",           a.name);
+    q.bindValue(":description",    a.description);
+    q.bindValue(":category_id",    a.category_id);
+    q.bindValue(":purchase_date",  a.purchase_date);
+    q.bindValue(":purchase_price", a.purchase_price);
+    q.bindValue(":vendor",         a.vendor);
+    q.bindValue(":warranty_expiry",a.warranty_expiry);
+    q.bindValue(":status",         statusToString(a.status));
+    q.bindValue(":location",       a.location);
+    q.bindValue(":image_path",     a.image_path);
+    q.bindValue(":notes",          a.notes);
+    if (!q.exec()) {
+        qWarning() << "AssetService::create failed:" << q.lastError().text();
+        return -1;
+    }
+    return q.lastInsertId().toInt();
+}
+
+bool AssetService::updateStatus(int id, AssetStatus status) {
+    auto q = Database::instance().prepare(SQL_UPDATE_STATUS);
+    q.bindValue(":status", statusToString(status));
+    q.bindValue(":id", id);
+    return q.exec();
+}
+
+DashboardSummary AssetService::getSummary() {
+    DashboardSummary summary;
+    auto q = Database::instance().prepare(SQL_SUMMARY);
+    if (q.exec() && q.next()) {
+        summary.total       = q.value("total").toInt();
+        summary.active      = q.value("active").toInt();
+        summary.assigned    = q.value("assigned").toInt();
+        summary.maintenance = q.value("maintenance").toInt();
+        summary.retired     = q.value("retired").toInt();
+    }
+    return summary;
+}
+
+Asset AssetService::rowToAsset(const QSqlQuery& q) {
+    Asset a;
+    a.id             = q.value("id").toInt();
+    a.asset_tag      = q.value("asset_tag").toString();
+    a.name           = q.value("name").toString();
+    a.description    = q.value("description").toString();
+    a.category_id    = q.value("category_id").toInt();
+    a.category_name  = q.value("category_name").toString();
+    a.purchase_date  = q.value("purchase_date").toString();
+    a.purchase_price = q.value("purchase_price").toDouble();
+    a.vendor         = q.value("vendor").toString();
+    a.warranty_expiry= q.value("warranty_expiry").toString();
+    a.status         = statusFromString(q.value("status").toString());
+    a.location       = q.value("location").toString();
+    a.image_path     = q.value("image_path").toString();
+    a.notes          = q.value("notes").toString();
+    a.created_at     = q.value("created_at").toString();
+    a.updated_at     = q.value("updated_at").toString();
+    a.assigned_to_name = q.value("assigned_to_name").toString();
+    a.assigned_employee_id = q.value("assigned_employee_id").toInt();
+    return a;

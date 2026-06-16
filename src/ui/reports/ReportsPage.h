@@ -1,0 +1,4 @@
+#ifndef REPORTSPAGE_H
+#define REPORTSPAGE_H
+
+#endif // REPORTSPAGE_H

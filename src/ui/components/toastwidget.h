@@ -7,7 +7,6 @@
 #include <QTimer>
 
 /**
- * ToastWidget — slide-in notification overlay.
  * Appears in the bottom-right of the parent window,
  * animates in, holds for durationMs, then slides out
  * and self-destructs via deleteLater().

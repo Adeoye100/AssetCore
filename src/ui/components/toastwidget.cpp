@@ -1,4 +1,5 @@
-#include "ToastWidget.h"
+  ✏️   toastwidget.cpp  →  ToastWidget.h  ➜  toastwidget.h
+#include "toastwidget.h"
 #include <QHBoxLayout>
 #include <QIcon>
 
@@ -115,4 +116,3 @@ void ToastWidget::slideOut()
 void ToastWidget::slideIn()
 {
     // Already handled in constructor — exposed for potential future re-use
-}

@@ -4,7 +4,7 @@
 #include <QLineEdit>
 #include <QComboBox>
 #include <QPushButton>
-#include "../models/AssetTableModel.h"
+#include "../../models/assettablemodel.h"
 
 class AssetListPage : public QWidget {
     Q_OBJECT

@@ -1,13 +1,10 @@
-#ifndef APPSETTINGS_H
-#define APPSETTINGS_H
+#pragma once
 
 #include <QSettings>
 #include <QString>
 
 /**
- * AppSettings — QSettings wrapper singleton.
  * Stores user preferences that persist across sessions.
- * Mirror: No web equivalent — this is desktop-only state.
  */
 class AppSettings
 {
@@ -42,4 +39,3 @@ private:
     QSettings m_settings;
 };
 
-#endif // APPSETTINGS_H

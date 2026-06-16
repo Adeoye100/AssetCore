@@ -1,4 +1,5 @@
-#include "KpiCard.h"
+  ✏️   kpicard.cpp  →  KpiCard.h  ➜  kpicard.h
+#include "kpicard.h"
 #include <QPainter>
 #include <QFont>
 
@@ -53,4 +54,3 @@ void KpiCard::paintEvent(QPaintEvent*) {
     p.drawText(QRect(20, 65, r.width()-40, 30),
                Qt::AlignLeft | Qt::AlignVCenter,
                m_label.toUpper());
-}

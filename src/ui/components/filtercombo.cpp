@@ -1,4 +1,5 @@
-#include "FilterCombo.h"
+  ✏️   filtercombo.cpp  →  FilterCombo.h  ➜  filtercombo.h
+#include "filtercombo.h"
 
 FilterCombo::FilterCombo(const QString& allLabel,
                          const QStringList& options,
@@ -57,4 +58,3 @@ QString FilterCombo::activeFilter() const
 void FilterCombo::resetToAll()
 {
     setCurrentIndex(0);
-}

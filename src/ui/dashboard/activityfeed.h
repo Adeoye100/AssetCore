@@ -1,8 +1,7 @@
-#include "ToastWidget.h"
+#include "toastwidget.h"
 #include <QHBoxLayout>
 #include <QIcon>
 
-// ── Static factory ────────────────────────────────────────────────────────────
 
 void ToastWidget::show(QWidget*       parent,
                        const QString& message,
@@ -13,7 +12,6 @@ void ToastWidget::show(QWidget*       parent,
     new ToastWidget(parent, message, type, durationMs);
 }
 
-// ── Constructor ───────────────────────────────────────────────────────────────
 
 ToastWidget::ToastWidget(QWidget*       parent,
                          const QString& message,
@@ -21,7 +19,6 @@ ToastWidget::ToastWidget(QWidget*       parent,
                          int            durationMs)
     : QFrame(parent)
 {
-    // ── Style by type ────────────────────────────────────────────────────────
     struct TypeStyle { QString bg; QString border; QString icon; };
     const TypeStyle styles[] = {
         { "#0F2610", "#9FE870", ":/icons/check.svg"   }, // Success
@@ -38,7 +35,6 @@ ToastWidget::ToastWidget(QWidget*       parent,
                       "}"
                       ).arg(s.bg, s.border));
 
-    // ── Layout ───────────────────────────────────────────────────────────────
     auto* layout = new QHBoxLayout(this);
     layout->setContentsMargins(14, 0, 14, 0);
     layout->setSpacing(10);
@@ -56,7 +52,6 @@ ToastWidget::ToastWidget(QWidget*       parent,
     m_label->setWordWrap(false);
 
     // Close button
-    auto* closeBtn = new QLabel("✕", this);
     closeBtn->setStyleSheet(
         "color: #A8AEA8; font-size: 11px; background: transparent; border: none;"
         );
@@ -66,7 +61,6 @@ ToastWidget::ToastWidget(QWidget*       parent,
     layout->addWidget(m_label, 1);
     layout->addWidget(closeBtn);
 
-    // ── Position ──────────────────────────────────────────────────────────────
     // Start below the visible area, slide up to resting position
     const int x      = parent->width()  - TOAST_W - MARGIN;
     const int restY  = parent->height() - TOAST_H - MARGIN;
@@ -77,7 +71,6 @@ ToastWidget::ToastWidget(QWidget*       parent,
     raise();
     QFrame::show();
 
-    // ── Slide-in animation ────────────────────────────────────────────────────
     m_anim = new QPropertyAnimation(this, "geometry", this);
     m_anim->setDuration(220);
     m_anim->setEasingCurve(QEasingCurve::OutCubic);
@@ -85,7 +78,6 @@ ToastWidget::ToastWidget(QWidget*       parent,
     m_anim->setEndValue  (QRect(x, restY,   TOAST_W, TOAST_H));
     m_anim->start();
 
-    // ── Auto-dismiss ──────────────────────────────────────────────────────────
     m_timer = new QTimer(this);
     m_timer->setSingleShot(true);
     connect(m_timer, &QTimer::timeout, this, [this, x, restY]() {
@@ -93,7 +85,6 @@ ToastWidget::ToastWidget(QWidget*       parent,
     });
     m_timer->start(durationMs);
 
-    // ── Manual dismiss on close label click ───────────────────────────────────
     closeBtn->installEventFilter(this);
 }
 
@@ -114,5 +105,3 @@ void ToastWidget::slideOut()
 
 void ToastWidget::slideIn()
 {
-    // Already handled in constructor — exposed for potential future re-use
-}

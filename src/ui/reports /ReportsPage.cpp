@@ -1,5 +1,6 @@
 #include "ReportsPage.h"
-#include "../ui/components/ToastWidget.h"
+  ✏️   ReportsPage.cpp  →  ToastWidget.h  ➜  toastwidget.h
+#include "../../ui/components/toastwidget.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
 #include <QGridLayout>
@@ -285,4 +286,3 @@ QWidget* ReportsPage::makeStat(const QString& label, QLabel*& valueOut)
     vl->addWidget(valueOut);
     vl->addWidget(lbl);
     return w;
-}

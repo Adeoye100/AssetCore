@@ -1,0 +1,5 @@
+/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore.dir
+/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/edit_cache.dir
+/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/rebuild_cache.dir
+/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen_timestamp_deps.dir
+/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen.dir

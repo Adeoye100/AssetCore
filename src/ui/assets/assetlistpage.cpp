@@ -1,5 +1,7 @@
-#include "AssetListPage.h"
-#include "AssetFormDialog.h"
+  ✏️   assetlistpage.cpp  →  AssetListPage.h  ➜  assetlistpage.h
+#include "assetlistpage.h"
+  ✏️   assetlistpage.cpp  →  AssetFormDialog.h  ➜  assetformdialog.h
+#include "assetformdialog.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
 #include <QHeaderView>
@@ -99,4 +101,3 @@ void AssetListPage::onSearchChanged(const QString& text) {
 void AssetListPage::onAddAsset() {
     AssetFormDialog dlg(this);
     if (dlg.exec() == QDialog::Accepted) refresh();
-}

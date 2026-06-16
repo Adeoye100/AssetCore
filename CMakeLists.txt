@@ -24,17 +24,15 @@ find_package(Qt6 REQUIRED COMPONENTS
 # ALL source files — ONLY files that actually exist on disk
 set(SOURCES
     src/main.cpp
-
     src/core/database.cpp
-
-    src/services/assetservice.cpp
+    src/services/AssetService.cpp
 
     src/models/assettablemodel.cpp
     src/models/assignmentmodel.cpp
     src/models/maintenancemodel.cpp
 
-    src/ui/mainwindow.cpp
-    src/ui/sidebar.cpp
+    src/ui/Mainwindow.cpp
+    src/ui/Sidebar.cpp
 
     src/ui/dashboard/dashboardpage.cpp
     src/ui/dashboard/kpicard.cpp
@@ -51,15 +49,16 @@ set(SOURCES
 set(HEADERS
 
     src/core/database.h
-
-    src/services/assetservice.h
+    src/core/AppSettings.h
+    src/core/Types.h
+    src/services/AssetService.h
 
     src/models/assettablemodel.h
     src/models/assignmentmodel.h
     src/models/maintenancemodel.h
 
     src/ui/mainwindow.h
-    src/ui/sidebar.h
+    src/ui/Sidebar.h
 
     src/ui/dashboard/dashboardpage.h
     src/ui/dashboard/kpicard.h
@@ -85,17 +84,22 @@ qt_add_executable(AssetCore
     src/core/AppSettings.cpp
     src/core/AppSettings.h
     src/core/Types.h
-    src/services/categoryservice.h src/services/categoryservice.cpp
-    src/services/employeeservice.h src/services/employeeservice.cpp
-    src/services/assignmentservice.h src/services/assignmentservice.cpp
+    src/services/CategoryService.h src/services/CategoryService.cpp
+    src/services/employeeservice.h src/services/EmployeeService.cpp
+    src/services/AssignmentService.h src/services/AssignmentService.cpp
     src/services/maintenanceservice.h src/services/maintenanceservice.cpp
     src/services/reportservice.h src/services/reportservice.cpp
-    src/ui/topbar.h src/ui/topbar.cpp
+    src/ui/TopBar.h src/ui/TopBar.cpp
     src/ui/assets/assetdetailpage.h src/ui/assets/assetdetailpage.cpp
     src/ui/assets/assetformdialog.h src/ui/assets/assetformdialog.cpp
     src/ui/assets/statusbadge.h src/ui/assets/statusbadge.cpp
-    "src/ui/assignments /AssignDialog.cpp" "src/ui/assignments /AssignmentPage.cpp" "src/ui/maintenace /MaintenanceLogDialog.cpp" "src/ui/maintenace /MaintenancePage.cpp" "src/ui/reports /ReportsPage.cpp"
-    "src/ui/assignments /AssignDialog.cpp" "src/ui/assignments /AssignmentPage.cpp" "src/ui/maintenace /MaintenanceLogDialog.cpp" "src/ui/maintenace /MaintenancePage.cpp" "src/ui/reports /ReportsPage.cpp"
+    "src/ui/assignments/AssignDialog.cpp" "src/ui/assignments/AssignmentPage.cpp" "src/ui/maintenance/MaintenanceLogDialog.cpp" "src/ui/maintenance/MaintenancePage.cpp" "src/ui/reports/ReportsPage.cpp"
+    "src/ui/assignments/AssignDialog.cpp" "src/ui/assignments/AssignmentPage.cpp" "src/ui/maintenance/MaintenanceLogDialog.cpp" "src/ui/maintenance/MaintenancePage.cpp" "src/ui/reports/ReportsPage.cpp"
+    src/ui/assignments/AssignmentPage.h
+    src/ui/assignments/AssignDialog.h
+    src/ui/reports/ReportsPage.h
+    tests/test_AssetService.cpp
+    tests/test_Database.cpp
 )
 
 # Link Qt libraries
