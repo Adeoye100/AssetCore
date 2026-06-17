@@ -129,4 +129,3 @@ Employee EmployeeService::rowToEmployee(const QSqlQuery& q)
     e.created_at = q.value("created_at").toString();
     return e;
 }
-}

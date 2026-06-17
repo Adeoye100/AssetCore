@@ -1,76 +1,40 @@
-#include "../core/AppSettings.h"
+#include "TopBar.h"
+#include <QHBoxLayout>
 
-AppSettings& AppSettings::instance()
+TopBar::TopBar(QWidget* parent) : QWidget(parent)
 {
-    static AppSettings inst;
-    return inst;
+    setObjectName("TopBar");
+    setFixedHeight(56);
+
+    auto* layout = new QHBoxLayout(this);
+    layout->setContentsMargins(24, 0, 24, 0);
+    layout->setSpacing(16);
+
+    m_pageTitle = new QLabel("Dashboard", this);
+    m_pageTitle->setStyleSheet("color:#F5F5F5; font-size:16px;");
+
+    m_searchInput = new QLineEdit(this);
+    m_searchInput->setPlaceholderText("Search assets...");
+    m_searchInput->setFixedWidth(280);
+    m_searchInput->setFixedHeight(34);
+
+    m_userBadge = new QLabel("AD", this);
+    m_userBadge->setFixedSize(32, 32);
+    m_userBadge->setAlignment(Qt::AlignCenter);
+    m_userBadge->setStyleSheet(
+        "background-color:#9FE870; color:#0D1A08;"
+        "border-radius:16px; font-weight:bold; font-size:12px;");
+
+    layout->addWidget(m_pageTitle);
+    layout->addStretch();
+    layout->addWidget(m_searchInput);
+    layout->addWidget(m_userBadge);
+
+    connect(m_searchInput, &QLineEdit::textChanged,
+            this, &TopBar::searchTextChanged);
 }
 
-AppSettings::AppSettings()
-    : m_settings("YourCompany", "AssetCore")
-{}
-
-
-bool AppSettings::sidebarCollapsed() const
+void TopBar::setPageTitle(const QString& title)
 {
-    return m_settings.value("ui/sidebarCollapsed", false).toBool();
-}
-
-void AppSettings::setSidebarCollapsed(bool collapsed)
-{
-    m_settings.setValue("ui/sidebarCollapsed", collapsed);
-}
-
-
-int AppSettings::lastPageIndex() const
-{
-    return m_settings.value("ui/lastPageIndex", 0).toInt();
-}
-
-void AppSettings::setLastPageIndex(int index)
-{
-    m_settings.setValue("ui/lastPageIndex", index);
-}
-
-
-QByteArray AppSettings::windowGeometry() const
-{
-    return m_settings.value("ui/windowGeometry").toByteArray();
-}
-
-void AppSettings::setWindowGeometry(const QByteArray& geometry)
-{
-    m_settings.setValue("ui/windowGeometry", geometry);
-}
-
-QByteArray AppSettings::windowState() const
-{
-    return m_settings.value("ui/windowState").toByteArray();
-}
-
-void AppSettings::setWindowState(const QByteArray& state)
-{
-    m_settings.setValue("ui/windowState", state);
-}
-
-
-QString AppSettings::dbPath() const
-{
-    return m_settings.value("db/path", "").toString();
-}
-
-void AppSettings::setDbPath(const QString& path)
-{
-    m_settings.setValue("db/path", path);
-}
-
-
-QString AppSettings::theme() const
-{
-    return m_settings.value("ui/theme", "dark").toString();
-}
-
-void AppSettings::setTheme(const QString& theme)
-{
-    m_settings.setValue("ui/theme", theme);
+    m_pageTitle->setText(title);
 }

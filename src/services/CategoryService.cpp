@@ -111,4 +111,3 @@ Category CategoryService::rowToCategory(const QSqlQuery& q)
     c.created_at  = q.value("created_at").toString();
     return c;
 }
-}

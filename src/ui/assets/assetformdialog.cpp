@@ -1,132 +1,206 @@
-#include "AssignmentPage.h"
-#include "AssignDialog.h"
-#include "../../ui/components/toastwidget.h"
-#include "../../services/AssignmentService.h"
+#include "assetformdialog.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
-#include <QLabel>
-#include <QFont>
-#include <QHeaderView>
+#include <QFormLayout>
+#include <QDialogButtonBox>
 #include <QMessageBox>
+#include <QFileDialog>
 
-AssignmentPage::AssignmentPage(QWidget* parent) : QWidget(parent)
+// ── Constructors ─────────────────────────────────────────────────────────────
+
+AssetFormDialog::AssetFormDialog(QWidget* parent)
+    : QDialog(parent), m_editAssetId(-1)
 {
+    setWindowTitle("Add Asset");
+    setMinimumWidth(560);
     setupUi();
-    setupConnections();
-    m_model->refresh();
+    populateCombos();
 }
 
-void AssignmentPage::setupUi()
+AssetFormDialog::AssetFormDialog(int assetId, QWidget* parent)
+    : QDialog(parent), m_editAssetId(assetId)
+{
+    setWindowTitle("Edit Asset");
+    setMinimumWidth(560);
+    setupUi();
+    populateCombos();
+    loadAsset(assetId);
+}
+
+// ── UI setup ─────────────────────────────────────────────────────────────────
+
+void AssetFormDialog::setupUi()
 {
     auto* vl = new QVBoxLayout(this);
-    vl->setContentsMargins(24, 24, 24, 24);
-    vl->setSpacing(16);
+    vl->setSpacing(12);
 
-    auto* headerRow = new QHBoxLayout();
-    auto* title = new QLabel("Assignments", this);
-    QFont tf("EB Garamond"); tf.setPointSize(22);
-    title->setFont(tf);
-    title->setStyleSheet("color:#F5F5F5;");
+    auto* form = new QFormLayout();
+    form->setLabelAlignment(Qt::AlignRight);
 
-    m_assignBtn = new QPushButton("  + Assign Asset", this);
-    m_assignBtn->setObjectName("primaryBtn");
-    m_assignBtn->setCursor(Qt::PointingHandCursor);
+    m_assetTag       = makeInput("e.g. AST-001");
+    m_name           = makeInput("Asset name");
+    m_serialNumber   = makeInput("Serial number");
+    m_category       = new QComboBox(this);
+    m_purchaseDate   = new QDateEdit(QDate::currentDate(), this);
+    m_purchaseDate->setCalendarPopup(true);
+    m_purchasePrice  = new QDoubleSpinBox(this);
+    m_purchasePrice->setRange(0, 10000000);
+    m_purchasePrice->setPrefix("N ");
+    m_vendor         = makeInput("Vendor name");
+    m_warrantyExpiry = new QDateEdit(this);
+    m_warrantyExpiry->setCalendarPopup(true);
+    m_location       = makeInput("Location");
+    m_assignedTo     = new QComboBox(this);
+    m_status         = new QComboBox(this);
+    m_status->addItems({"active", "assigned", "maintenance", "retired"});
+    m_notes          = new QTextEdit(this);
+    m_notes->setMaximumHeight(80);
 
-    m_returnBtn = new QPushButton("Return Asset", this);
-    m_returnBtn->setObjectName("ghostBtn");
-    m_returnBtn->setCursor(Qt::PointingHandCursor);
-    m_returnBtn->setEnabled(false);
+    form->addRow(makeLabel("Asset Tag *"),    m_assetTag);
+    form->addRow(makeLabel("Name *"),         m_name);
+    form->addRow(makeLabel("Serial No."),     m_serialNumber);
+    form->addRow(makeLabel("Category"),       m_category);
+    form->addRow(makeLabel("Purchase Date"),  m_purchaseDate);
+    form->addRow(makeLabel("Price"),          m_purchasePrice);
+    form->addRow(makeLabel("Vendor"),         m_vendor);
+    form->addRow(makeLabel("Warranty"),       m_warrantyExpiry);
+    form->addRow(makeLabel("Location"),       m_location);
+    form->addRow(makeLabel("Assigned To"),    m_assignedTo);
+    form->addRow(makeLabel("Status"),         m_status);
+    form->addRow(makeLabel("Notes"),          m_notes);
+    vl->addLayout(form);
 
-    headerRow->addWidget(title);
-    headerRow->addStretch();
-    headerRow->addWidget(m_returnBtn);
-    headerRow->addWidget(m_assignBtn);
-    vl->addLayout(headerRow);
+    auto* btns = new QDialogButtonBox(
+        QDialogButtonBox::Save | QDialogButtonBox::Cancel, this);
+    m_saveBtn   = btns->button(QDialogButtonBox::Save);
+    m_cancelBtn = btns->button(QDialogButtonBox::Cancel);
+    vl->addWidget(btns);
 
-    auto* filterRow = new QHBoxLayout();
-    auto* filterLabel = new QLabel("Show:", this);
-    filterLabel->setStyleSheet("color:#A8AEA8;");
-    m_filterStatus = new QComboBox(this);
-    m_filterStatus->addItems({"All Assignments", "Active Only", "Returned"});
-    m_filterStatus->setFixedHeight(34);
-    filterRow->addWidget(filterLabel);
-    filterRow->addWidget(m_filterStatus);
-    filterRow->addStretch();
-    vl->addLayout(filterRow);
-
-    m_model = new AssignmentModel(this);
-    m_table = new QTableView(this);
-    m_table->setModel(m_model);
-    m_table->setObjectName("assetTable");
-    m_table->setSelectionBehavior(QAbstractItemView::SelectRows);
-    m_table->setSelectionMode(QAbstractItemView::SingleSelection);
-    m_table->setEditTriggers(QAbstractItemView::NoEditTriggers);
-    m_table->verticalHeader()->hide();
-    m_table->horizontalHeader()->setStretchLastSection(true);
-    m_table->horizontalHeader()->setDefaultAlignment(Qt::AlignLeft | Qt::AlignVCenter);
-    m_table->setShowGrid(false);
-    m_table->verticalHeader()->setDefaultSectionSize(48);
-    m_table->setCursor(Qt::PointingHandCursor);
-    vl->addWidget(m_table);
+    connect(m_saveBtn,   &QPushButton::clicked, this, &AssetFormDialog::onSave);
+    connect(m_cancelBtn, &QPushButton::clicked, this, &AssetFormDialog::onCancel);
 }
 
-void AssignmentPage::setupConnections()
+// ── Data population ───────────────────────────────────────────────────────────
+
+void AssetFormDialog::populateCombos()
 {
-    connect(m_assignBtn, &QPushButton::clicked,
-            this, &AssignmentPage::onAssignAsset);
-    connect(m_returnBtn, &QPushButton::clicked,
-            this, &AssignmentPage::onReturnAsset);
-    connect(m_table->selectionModel(),
-            &QItemSelectionModel::selectionChanged,
-            this, &AssignmentPage::onSelectionChanged);
+    QList<Category> cats = m_categoryService.getAll();
+    m_category->addItem("-- Select Category --", 0);
+    for (const auto& c : cats)
+        m_category->addItem(c.name, c.id);
+
+    QList<Employee> emps = m_employeeService.getActiveForCombo();
+    m_assignedTo->addItem("-- Unassigned --", 0);
+    for (const auto& e : emps)
+        m_assignedTo->addItem(e.full_name, e.id);
 }
 
-void AssignmentPage::onAssignAsset()
+void AssetFormDialog::loadAsset(int id)
 {
-    AssignDialog dlg(this);
-    if (dlg.exec() == QDialog::Accepted) refresh();
+    auto opt = m_assetService.getById(id);
+    if (!opt) return;
+    const Asset& a = *opt;
+
+    m_assetTag->setText(a.asset_tag);
+    m_name->setText(a.name);
+    m_serialNumber->setText(a.asset_tag);
+    m_vendor->setText(a.vendor);
+    m_location->setText(a.location);
+    m_notes->setPlainText(a.notes);
+    m_purchasePrice->setValue(a.purchase_price);
+
+    int catIdx = m_category->findData(a.category_id);
+    if (catIdx >= 0) m_category->setCurrentIndex(catIdx);
+
+    if (!a.purchase_date.isEmpty())
+        m_purchaseDate->setDate(QDate::fromString(a.purchase_date, "yyyy-MM-dd"));
+    if (!a.warranty_expiry.isEmpty())
+        m_warrantyExpiry->setDate(QDate::fromString(a.warranty_expiry, "yyyy-MM-dd"));
+
+    int empIdx = m_assignedTo->findData(a.assigned_employee_id);
+    if (empIdx >= 0) m_assignedTo->setCurrentIndex(empIdx);
+
+    int stIdx = m_status->findText(statusToString(a.status));
+    if (stIdx >= 0) m_status->setCurrentIndex(stIdx);
 }
 
-void AssignmentPage::onReturnAsset()
+// ── Validation ────────────────────────────────────────────────────────────────
+
+bool AssetFormDialog::validateForm()
 {
-    int id = selectedAssignmentId();
-    if (id < 0) return;
-
-    auto reply = QMessageBox::question(this, "Return Asset",
-                                       "Mark this asset as returned?",
-                                       QMessageBox::Yes | QMessageBox::No);
-
-    if (reply == QMessageBox::Yes) {
-        AssignmentService svc;
-        if (svc.returnAsset(id)) {
-            ToastWidget::show(window(), "Asset returned successfully.",
-                              ToastWidget::Success);
-            refresh();
-        } else {
-            ToastWidget::show(window(), "Return failed.", ToastWidget::Error);
-        }
+    bool ok = true;
+    if (m_assetTag->text().trimmed().isEmpty()) {
+        setFieldError(m_assetTag, true);  ok = false;
+    } else {
+        setFieldError(m_assetTag, false);
     }
+    if (m_name->text().trimmed().isEmpty()) {
+        setFieldError(m_name, true);      ok = false;
+    } else {
+        setFieldError(m_name, false);
+    }
+    return ok;
 }
 
-void AssignmentPage::onSelectionChanged()
+void AssetFormDialog::setFieldError(QWidget* field, bool hasError)
 {
-    int id = selectedAssignmentId();
-    if (id < 0) { m_returnBtn->setEnabled(false); return; }
-
-    // Only enable Return for active (not yet returned) assignments
-    AssignmentService svc;
-    auto a = svc.getById(id);
-    m_returnBtn->setEnabled(a.has_value() && a->returned_date.isEmpty());
+    field->setProperty("hasError", hasError);
+    field->style()->unpolish(field);
+    field->style()->polish(field);
 }
 
-int AssignmentPage::selectedAssignmentId() const
+// ── Data collection ───────────────────────────────────────────────────────────
+
+Asset AssetFormDialog::collectFormData() const
 {
-    auto rows = m_table->selectionModel()->selectedRows();
-    if (rows.isEmpty()) return -1;
-    return m_model->assignmentAt(rows.first().row()).id;
+    Asset a;
+    a.id                   = m_editAssetId;
+    a.asset_tag            = m_assetTag->text().trimmed();
+    a.name                 = m_name->text().trimmed();
+    a.vendor               = m_vendor->text().trimmed();
+    a.location             = m_location->text().trimmed();
+    a.notes                = m_notes->toPlainText().trimmed();
+    a.category_id          = m_category->currentData().toInt();
+    a.purchase_date        = m_purchaseDate->date().toString("yyyy-MM-dd");
+    a.purchase_price       = m_purchasePrice->value();
+    a.warranty_expiry      = m_warrantyExpiry->date().toString("yyyy-MM-dd");
+    a.status               = statusFromString(m_status->currentText());
+    a.assigned_employee_id = m_assignedTo->currentData().toInt();
+    return a;
 }
 
-void AssignmentPage::refresh()
+// ── Slots ─────────────────────────────────────────────────────────────────────
+
+void AssetFormDialog::onSave()
 {
-    m_model->refresh();
-    m_returnBtn->setEnabled(false);
+    if (!validateForm()) return;
+    Asset a = collectFormData();
+    bool ok = (m_editAssetId < 0)
+              ? m_assetService.create(a) >= 0
+              : m_assetService.update(a);
+    if (ok) accept();
+    else QMessageBox::critical(this, "Error", "Failed to save asset.");
+}
+
+void AssetFormDialog::onCancel() { reject(); }
+
+void AssetFormDialog::onBrowseImage()
+{
+    m_imagePath = QFileDialog::getOpenFileName(
+        this, "Select Image", QString(),
+        "Images (*.png *.jpg *.jpeg *.webp)");
+}
+
+// ── Static helpers ────────────────────────────────────────────────────────────
+
+QLineEdit* AssetFormDialog::makeInput(const QString& placeholder)
+{
+    auto* w = new QLineEdit();
+    w->setPlaceholderText(placeholder);
+    return w;
+}
+
+QLabel* AssetFormDialog::makeLabel(const QString& text)
+{
+    return new QLabel(text);
+}

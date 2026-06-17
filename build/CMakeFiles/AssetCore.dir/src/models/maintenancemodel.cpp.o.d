@@ -345,10 +345,4 @@ CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
- /home/ad/Documents/CPP/QT/AMS/src/models/../services/maintenanceservice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h
+ /home/ad/Documents/CPP/QT/AMS/src/models/../services/maintenanceservice.h

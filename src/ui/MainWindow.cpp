@@ -1,4 +1,3 @@
-// MainWindow.cpp -- AssetCore main window implementation
 #include "MainWindow.h"
 #include "TopBar.h"
 #include "Sidebar.h"
@@ -11,8 +10,7 @@
 #include <QHBoxLayout>
 #include <QVBoxLayout>
 
-MainWindow::MainWindow(QWidget* parent)
-    : QMainWindow(parent)
+MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent)
 {
     setWindowTitle("AssetCore");
     setMinimumSize(1100, 700);
@@ -70,8 +68,7 @@ void MainWindow::setupConnections()
 void MainWindow::onPageChanged(int index)
 {
     static const QStringList titles = {
-        "Dashboard", "Assets", "Assignments",
-        "Maintenance", "Reports"
+        "Dashboard","Assets","Assignments","Maintenance","Reports"
     };
     m_stack->setCurrentIndex(index);
     m_topBar->setPageTitle(titles.value(index, "AssetCore"));

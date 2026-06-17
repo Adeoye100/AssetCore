@@ -121,12 +121,6 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \

@@ -1,109 +1,65 @@
 #include "toastwidget.h"
 #include <QHBoxLayout>
-#include <QIcon>
-#include <QPushButton>
+#include <QEasingCurve>
 
-const int TOAST_W = 300;
-const int TOAST_H = 60;
-const int MARGIN = 20;
-
-void ToastWidget::show(QWidget* parent,
-                       const QString& message,
-                       Type           type,
-                       int            durationMs)
+void ToastWidget::show(QWidget* parent, const QString& message,
+                       Type type, int durationMs)
 {
     new ToastWidget(parent, message, type, durationMs);
 }
 
-ToastWidget::ToastWidget(QWidget* parent,
-                         const QString& message,
-                         Type           type,
-                         int            durationMs)
+ToastWidget::ToastWidget(QWidget* parent, const QString& message,
+                         Type type, int durationMs)
     : QFrame(parent)
 {
-    struct TypeStyle { QString bg; QString border; QString icon; };
-    const TypeStyle styles[] = {
-        { "#0F2610", "#9FE870", ":/icons/check.svg"         }, // Success
-        { "#2E0F0F", "#E87070", ":/icons/x.svg"             }, // Error
-        { "#2A2010", "#E8C870", ":/icons/alert-triangle.svg"}, // Warning
-        { "#0F1E2E", "#70AEE8", ":/icons/info.svg"          }  // Info
-    };
-    const auto& s = styles[static_cast<int>(type)];
-
-    setStyleSheet(QString(
-                      "QFrame {"
-                      "  background-color: %1;"
-                      "  border: 1px solid %2;"
-                      "  border-radius: 6px;"
-                      "}"
-                      ).arg(s.bg, s.border));
+    QString bg, border;
+    switch (type) {
+        case Success: bg="#1A3A10"; border="#9FE870"; break;
+        case Error:   bg="#3A1010"; border="#E87070"; break;
+        case Warning: bg="#3A2E10"; border="#E8C870"; break;
+        case Info:    bg="#0D2035"; border="#70B8E8"; break;
+    }
+    setStyleSheet(QString("QFrame{background:%1;border:1px solid %2;"
+                          "border-radius:6px;padding:12px 20px;}")
+                  .arg(bg, border));
 
     auto* layout = new QHBoxLayout(this);
-    layout->setContentsMargins(14, 0, 14, 0);
-    layout->setSpacing(10);
+    layout->setContentsMargins(0, 0, 0, 0);
 
-    auto* iconLabel = new QLabel(this);
-    iconLabel->setPixmap(QIcon(s.icon).pixmap(16, 16));
-    iconLabel->setFixedSize(16, 16);
+    auto* dot = new QLabel("*", this);
+    dot->setStyleSheet(QString("color:%1;font-size:8px;").arg(border));
 
     m_label = new QLabel(message, this);
-    m_label->setStyleSheet(
-        "color: #F5F5F5; font-size: 13px; background: transparent; border: none;"
-        );
-    m_label->setWordWrap(false);
+    m_label->setStyleSheet("color:#F5F5F5;font-size:13px;");
+    m_label->setWordWrap(true);
 
-    auto* closeBtn = new QPushButton("x", this);
-    closeBtn->setFixedSize(18, 18);
-    closeBtn->setStyleSheet(
-        "color: #A8AEA8; font-size: 11px; background: transparent; border: none;"
-        );
-    closeBtn->setCursor(Qt::PointingHandCursor);
-
-    layout->addWidget(iconLabel);
+    layout->addWidget(dot);
     layout->addWidget(m_label, 1);
-    layout->addWidget(closeBtn);
 
-    const int x      = parent->width()  - TOAST_W - MARGIN;
-    const int restY  = parent->height() - TOAST_H - MARGIN;
-    const int startY = parent->height() + TOAST_H;
+    const int w = 320, h = 52;
+    int x      = parent->width()  - w - 24;
+    int startY = parent->height();
+    int endY   = parent->height() - h - 24;
 
-    setGeometry(x, startY, TOAST_W, TOAST_H);
-    setFixedSize(TOAST_W, TOAST_H);
+    setGeometry(x, startY, w, h);
     raise();
     QFrame::show();
 
     m_anim = new QPropertyAnimation(this, "geometry", this);
-    m_anim->setDuration(220);
+    m_anim->setDuration(250);
     m_anim->setEasingCurve(QEasingCurve::OutCubic);
-    m_anim->setStartValue(QRect(x, startY, TOAST_W, TOAST_H));
-    m_anim->setEndValue  (QRect(x, restY,  TOAST_W, TOAST_H));
+    m_anim->setStartValue(QRect(x, startY, w, h));
+    m_anim->setEndValue(QRect(x, endY, w, h));
     m_anim->start();
 
     m_timer = new QTimer(this);
     m_timer->setSingleShot(true);
-    connect(m_timer, &QTimer::timeout, this, [this]() { slideOut(); });
+    connect(m_timer, &QTimer::timeout, this, [this, x, endY, w, h]() {
+        m_anim->setStartValue(QRect(x, endY, w, h));
+        m_anim->setEndValue(QRect(x, endY + 80, w, h));
+        connect(m_anim, &QPropertyAnimation::finished,
+                this, &QObject::deleteLater);
+        m_anim->start();
+    });
     m_timer->start(durationMs);
-
-    connect(closeBtn, &QPushButton::clicked, this, &ToastWidget::slideOut);
-}
-
-void ToastWidget::slideOut()
-{
-    m_timer->stop();
-    const QRect current = geometry();
-    const int   exitY   = current.y() + TOAST_H + MARGIN;
-
-    auto* outAnim = new QPropertyAnimation(this, "geometry", this);
-    outAnim->setDuration(180);
-    outAnim->setEasingCurve(QEasingCurve::InCubic);
-    outAnim->setStartValue(current);
-    outAnim->setEndValue(QRect(current.x(), exitY, TOAST_W, TOAST_H));
-    connect(outAnim, &QPropertyAnimation::finished,
-            this, &QObject::deleteLater);
-    outAnim->start();
-}
-
-void ToastWidget::slideIn()
-{
-    // Triggered automatically by geometry animation initialization logic
 }

@@ -122,7 +122,6 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
@@ -248,29 +247,21 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
@@ -279,19 +270,15 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlineedit.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstackedwidget.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \

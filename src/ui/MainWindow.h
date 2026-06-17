@@ -1,7 +1,4 @@
 #pragma once
-// MainWindow.h -- AssetCore main application window
-// FORWARD DECLARATIONS ONLY. No page headers.
-// All page #includes live in MainWindow.cpp exclusively.
 #include <QMainWindow>
 #include <QStackedWidget>
 
@@ -33,6 +30,5 @@ private:
     AssignmentPage*  m_assignmentPage;
     MaintenancePage* m_maintenancePage;
     ReportsPage*     m_reportsPage;
-
     void setupConnections();
 };

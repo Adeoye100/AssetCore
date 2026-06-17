@@ -1,4 +1,8 @@
-#ifndef REPORTSPAGE_H
-#define REPORTSPAGE_H
-
-#endif // REPORTSPAGE_H
+#pragma once
+#include <QWidget>
+class ReportsPage : public QWidget {
+    Q_OBJECT
+public:
+    explicit ReportsPage(QWidget* parent = nullptr);
+    void refresh();
+};

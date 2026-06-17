@@ -7,7 +7,6 @@
 *****************************************************************************/
 
 #include "../../../src/ui/maintenance/MaintenanceLogDialog.h"
-#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #if __has_include(<QtCore/qtmochelpers.h>)
@@ -39,28 +38,20 @@ namespace {
 #ifdef QT_MOC_HAS_STRINGDATA
 struct qt_meta_stringdata_CLASSMaintenanceLogDialogENDCLASS_t {};
 static constexpr auto qt_meta_stringdata_CLASSMaintenanceLogDialogENDCLASS = QtMocHelpers::stringData(
-    "MaintenanceLogDialog",
-    "onSubmit",
-    ""
+    "MaintenanceLogDialog"
 );
 #else  // !QT_MOC_HAS_STRING_DATA
 struct qt_meta_stringdata_CLASSMaintenanceLogDialogENDCLASS_t {
-    uint offsetsAndSizes[6];
+    uint offsetsAndSizes[2];
     char stringdata0[21];
-    char stringdata1[9];
-    char stringdata2[1];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_CLASSMaintenanceLogDialogENDCLASS_t::offsetsAndSizes) + ofs), len 
 Q_CONSTINIT static const qt_meta_stringdata_CLASSMaintenanceLogDialogENDCLASS_t qt_meta_stringdata_CLASSMaintenanceLogDialogENDCLASS = {
     {
-        QT_MOC_LITERAL(0, 20),  // "MaintenanceLogDialog"
-        QT_MOC_LITERAL(21, 8),  // "onSubmit"
-        QT_MOC_LITERAL(30, 0)   // ""
+        QT_MOC_LITERAL(0, 20)   // "MaintenanceLogDialog"
     },
-    "MaintenanceLogDialog",
-    "onSubmit",
-    ""
+    "MaintenanceLogDialog"
 };
 #undef QT_MOC_LITERAL
 #endif // !QT_MOC_HAS_STRING_DATA
@@ -72,18 +63,12 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSMaintenanceLogDialogENDCLASS[] =
       11,       // revision
        0,       // classname
        0,    0, // classinfo
-       1,   14, // methods
+       0,    0, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
        0,       // flags
        0,       // signalCount
-
- // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    0,   20,    2, 0x08,    1 /* Private */,
-
- // slots: parameters
-    QMetaType::Void,
 
        0        // eod
 };
@@ -96,23 +81,16 @@ Q_CONSTINIT const QMetaObject MaintenanceLogDialog::staticMetaObject = { {
     nullptr,
     qt_incomplete_metaTypeArray<qt_meta_stringdata_CLASSMaintenanceLogDialogENDCLASS_t,
         // Q_OBJECT / Q_GADGET
-        QtPrivate::TypeAndForceComplete<MaintenanceLogDialog, std::true_type>,
-        // method 'onSubmit'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>
+        QtPrivate::TypeAndForceComplete<MaintenanceLogDialog, std::true_type>
     >,
     nullptr
 } };
 
 void MaintenanceLogDialog::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
-    if (_c == QMetaObject::InvokeMetaMethod) {
-        auto *_t = static_cast<MaintenanceLogDialog *>(_o);
-        (void)_t;
-        switch (_id) {
-        case 0: _t->onSubmit(); break;
-        default: ;
-        }
-    }
+    (void)_o;
+    (void)_id;
+    (void)_c;
     (void)_a;
 }
 
@@ -132,17 +110,6 @@ void *MaintenanceLogDialog::qt_metacast(const char *_clname)
 int MaintenanceLogDialog::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 {
     _id = QDialog::qt_metacall(_c, _id, _a);
-    if (_id < 0)
-        return _id;
-    if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
-            qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
-    } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
-            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 1;
-    }
     return _id;
 }
 QT_WARNING_POP

@@ -1,6 +1,3 @@
-file(REMOVE_RECURSE
-  "CMakeFiles/AssetCore_autogen_timestamp_deps"
-)
 
 # Per-language clean rules from dependency scanning.
 foreach(lang )

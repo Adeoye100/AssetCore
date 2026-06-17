@@ -1,10 +1,8 @@
-#ifndef DASHBOARDPAGE_H
-#define DASHBOARDPAGE_H
-
-class DashboardPage
-{
+#pragma once
+#include <QWidget>
+class DashboardPage : public QWidget {
+    Q_OBJECT
 public:
-    DashboardPage();
+    explicit DashboardPage(QWidget* parent = nullptr);
+    void refresh();
 };
-
-#endif // DASHBOARDPAGE_H

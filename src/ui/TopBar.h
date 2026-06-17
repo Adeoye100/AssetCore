@@ -1,14 +1,20 @@
-#ifndef TOPBAR_H
-#define TOPBAR_H
+#pragma once
+#include <QWidget>
+#include <QLabel>
+#include <QLineEdit>
 
-#include "core/AppSettings.h"
-
-class TopBar
+class TopBar : public QWidget
 {
+    Q_OBJECT
 public:
-    TopBar();
+    explicit TopBar(QWidget* parent = nullptr);
+    void setPageTitle(const QString& title);
 
-    void render();
+signals:
+    void searchTextChanged(const QString& text);
+
+private:
+    QLabel*    m_pageTitle;
+    QLineEdit* m_searchInput;
+    QLabel*    m_userBadge;
 };
-
-#endif // TOPBAR_H
