@@ -29,9 +29,11 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
   /home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.h \
   /home/ad/Documents/CPP/QT/AMS/src/services/reportservice.cpp \
   /home/ad/Documents/CPP/QT/AMS/src/services/reportservice.h \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/Mainwindow.cpp \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.cpp \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/SideBar.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.h \
   /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.cpp \
   /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.h \
   /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp \
@@ -50,19 +52,16 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
   /home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.h \
   /home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.cpp \
   /home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.h \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.cpp \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.h \
   /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp \
   /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.cpp \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.h \
   /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.cpp \
   /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/mainwindow.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
   /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp \
   /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/topbar.cpp \
-  /home/ad/Documents/CPP/QT/AMS/src/ui/topbar.h \
   /home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp \
   /home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QAbstractTableModel \
@@ -72,7 +71,6 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
@@ -159,7 +157,928 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringconverter_base.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringliteral.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qswap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsystemdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtaggedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcoreexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtnoop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttypetraits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontmetrics.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qimage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qkeysequence.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpaintdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpalette.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixelformat.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpolygon.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qregion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextcursor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextformat.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextoption.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlineedit.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstackedwidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/3rdparty/kwin/FindXKB.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/FindWrapAtomic.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/FindWrapOpenGL.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6Config.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigExtras.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6Dependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6Targets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6VersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtFeature.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtFeatureCommon.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicAppleHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicCMakeHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicFindPackageHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicPluginHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicTargetHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicTestHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/QtInstallPaths.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusMacros.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QComposePlatformInputContextPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGifPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGifPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGifPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGtk3ThemePluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGtk3ThemePluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGtk3ThemePluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGtk3ThemePluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QICOPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QICOPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QJpegPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QJpegPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QPdfPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QPdfPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QPdfPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QPdfPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandEglPlatformIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandEglPlatformIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandEglPlatformIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandEglPlatformIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportPlugins.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6QCupsPrinterSupportPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6QCupsPrinterSupportPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6QCupsPrinterSupportPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6QCupsPrinterSupportPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlPlugins.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6SqlVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsAdditionalTargetInfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersionImpl.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-relwithdebinfo.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
+  /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
+  /usr/bin/cmake \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/share/cmake-3.28/Modules/CMakeCXXCompiler.cmake.in \
+  /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp \
+  /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeCompilerIdDetection.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeDetermineCompileFeatures.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeDetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeFindBinUtils.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeParseImplicitIncludeInfo.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeParseImplicitLinkInfo.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeParseLibraryArchitecture.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeSystem.cmake.in \
+  /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeTestCompilerCommon.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeUnixFindMake.cmake \
+  /usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake \
+  /usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake \
+  /usr/share/cmake-3.28/Modules/CheckIncludeFileCXX.cmake \
+  /usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/ADSP-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/ARMCC-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/ARMClang-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/AppleClang-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Borland-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompilerInternal.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Cray-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/CrayClang-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Embarcadero-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Fujitsu-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/GHS-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/GNU-FindBinUtils.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/HP-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/IAR-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Intel-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/MSVC-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/NVHPC-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/NVIDIA-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/OrangeC-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/PGI-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/PathScale-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/SCO-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Tasking-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/Watcom-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/XL-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake \
+  /usr/share/cmake-3.28/Modules/FeatureSummary.cmake \
+  /usr/share/cmake-3.28/Modules/FindOpenGL.cmake \
+  /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake \
+  /usr/share/cmake-3.28/Modules/FindPackageMessage.cmake \
+  /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake \
+  /usr/share/cmake-3.28/Modules/FindThreads.cmake \
+  /usr/share/cmake-3.28/Modules/FindVulkan.cmake \
+  /usr/share/cmake-3.28/Modules/GNUInstallDirs.cmake \
+  /usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake \
+  /usr/share/cmake-3.28/Modules/Internal/CheckFlagCommonConfig.cmake \
+  /usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake \
+  /usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake \
+  /usr/share/cmake-3.28/Modules/MacroAddFileDependencies.cmake \
+  /usr/share/cmake-3.28/Modules/Platform/Linux-Determine-CXX.cmake \
+  /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake \
+  /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake \
+  /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake \
+  /usr/share/cmake-3.28/Modules/Platform/Linux.cmake \
+  /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake \
+  /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
+  AssetCore_autogen/moc_predefs.h \
+  CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
+  CMakeFiles/3.28.3/CMakeSystem.cmake \
+  /home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.h \
+  /home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
+  /home/ad/Documents/CPP/QT/AMS/src/core/database.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/core/database.h \
+  /home/ad/Documents/CPP/QT/AMS/src/main.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.h \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assignmentmodel.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assignmentmodel.h \
+  /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/services/employeeservice.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/reportservice.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/services/reportservice.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/SideBar.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/statusbadge.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/statusbadge.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
+  /home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp \
+  /home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QAbstractTableModel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconstructormacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qgenericatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmargins.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpoint.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
@@ -927,6 +1846,2707 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
   /usr/share/cmake-3.28/Modules/Platform/Linux.cmake \
   /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake
 
+CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: AssetCore_autogen/mocs_compilation.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/employeeservice.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.h \
+  AssetCore_autogen/B5Z46MD4B7/moc_assetformdialog.cpp \
+  AssetCore_autogen/B5Z46MD4B7/moc_assetlistpage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.h \
+  AssetCore_autogen/D23IOS42W3/moc_KpiCard.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.h \
+  AssetCore_autogen/DFYB2GAN4A/moc_filtercombo.cpp \
+  AssetCore_autogen/DFYB2GAN4A/moc_toastwidget.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assignmentmodel.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
+  AssetCore_autogen/EVB4XBIWDH/moc_AssignDialog.cpp \
+  AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.h \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.h \
+  /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.h \
+  AssetCore_autogen/M4YTXQ7V2H/moc_assettablemodel.cpp \
+  AssetCore_autogen/M4YTXQ7V2H/moc_maintenancemodel.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
+  AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/SideBar.h \
+  AssetCore_autogen/YPKJ5OE7LN/moc_MainWindow.cpp \
+  AssetCore_autogen/YPKJ5OE7LN/moc_SideBar.cpp \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QAbstractTableModel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconstructormacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qgenericatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmargins.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpoint.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringconverter_base.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringliteral.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qswap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsystemdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtaggedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcoreexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmochelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtnoop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttypetraits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontmetrics.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qimage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qkeysequence.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpaintdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpalette.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixelformat.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpolygon.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qregion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextcursor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextformat.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextoption.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlineedit.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstackedwidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/AssetCore.dir/src/core/database.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/core/database.cpp \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconstructormacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qgenericatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringconverter_base.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringliteral.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qswap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsystemdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtaggedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcoreexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtnoop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttypetraits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/AssetCore.dir/src/main.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/main.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/core/database.h \
+  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDir \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStandardPaths \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconstructormacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication_platform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdir.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeventloop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfile.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfiledevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfileinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qgenericatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmargins.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpoint.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstandardpaths.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringconverter_base.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringliteral.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qswap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsystemdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtaggedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcoreexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtnoop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttypetraits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFontDatabase \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontdatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontmetrics.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication_platform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qimage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputmethod.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qkeysequence.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpaintdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpalette.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixelformat.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpolygon.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qregion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QApplication \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qapplication.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstackedwidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_ios.h \
+  /usr/include/c++/13/bits/basic_ios.tcc \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/codecvt.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fs_dir.h \
+  /usr/include/c++/13/bits/fs_fwd.h \
+  /usr/include/c++/13/bits/fs_ops.h \
+  /usr/include/c++/13/bits/fs_path.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/istream.tcc \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/locale_conv.h \
+  /usr/include/c++/13/bits/locale_facets.h \
+  /usr/include/c++/13/bits/locale_facets.tcc \
+  /usr/include/c++/13/bits/locale_facets_nonio.h \
+  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream.tcc \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/quoted_string.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/sstream.tcc \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/codecvt \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/cwctype \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/filesystem \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iomanip \
+  /usr/include/c++/13/ios \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/istream \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/locale \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/ostream \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/sstream \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/libintl.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/AssetCore.dir/src/models/assettablemodel.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.h \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QAbstractTableModel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconstructormacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qgenericatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringconverter_base.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringliteral.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qswap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsystemdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtaggedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcoreexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtnoop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttypetraits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/AssetCore.dir/src/models/assignmentmodel.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/models/assignmentmodel.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/models/assignmentmodel.h \
+  /usr/include/stdc-predef.h
+
+CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.h \
+  /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QAbstractTableModel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QLocale \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconstructormacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qgenericatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringconverter_base.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringliteral.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qswap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsystemdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtaggedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcoreexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtnoop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttypetraits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp \
+  /home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
+  /home/ad/Documents/CPP/QT/AMS/src/core/database.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconstructormacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qgenericatomic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringconverter_base.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringliteral.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qswap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsystemdetection.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtaggedpointer.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcoreexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtnoop.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttypetraits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/assert.h \
+  /usr/include/c++/13/algorithm \
+  /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
+  /usr/include/c++/13/backward/auto_ptr.h \
+  /usr/include/c++/13/backward/binders.h \
+  /usr/include/c++/13/bit \
+  /usr/include/c++/13/bits/algorithmfwd.h \
+  /usr/include/c++/13/bits/align.h \
+  /usr/include/c++/13/bits/alloc_traits.h \
+  /usr/include/c++/13/bits/allocated_ptr.h \
+  /usr/include/c++/13/bits/allocator.h \
+  /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/basic_string.h \
+  /usr/include/c++/13/bits/basic_string.tcc \
+  /usr/include/c++/13/bits/char_traits.h \
+  /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/chrono.h \
+  /usr/include/c++/13/bits/concept_check.h \
+  /usr/include/c++/13/bits/cpp_type_traits.h \
+  /usr/include/c++/13/bits/cxxabi_forced.h \
+  /usr/include/c++/13/bits/cxxabi_init_exception.h \
+  /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
+  /usr/include/c++/13/bits/exception.h \
+  /usr/include/c++/13/bits/exception_defines.h \
+  /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/functexcept.h \
+  /usr/include/c++/13/bits/functional_hash.h \
+  /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
+  /usr/include/c++/13/bits/invoke.h \
+  /usr/include/c++/13/bits/ios_base.h \
+  /usr/include/c++/13/bits/list.tcc \
+  /usr/include/c++/13/bits/locale_classes.h \
+  /usr/include/c++/13/bits/locale_classes.tcc \
+  /usr/include/c++/13/bits/localefwd.h \
+  /usr/include/c++/13/bits/memory_resource.h \
+  /usr/include/c++/13/bits/memoryfwd.h \
+  /usr/include/c++/13/bits/move.h \
+  /usr/include/c++/13/bits/nested_exception.h \
+  /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
+  /usr/include/c++/13/bits/ostream_insert.h \
+  /usr/include/c++/13/bits/parse_numbers.h \
+  /usr/include/c++/13/bits/postypes.h \
+  /usr/include/c++/13/bits/predefined_ops.h \
+  /usr/include/c++/13/bits/ptr_traits.h \
+  /usr/include/c++/13/bits/range_access.h \
+  /usr/include/c++/13/bits/refwrap.h \
+  /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/shared_ptr.h \
+  /usr/include/c++/13/bits/shared_ptr_atomic.h \
+  /usr/include/c++/13/bits/shared_ptr_base.h \
+  /usr/include/c++/13/bits/specfun.h \
+  /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
+  /usr/include/c++/13/bits/stl_algo.h \
+  /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
+  /usr/include/c++/13/bits/stl_construct.h \
+  /usr/include/c++/13/bits/stl_function.h \
+  /usr/include/c++/13/bits/stl_heap.h \
+  /usr/include/c++/13/bits/stl_iterator.h \
+  /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/13/bits/stl_iterator_base_types.h \
+  /usr/include/c++/13/bits/stl_list.h \
+  /usr/include/c++/13/bits/stl_map.h \
+  /usr/include/c++/13/bits/stl_multimap.h \
+  /usr/include/c++/13/bits/stl_numeric.h \
+  /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/13/bits/stl_relops.h \
+  /usr/include/c++/13/bits/stl_tempbuf.h \
+  /usr/include/c++/13/bits/stl_tree.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
+  /usr/include/c++/13/bits/stream_iterator.h \
+  /usr/include/c++/13/bits/streambuf.tcc \
+  /usr/include/c++/13/bits/streambuf_iterator.h \
+  /usr/include/c++/13/bits/string_view.tcc \
+  /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
+  /usr/include/c++/13/bits/uses_allocator.h \
+  /usr/include/c++/13/bits/uses_allocator_args.h \
+  /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
+  /usr/include/c++/13/cctype \
+  /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/chrono \
+  /usr/include/c++/13/clocale \
+  /usr/include/c++/13/cmath \
+  /usr/include/c++/13/compare \
+  /usr/include/c++/13/cstddef \
+  /usr/include/c++/13/cstdint \
+  /usr/include/c++/13/cstdio \
+  /usr/include/c++/13/cstdlib \
+  /usr/include/c++/13/cstring \
+  /usr/include/c++/13/ctime \
+  /usr/include/c++/13/cwchar \
+  /usr/include/c++/13/debug/assertions.h \
+  /usr/include/c++/13/debug/debug.h \
+  /usr/include/c++/13/exception \
+  /usr/include/c++/13/ext/aligned_buffer.h \
+  /usr/include/c++/13/ext/alloc_traits.h \
+  /usr/include/c++/13/ext/atomicity.h \
+  /usr/include/c++/13/ext/concurrence.h \
+  /usr/include/c++/13/ext/numeric_traits.h \
+  /usr/include/c++/13/ext/string_conversions.h \
+  /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/functional \
+  /usr/include/c++/13/initializer_list \
+  /usr/include/c++/13/iosfwd \
+  /usr/include/c++/13/iterator \
+  /usr/include/c++/13/limits \
+  /usr/include/c++/13/list \
+  /usr/include/c++/13/map \
+  /usr/include/c++/13/memory \
+  /usr/include/c++/13/new \
+  /usr/include/c++/13/numeric \
+  /usr/include/c++/13/optional \
+  /usr/include/c++/13/pstl/execution_defs.h \
+  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/13/pstl/glue_memory_defs.h \
+  /usr/include/c++/13/pstl/glue_numeric_defs.h \
+  /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/ratio \
+  /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stdlib.h \
+  /usr/include/c++/13/streambuf \
+  /usr/include/c++/13/string \
+  /usr/include/c++/13/string_view \
+  /usr/include/c++/13/system_error \
+  /usr/include/c++/13/tr1/bessel_function.tcc \
+  /usr/include/c++/13/tr1/beta_function.tcc \
+  /usr/include/c++/13/tr1/ell_integral.tcc \
+  /usr/include/c++/13/tr1/exp_integral.tcc \
+  /usr/include/c++/13/tr1/gamma.tcc \
+  /usr/include/c++/13/tr1/hypergeometric.tcc \
+  /usr/include/c++/13/tr1/legendre_function.tcc \
+  /usr/include/c++/13/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/13/tr1/poly_hermite.tcc \
+  /usr/include/c++/13/tr1/poly_laguerre.tcc \
+  /usr/include/c++/13/tr1/riemann_zeta.tcc \
+  /usr/include/c++/13/tr1/special_function_util.h \
+  /usr/include/c++/13/tuple \
+  /usr/include/c++/13/type_traits \
+  /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
+  /usr/include/c++/13/utility \
+  /usr/include/c++/13/variant \
+  /usr/include/c++/13/vector \
+  /usr/include/c++/13/version \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/limits.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/time.h \
+  /usr/include/wchar.h \
+  /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/sched.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/timex.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h:
+
+/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
+
+/usr/include/c++/13/sstream:
+
+/usr/include/c++/13/filesystem:
+
+/usr/include/c++/13/codecvt:
+
+/usr/include/c++/13/bits/sstream.tcc:
+
+/usr/include/c++/13/bits/locale_facets_nonio.tcc:
+
+/usr/include/c++/13/bits/locale_facets.tcc:
+
+/usr/include/c++/13/bits/fs_ops.h:
+
+/usr/include/c++/13/bits/codecvt.h:
+
+/usr/include/c++/13/bits/basic_ios.tcc:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication_platform.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontdatabase.h:
+
+/usr/include/c++/13/bits/locale_facets.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFontDatabase:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfile.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError:
+
+/usr/include/c++/13/istream:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h:
+
+/usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h:
+
+/usr/include/x86_64-linux-gnu/bits/iscanonical.h:
+
+/usr/include/x86_64-linux-gnu/bits/fp-logb.h:
+
+/usr/include/x86_64-linux-gnu/bits/fp-fast.h:
+
+/usr/include/c++/13/version:
+
+/usr/include/c++/13/stdlib.h:
+
+AssetCore_autogen/YPKJ5OE7LN/moc_SideBar.cpp:
+
+AssetCore_autogen/M4YTXQ7V2H/moc_assettablemodel.cpp:
+
+AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp:
+
+AssetCore_autogen/EVB4XBIWDH/moc_AssignDialog.cpp:
+
+AssetCore_autogen/DFYB2GAN4A/moc_filtercombo.cpp:
+
+AssetCore_autogen/B5Z46MD4B7/moc_assetlistpage.cpp:
 
 /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake:
 
@@ -949,6 +4569,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/share/cmake-3.28/Modules/FindOpenGL.cmake:
 
 /usr/share/cmake-3.28/Modules/FeatureSummary.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug:
 
 /usr/share/cmake-3.28/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake:
 
@@ -980,6 +4602,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /usr/share/cmake-3.28/Modules/Compiler/Embarcadero-DetermineCompiler.cmake:
 
+/usr/include/x86_64-linux-gnu/bits/math-vector.h:
+
 /usr/share/cmake-3.28/Modules/Compiler/Cray-DetermineCompiler.cmake:
 
 /usr/share/cmake-3.28/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake:
@@ -996,6 +4620,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /usr/share/cmake-3.28/Modules/CMakeTestCompilerCommon.cmake:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDir:
+
 /usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:
 
 /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake:
@@ -1003,6 +4629,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/share/cmake-3.28/Modules/CMakeSystem.cmake.in:
 
 /usr/share/cmake-3.28/Modules/CMakeParseImplicitLinkInfo.cmake:
+
+AssetCore_autogen/B5Z46MD4B7/moc_assetformdialog.cpp:
 
 /usr/share/cmake-3.28/Modules/CMakeParseImplicitIncludeInfo.cmake:
 
@@ -1023,6 +4651,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:
 
 /usr/include/x86_64-linux-gnu/sys/types.h:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h:
 
 /usr/share/cmake-3.28/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake:
 
@@ -1048,6 +4678,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
 
+/usr/include/c++/13/ios:
+
 /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/error_t.h:
@@ -1072,9 +4704,13 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /usr/include/x86_64-linux-gnu/bits/struct_mutex.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h:
+
 /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h:
 
 /usr/include/x86_64-linux-gnu/bits/stdint-least.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:
 
@@ -1105,6 +4741,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/include/x86_64-linux-gnu/bits/errno.h:
 
 /usr/include/x86_64-linux-gnu/bits/endianness.h:
+
+/usr/include/x86_64-linux-gnu/bits/mathcalls.h:
 
 /usr/include/x86_64-linux-gnu/bits/endian.h:
 
@@ -1170,6 +4808,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /usr/include/c++/13/list:
 
+AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp:
+
 /usr/include/c++/13/initializer_list:
 
 /usr/include/c++/13/ext/concurrence.h:
@@ -1187,6 +4827,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/include/limits.h:
 
 /usr/include/c++/13/cstdlib:
+
+/usr/include/math.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h:
 
@@ -1214,6 +4856,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /usr/include/c++/13/bits/uniform_int_dist.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication_platform.h:
+
 /usr/include/c++/13/cerrno:
 
 /usr/include/c++/13/bits/stringfwd.h:
@@ -1231,6 +4875,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/include/c++/13/bits/stl_pair.h:
 
 /usr/include/c++/13/bits/stl_numeric.h:
+
+/usr/include/c++/13/locale:
 
 /usr/include/c++/13/bits/stl_map.h:
 
@@ -1295,6 +4941,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/include/c++/13/bits/locale_classes.tcc:
 
 /usr/include/c++/13/bits/locale_classes.h:
+
+AssetCore_autogen/M4YTXQ7V2H/moc_maintenancemodel.cpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
@@ -1362,11 +5010,15 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake:
 
 /usr/include/c++/13/cctype:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersionImpl.cmake:
+
+/usr/include/c++/13/bits/fs_path.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake:
 
@@ -1392,13 +5044,11 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets.cmake:
 
+/usr/include/libintl.h:
+
 /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginConfig.cmake:
-
-/usr/include/c++/13/bits/ptr_traits.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit:
 
@@ -1432,6 +5082,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextformat.h:
 
+/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp:
+
 /usr/share/cmake-3.28/Modules/Platform/Linux.cmake:
 
 /usr/include/c++/13/bits/unordered_map.h:
@@ -1444,11 +5096,15 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginConfig.cmake:
 
+/usr/include/c++/13/bits/locale_facets_nonio.h:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontmetrics.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginConfig.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h:
 
@@ -1470,6 +5126,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversion.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputmethod.h:
+
 /usr/include/alloca.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h:
@@ -1490,13 +5148,13 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginAdditionalTargetInfo.cmake:
 
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginAdditionalTargetInfo.cmake:
-
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h:
+/usr/include/wctype.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h:
 
 /usr/include/pthread.h:
 
@@ -1508,7 +5166,11 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h:
+
+/usr/include/c++/13/bits/basic_ios.h:
 
 /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompilerInternal.cmake:
 
@@ -1526,11 +5188,15 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasicatomic.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeventloop.h:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusConfigVersion.cmake:
+
+/usr/include/c++/13/pstl/pstl_config.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h:
 
@@ -1540,11 +5206,11 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h:
 
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusDependencies.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginConfig.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtpreprocessorsupport.h:
 
@@ -1594,6 +5260,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent:
 
+/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiTargets-relwithdebinfo.cmake:
 
 /usr/include/c++/13/bits/stl_iterator_base_funcs.h:
@@ -1609,6 +5277,10 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-relwithdebinfo.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginConfig.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h:
 
@@ -1631,6 +5303,8 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/include/linux/limits.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h:
+
+/usr/include/x86_64-linux-gnu/bits/flt-eval-method.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtextstream.h:
 
@@ -1664,23 +5338,27 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsVersionlessTargets.cmake:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtconfigmacros.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h:
+/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.h:
 
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLConfig.cmake:
+/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.h:
 
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake:
+/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake:
 
-/home/ad/Documents/CPP/QT/AMS/src/ui/mainwindow.h:
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusVersionlessTargets.cmake:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h:
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h:
+/usr/include/x86_64-linux-gnu/bits/types.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h:
 
-/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.cpp:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect:
+
+/usr/include/c++/13/bits/stl_multimap.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets-relwithdebinfo.cmake:
 
 /usr/include/c++/13/bits/invoke.h:
 
@@ -1694,6 +5372,12 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qkeysequence.h:
 
+/usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h:
@@ -1704,17 +5388,21 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.cpp:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusTargets.cmake:
+
 /usr/include/x86_64-linux-gnu/gnu/stubs-64.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdir.h:
+
 /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtenvironmentvariables.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusTargets.cmake:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfiledevice.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation:
 
@@ -1740,6 +5428,20 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h:
 
+/usr/include/c++/13/bits/quoted_string.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton:
+
+/usr/include/x86_64-linux-gnu/bits/time64.h:
+
+/usr/include/c++/13/ext/type_traits.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake:
+
+/usr/include/c++/13/bits/fs_dir.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstandardpaths.h:
+
 /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h:
@@ -1756,6 +5458,10 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp:
 
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginAdditionalTargetInfo.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake:
 
 /usr/include/c++/13/tr1/beta_function.tcc:
@@ -1763,6 +5469,16 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QICOPluginTargets.cmake:
+
+/home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.h:
+
+/usr/include/x86_64-linux-gnu/gnu/stubs.h:
+
+/usr/include/c++/13/bits/erase_if.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsDependencies.cmake:
 
 /usr/share/cmake-3.28/Modules/CMakeParseLibraryArchitecture.cmake:
 
@@ -1773,14 +5489,6 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersion.cmake:
-
-/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.cpp:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicAppleHelpers.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h:
 
 /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h:
 
@@ -1797,16 +5505,6 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpolygon.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtdeprecationmarkers.h:
-
-/home/ad/Documents/CPP/QT/AMS/src/ui/Mainwindow.cpp:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h:
-
-/usr/include/x86_64-linux-gnu/bits/wordsize.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginAdditionalTargetInfo.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake:
 
@@ -1826,11 +5524,15 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 
 /home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication.h:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsysinfo.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-relwithdebinfo.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake:
+
+/usr/include/c++/13/bits/fs_fwd.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpalette.h:
 
@@ -1839,16 +5541,6 @@ AssetCore_autogen/timestamp: /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt \
 /usr/include/c++/13/bits/hashtable_policy.h:
 
 /home/ad/Documents/CPP/QT/AMS/CMakeLists.txt:
-
-/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
-
-/usr/include/c++/13/bits/exception_ptr.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextcursor.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-relwithdebinfo.cmake:
 
 CMakeFiles/3.28.3/CMakeSystem.cmake:
 
@@ -1864,7 +5556,47 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.cpp:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmochelpers.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h:
+
+/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLConfig.cmake:
+
+/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+
+/usr/include/c++/13/bits/exception_ptr.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextcursor.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-relwithdebinfo.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h:
+
+/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget:
+
+/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h:
+
 /home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h:
+
+/usr/share/cmake-3.28/Modules/Compiler/Intel-DetermineCompiler.cmake:
+
+/home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.cpp:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit:
+
+/home/ad/Documents/CPP/QT/AMS/src/services/employeeservice.h:
+
+/home/ad/Documents/CPP/QT/AMS/src/services/reportservice.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:
 
 /usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake:
 
@@ -1878,17 +5610,21 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h:
+
+/usr/include/c++/13/ostream:
+
 /home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtcore-config.h:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake:
 
-/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.h:
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginAdditionalTargetInfo.cmake:
 
-/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets.cmake:
+/home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp:
 
 /home/ad/Documents/CPP/QT/AMS/src/core/database.cpp:
 
@@ -1906,43 +5642,19 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp:
 
+AssetCore_autogen/DFYB2GAN4A/moc_toastwidget.cpp:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList:
-
-/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp:
-
-/usr/share/cmake-3.28/Modules/Compiler/Intel-DetermineCompiler.cmake:
-
-/home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.cpp:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit:
-
-/home/ad/Documents/CPP/QT/AMS/src/services/employeeservice.h:
-
-/home/ad/Documents/CPP/QT/AMS/src/services/reportservice.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpaintdevice.h:
 
-/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.cpp:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h:
+/usr/include/x86_64-linux-gnu/bits/wordsize.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h:
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSX11IntegrationPluginAdditionalTargetInfo.cmake:
 
-/usr/include/stdio.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginConfig.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtFeature.cmake:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfileinfo.h:
 
 /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.h:
 
@@ -1950,19 +5662,9 @@ CMakeFiles/3.28.3/CMakeCXXCompiler.cmake:
 
 /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.h:
 
+AssetCore_autogen/YPKJ5OE7LN/moc_MainWindow.cpp:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h:
-
-/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp:
-
-/home/ad/Documents/CPP/QT/AMS/src/ui/topbar.h:
-
-/usr/include/x86_64-linux-gnu/bits/setjmp.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
-
-/home/ad/Documents/CPP/QT/AMS/src/core/Types.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets.cmake:
 
@@ -1992,7 +5694,11 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfig.cmake:
 
+/usr/include/c++/13/bits/istream.tcc:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets.cmake:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qforeach.h:
 
@@ -2014,7 +5720,17 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic.h:
 
+AssetCore_autogen/D23IOS42W3/moc_KpiCard.cpp:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginConfig.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QApplication:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringalgorithms.h:
+
+/home/ad/Documents/CPP/QT/AMS/src/services/reportservice.cpp:
 
 /usr/include/c++/13/typeinfo:
 
@@ -2032,31 +5748,59 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h:
 
+/usr/include/c++/13/bits/locale_conv.h:
+
 /usr/include/x86_64-linux-gnu/bits/stdio_lim.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixelformat.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompilerdetection.h:
 
-/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.h:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h:
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList:
 
-/home/ad/Documents/CPP/QT/AMS/src/ui/topbar.cpp:
+/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp:
+
+/usr/include/x86_64-linux-gnu/bits/setjmp.h:
+
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qassert.h:
+
+/home/ad/Documents/CPP/QT/AMS/src/core/Types.h:
+
+/usr/include/stdio.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginConfig.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtFeature.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog:
 
+/usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qimage.h:
+
+/usr/include/c++/13/iomanip:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qconfig.h:
 
 /usr/include/c++/13/utility:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h:
+
+/usr/include/c++/13/cwctype:
 
 /usr/share/cmake-3.28/Modules/Compiler/GNU-FindBinUtils.cmake:
 
@@ -2071,34 +5815,6 @@ AssetCore_autogen/moc_predefs.h:
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsConfigVersionImpl.cmake:
-
-/usr/include/x86_64-linux-gnu/bits/types.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect:
-
-/usr/include/c++/13/bits/stl_multimap.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets-relwithdebinfo.cmake:
-
-/home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.h:
-
-/usr/include/x86_64-linux-gnu/gnu/stubs.h:
-
-/usr/include/c++/13/bits/erase_if.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsDependencies.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigExtras.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList:
 
@@ -2124,7 +5840,11 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h:
 
-/home/ad/Documents/CPP/QT/AMS/src/services/reportservice.cpp:
+/usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGtk3ThemePluginAdditionalTargetInfo.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h:
 
@@ -2142,11 +5862,17 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h:
 
-/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.h:
-
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h:
+
+/usr/include/c++/13/bits/ptr_traits.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets.cmake:
+
+/home/ad/Documents/CPP/QT/AMS/src/ui/SideBar.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStandardPaths:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h:
 
@@ -2174,8 +5900,6 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h:
-
 /usr/share/cmake-3.28/Modules/Compiler/ADSP-DetermineCompiler.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfunctionpointer.h:
@@ -2187,34 +5911,6 @@ AssetCore_autogen/moc_predefs.h:
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerfwd.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h:
-
-/usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton:
-
-/usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qatomic_cxx11.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QGtk3ThemePluginAdditionalTargetInfo.cmake:
-
-/usr/include/x86_64-linux-gnu/bits/time64.h:
-
-/usr/include/c++/13/ext/type_traits.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake:
-
-/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginConfig.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-relwithdebinfo.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView:
 
@@ -2243,6 +5939,8 @@ AssetCore_autogen/moc_predefs.h:
 /usr/share/cmake-3.28/Modules/Compiler/MSVC-DetermineCompiler.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h:
 
 /usr/include/c++/13/bits/hashtable.h:
 
@@ -2290,11 +5988,17 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/FindWrapAtomic.cmake:
 
-/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h:
-
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/Qt6ConfigExtras.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginTargets.cmake:
 
 /usr/share/cmake-3.28/Modules/GNUInstallDirs.cmake:
 
@@ -2305,6 +6009,10 @@ AssetCore_autogen/moc_predefs.h:
 /home/ad/Documents/CPP/QT/AMS/src/models/assignmentmodel.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicAppleHelpers.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:
 
@@ -2349,6 +6057,8 @@ AssetCore_autogen/moc_predefs.h:
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsTargets.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsVersionlessTargets.cmake:
+
+/usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h:
 
 /usr/include/c++/13/ext/alloc_traits.h:
 
@@ -2400,6 +6110,8 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.h:
 
+/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-relwithdebinfo.cmake:
@@ -2422,12 +6134,6 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusTargets-relwithdebinfo.cmake:
 
-/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusVersionlessTargets.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake:
-
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsAdditionalTargetInfo.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersion.cmake:
@@ -2436,9 +6142,13 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets-relwithdebinfo.cmake:
 
+/home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QLinuxFbIntegrationPluginAdditionalTargetInfo.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets.cmake:
+
+AssetCore_autogen/mocs_compilation.cpp:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h:
 
@@ -2453,6 +6163,8 @@ AssetCore_autogen/moc_predefs.h:
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets-relwithdebinfo.cmake:
+
+/usr/include/c++/13/bits/ostream.tcc:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h:
 
@@ -2594,6 +6306,8 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets.cmake:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QLocale:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h:
 
 /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs_impl.h:
@@ -2601,6 +6315,8 @@ AssetCore_autogen/moc_predefs.h:
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QPdfPluginConfig.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QPdfPluginTargets-relwithdebinfo.cmake:
+
+/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qapplication.h:
 
 /usr/share/cmake-3.28/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake:
 
@@ -2710,9 +6426,15 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets.cmake:
 
+/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont:
+
 /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginAdditionalTargetInfo.cmake:
+
+/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
+
+/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargets.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsAdditionalTargetInfo.cmake:
 
@@ -2730,6 +6452,8 @@ AssetCore_autogen/moc_predefs.h:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLDependencies.cmake:
 
+/usr/include/x86_64-linux-gnu/sys/single_threaded.h:
+
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLTargets-relwithdebinfo.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6DBus/Qt6DBusConfigVersionImpl.cmake:
@@ -2743,10 +6467,6 @@ AssetCore_autogen/moc_predefs.h:
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake:
 
 /home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6PrintSupport/Qt6QCupsPrinterSupportPluginAdditionalTargetInfo.cmake:
-
-/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h:
-
-/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginAdditionalTargetInfo.cmake:
 
 /usr/include/c++/13/bits/shared_ptr_atomic.h:
 

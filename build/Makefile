@@ -467,53 +467,53 @@ src/services/reportservice.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.s
 .PHONY : src/services/reportservice.cpp.s
 
-src/ui/Mainwindow.o: src/ui/Mainwindow.cpp.o
-.PHONY : src/ui/Mainwindow.o
+src/ui/MainWindow.o: src/ui/MainWindow.cpp.o
+.PHONY : src/ui/MainWindow.o
 
 # target to build an object file
-src/ui/Mainwindow.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Mainwindow.cpp.o
-.PHONY : src/ui/Mainwindow.cpp.o
+src/ui/MainWindow.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o
+.PHONY : src/ui/MainWindow.cpp.o
 
-src/ui/Mainwindow.i: src/ui/Mainwindow.cpp.i
-.PHONY : src/ui/Mainwindow.i
+src/ui/MainWindow.i: src/ui/MainWindow.cpp.i
+.PHONY : src/ui/MainWindow.i
 
 # target to preprocess a source file
-src/ui/Mainwindow.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Mainwindow.cpp.i
-.PHONY : src/ui/Mainwindow.cpp.i
+src/ui/MainWindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.i
+.PHONY : src/ui/MainWindow.cpp.i
 
-src/ui/Mainwindow.s: src/ui/Mainwindow.cpp.s
-.PHONY : src/ui/Mainwindow.s
+src/ui/MainWindow.s: src/ui/MainWindow.cpp.s
+.PHONY : src/ui/MainWindow.s
 
 # target to generate assembly for a file
-src/ui/Mainwindow.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Mainwindow.cpp.s
-.PHONY : src/ui/Mainwindow.cpp.s
+src/ui/MainWindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.s
+.PHONY : src/ui/MainWindow.cpp.s
 
-src/ui/Sidebar.o: src/ui/Sidebar.cpp.o
-.PHONY : src/ui/Sidebar.o
+src/ui/TopBar.o: src/ui/TopBar.cpp.o
+.PHONY : src/ui/TopBar.o
 
 # target to build an object file
-src/ui/Sidebar.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.o
-.PHONY : src/ui/Sidebar.cpp.o
+src/ui/TopBar.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o
+.PHONY : src/ui/TopBar.cpp.o
 
-src/ui/Sidebar.i: src/ui/Sidebar.cpp.i
-.PHONY : src/ui/Sidebar.i
+src/ui/TopBar.i: src/ui/TopBar.cpp.i
+.PHONY : src/ui/TopBar.i
 
 # target to preprocess a source file
-src/ui/Sidebar.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.i
-.PHONY : src/ui/Sidebar.cpp.i
+src/ui/TopBar.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.i
+.PHONY : src/ui/TopBar.cpp.i
 
-src/ui/Sidebar.s: src/ui/Sidebar.cpp.s
-.PHONY : src/ui/Sidebar.s
+src/ui/TopBar.s: src/ui/TopBar.cpp.s
+.PHONY : src/ui/TopBar.s
 
 # target to generate assembly for a file
-src/ui/Sidebar.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.s
-.PHONY : src/ui/Sidebar.cpp.s
+src/ui/TopBar.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.s
+.PHONY : src/ui/TopBar.cpp.s
 
 src/ui/assets/assetdetailpage.o: src/ui/assets/assetdetailpage.cpp.o
 .PHONY : src/ui/assets/assetdetailpage.o
@@ -731,29 +731,29 @@ src/ui/components/toastwidget.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.s
 .PHONY : src/ui/components/toastwidget.cpp.s
 
-src/ui/dashboard/activityfeed.o: src/ui/dashboard/activityfeed.cpp.o
-.PHONY : src/ui/dashboard/activityfeed.o
+src/ui/dashboard/ActivityFeed.o: src/ui/dashboard/ActivityFeed.cpp.o
+.PHONY : src/ui/dashboard/ActivityFeed.o
 
 # target to build an object file
-src/ui/dashboard/activityfeed.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/activityfeed.cpp.o
-.PHONY : src/ui/dashboard/activityfeed.cpp.o
+src/ui/dashboard/ActivityFeed.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o
+.PHONY : src/ui/dashboard/ActivityFeed.cpp.o
 
-src/ui/dashboard/activityfeed.i: src/ui/dashboard/activityfeed.cpp.i
-.PHONY : src/ui/dashboard/activityfeed.i
+src/ui/dashboard/ActivityFeed.i: src/ui/dashboard/ActivityFeed.cpp.i
+.PHONY : src/ui/dashboard/ActivityFeed.i
 
 # target to preprocess a source file
-src/ui/dashboard/activityfeed.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/activityfeed.cpp.i
-.PHONY : src/ui/dashboard/activityfeed.cpp.i
+src/ui/dashboard/ActivityFeed.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.i
+.PHONY : src/ui/dashboard/ActivityFeed.cpp.i
 
-src/ui/dashboard/activityfeed.s: src/ui/dashboard/activityfeed.cpp.s
-.PHONY : src/ui/dashboard/activityfeed.s
+src/ui/dashboard/ActivityFeed.s: src/ui/dashboard/ActivityFeed.cpp.s
+.PHONY : src/ui/dashboard/ActivityFeed.s
 
 # target to generate assembly for a file
-src/ui/dashboard/activityfeed.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/activityfeed.cpp.s
-.PHONY : src/ui/dashboard/activityfeed.cpp.s
+src/ui/dashboard/ActivityFeed.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.s
+.PHONY : src/ui/dashboard/ActivityFeed.cpp.s
 
 src/ui/dashboard/dashboardpage.o: src/ui/dashboard/dashboardpage.cpp.o
 .PHONY : src/ui/dashboard/dashboardpage.o
@@ -778,30 +778,6 @@ src/ui/dashboard/dashboardpage.s: src/ui/dashboard/dashboardpage.cpp.s
 src/ui/dashboard/dashboardpage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.s
 .PHONY : src/ui/dashboard/dashboardpage.cpp.s
-
-src/ui/dashboard/kpicard.o: src/ui/dashboard/kpicard.cpp.o
-.PHONY : src/ui/dashboard/kpicard.o
-
-# target to build an object file
-src/ui/dashboard/kpicard.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/kpicard.cpp.o
-.PHONY : src/ui/dashboard/kpicard.cpp.o
-
-src/ui/dashboard/kpicard.i: src/ui/dashboard/kpicard.cpp.i
-.PHONY : src/ui/dashboard/kpicard.i
-
-# target to preprocess a source file
-src/ui/dashboard/kpicard.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/kpicard.cpp.i
-.PHONY : src/ui/dashboard/kpicard.cpp.i
-
-src/ui/dashboard/kpicard.s: src/ui/dashboard/kpicard.cpp.s
-.PHONY : src/ui/dashboard/kpicard.s
-
-# target to generate assembly for a file
-src/ui/dashboard/kpicard.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/kpicard.cpp.s
-.PHONY : src/ui/dashboard/kpicard.cpp.s
 
 src/ui/maintenance/MaintenanceLogDialog.o: src/ui/maintenance/MaintenanceLogDialog.cpp.o
 .PHONY : src/ui/maintenance/MaintenanceLogDialog.o
@@ -874,30 +850,6 @@ src/ui/reports/ReportsPage.s: src/ui/reports/ReportsPage.cpp.s
 src/ui/reports/ReportsPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.s
 .PHONY : src/ui/reports/ReportsPage.cpp.s
-
-src/ui/topbar.o: src/ui/topbar.cpp.o
-.PHONY : src/ui/topbar.o
-
-# target to build an object file
-src/ui/topbar.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/topbar.cpp.o
-.PHONY : src/ui/topbar.cpp.o
-
-src/ui/topbar.i: src/ui/topbar.cpp.i
-.PHONY : src/ui/topbar.i
-
-# target to preprocess a source file
-src/ui/topbar.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/topbar.cpp.i
-.PHONY : src/ui/topbar.cpp.i
-
-src/ui/topbar.s: src/ui/topbar.cpp.s
-.PHONY : src/ui/topbar.s
-
-# target to generate assembly for a file
-src/ui/topbar.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/topbar.cpp.s
-.PHONY : src/ui/topbar.cpp.s
 
 tests/test_AssetService.o: tests/test_AssetService.cpp.o
 .PHONY : tests/test_AssetService.o
@@ -997,12 +949,12 @@ help:
 	@echo "... src/services/reportservice.o"
 	@echo "... src/services/reportservice.i"
 	@echo "... src/services/reportservice.s"
-	@echo "... src/ui/Mainwindow.o"
-	@echo "... src/ui/Mainwindow.i"
-	@echo "... src/ui/Mainwindow.s"
-	@echo "... src/ui/Sidebar.o"
-	@echo "... src/ui/Sidebar.i"
-	@echo "... src/ui/Sidebar.s"
+	@echo "... src/ui/MainWindow.o"
+	@echo "... src/ui/MainWindow.i"
+	@echo "... src/ui/MainWindow.s"
+	@echo "... src/ui/TopBar.o"
+	@echo "... src/ui/TopBar.i"
+	@echo "... src/ui/TopBar.s"
 	@echo "... src/ui/assets/assetdetailpage.o"
 	@echo "... src/ui/assets/assetdetailpage.i"
 	@echo "... src/ui/assets/assetdetailpage.s"
@@ -1030,15 +982,12 @@ help:
 	@echo "... src/ui/components/toastwidget.o"
 	@echo "... src/ui/components/toastwidget.i"
 	@echo "... src/ui/components/toastwidget.s"
-	@echo "... src/ui/dashboard/activityfeed.o"
-	@echo "... src/ui/dashboard/activityfeed.i"
-	@echo "... src/ui/dashboard/activityfeed.s"
+	@echo "... src/ui/dashboard/ActivityFeed.o"
+	@echo "... src/ui/dashboard/ActivityFeed.i"
+	@echo "... src/ui/dashboard/ActivityFeed.s"
 	@echo "... src/ui/dashboard/dashboardpage.o"
 	@echo "... src/ui/dashboard/dashboardpage.i"
 	@echo "... src/ui/dashboard/dashboardpage.s"
-	@echo "... src/ui/dashboard/kpicard.o"
-	@echo "... src/ui/dashboard/kpicard.i"
-	@echo "... src/ui/dashboard/kpicard.s"
 	@echo "... src/ui/maintenance/MaintenanceLogDialog.o"
 	@echo "... src/ui/maintenance/MaintenanceLogDialog.i"
 	@echo "... src/ui/maintenance/MaintenanceLogDialog.s"
@@ -1048,9 +997,6 @@ help:
 	@echo "... src/ui/reports/ReportsPage.o"
 	@echo "... src/ui/reports/ReportsPage.i"
 	@echo "... src/ui/reports/ReportsPage.s"
-	@echo "... src/ui/topbar.o"
-	@echo "... src/ui/topbar.i"
-	@echo "... src/ui/topbar.s"
 	@echo "... tests/test_AssetService.o"
 	@echo "... tests/test_AssetService.i"
 	@echo "... tests/test_AssetService.s"

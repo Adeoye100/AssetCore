@@ -3,7 +3,7 @@
 #include <QDir>
 #include <QStandardPaths>
 #include "core/database.h"
-#include "ui/mainwindow.h"
+#include "ui/MainWindow.h"
 
 int main(int argc, char* argv[]) {
     QApplication app(argc, argv);
@@ -35,10 +35,11 @@ int main(int argc, char* argv[]) {
         qCritical() << "FATAL: Cannot open database at" << dbPath;
         return 1;
     }
-    db.runMigrations(":/migrations/001_init.sql");
+    db.initSchema();
     
     // ── Launch main window ──
     MainWindow window;
     window.show();
     
     return app.exec();
+}

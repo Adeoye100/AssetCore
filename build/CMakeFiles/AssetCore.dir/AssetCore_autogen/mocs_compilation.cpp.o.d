@@ -350,16 +350,17 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/M4YTXQ7V2H/moc_maintenancemodel.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/M4YTXQ7V2H/../../../src/models/maintenancemodel.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/M4YTXQ7V2H/../../../src/models/../services/maintenanceservice.h \
- /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YPKJ5OE7LN/moc_Sidebar.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YPKJ5OE7LN/../../../src/ui/Sidebar.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YPKJ5OE7LN/moc_MainWindow.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YPKJ5OE7LN/../../../src/ui/MainWindow.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmargins.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
@@ -387,10 +388,16 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstackedwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YPKJ5OE7LN/moc_SideBar.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YPKJ5OE7LN/../../../src/ui/SideBar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
@@ -443,7 +450,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
@@ -465,6 +471,8 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/EVB4XBIWDH/moc_AssignDialog.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/EVB4XBIWDH/../../../src/ui/assignments/AssignDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/EVB4XBIWDH/../../../src/ui/assignments/AssignmentPage.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/EVB4XBIWDH/../../../src/ui/assignments/../../models/assignmentmodel.h \
@@ -484,8 +492,9 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h \
- /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/moc_kpicard.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/../../../src/ui/dashboard/kpicard.h \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/moc_KpiCard.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/../../../src/ui/dashboard/KpiCard.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
- /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YPKJ5OE7LN/moc_mainwindow.cpp
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YJYXXKCJV6/../../../src/ui/maintenance/MaintenancePage.h

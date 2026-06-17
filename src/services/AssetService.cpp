@@ -1,5 +1,4 @@
 #include "AssetService.h"
-  ✏️   AssetService.cpp  →  Database.h  ➜  database.h
 #include "../core/database.h"
 #include <QSqlQuery>
 #include <QSqlError>
@@ -150,3 +149,4 @@ Asset AssetService::rowToAsset(const QSqlQuery& q) {
     a.assigned_to_name = q.value("assigned_to_name").toString();
     a.assigned_employee_id = q.value("assigned_employee_id").toInt();
     return a;
+}

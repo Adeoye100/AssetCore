@@ -1,4 +1,3 @@
-  ✏️   assettablemodel.cpp  →  AssetTableModel.h  ➜  assettablemodel.h
 #include "assettablemodel.h"
 #include <QColor>
 #include <QFont>
@@ -73,3 +72,4 @@ Asset AssetTableModel::assetAt(int row) const {
 }
 int AssetTableModel::assetIdAt(int row) const {
     return m_assets.value(row).id;
+}

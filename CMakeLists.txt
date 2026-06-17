@@ -31,12 +31,12 @@ set(SOURCES
     src/models/assignmentmodel.cpp
     src/models/maintenancemodel.cpp
 
-    src/ui/Mainwindow.cpp
-    src/ui/Sidebar.cpp
+    src/ui/MainWindow.cpp
+
 
     src/ui/dashboard/dashboardpage.cpp
-    src/ui/dashboard/kpicard.cpp
-    src/ui/dashboard/activityfeed.cpp
+
+    src/ui/dashboard/ActivityFeed.cpp
 
     src/ui/assets/assetlistpage.cpp
 
@@ -57,12 +57,12 @@ set(HEADERS
     src/models/assignmentmodel.h
     src/models/maintenancemodel.h
 
-    src/ui/mainwindow.h
-    src/ui/Sidebar.h
+    src/ui/MainWindow.h
+    src/ui/SideBar.h
 
     src/ui/dashboard/dashboardpage.h
-    src/ui/dashboard/kpicard.h
-    src/ui/dashboard/activityfeed.h
+    src/ui/dashboard/KpiCard.h
+    src/ui/dashboard/ActivityFeed.h
 
     src/ui/assets/assetlistpage.h
 

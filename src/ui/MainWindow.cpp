@@ -1,0 +1,93 @@
+// MainWindow.cpp -- AssetCore main window implementation
+#include "MainWindow.h"
+#include "topbar.h"
+#include "Sidebar.h"
+#include "dashboard/dashboardpage.h"
+#include "assets/assetlistpage.h"
+#include "assignments/AssignmentPage.h"
+#include "maintenance/MaintenancePage.h"
+#include "reports/ReportsPage.h"
+#include "../core/AppSettings.h"
+#include <QHBoxLayout>
+#include <QVBoxLayout>
+
+MainWindow::MainWindow(QWidget* parent)
+    : QMainWindow(parent)
+{
+    setWindowTitle("AssetCore");
+    setMinimumSize(1100, 700);
+    resize(1280, 800);
+
+    auto* central = new QWidget(this);
+    setCentralWidget(central);
+
+    auto* root = new QHBoxLayout(central);
+    root->setContentsMargins(0, 0, 0, 0);
+    root->setSpacing(0);
+
+    m_sidebar = new Sidebar(this);
+
+    auto* rightCol = new QVBoxLayout();
+    rightCol->setContentsMargins(0, 0, 0, 0);
+    rightCol->setSpacing(0);
+
+    m_topBar          = new TopBar(this);
+    m_stack           = new QStackedWidget(this);
+    m_dashboardPage   = new DashboardPage(this);
+    m_assetListPage   = new AssetListPage(this);
+    m_assignmentPage  = new AssignmentPage(this);
+    m_maintenancePage = new MaintenancePage(this);
+    m_reportsPage     = new ReportsPage(this);
+
+    m_stack->addWidget(m_dashboardPage);
+    m_stack->addWidget(m_assetListPage);
+    m_stack->addWidget(m_assignmentPage);
+    m_stack->addWidget(m_maintenancePage);
+    m_stack->addWidget(m_reportsPage);
+
+    rightCol->addWidget(m_topBar);
+    rightCol->addWidget(m_stack, 1);
+    root->addWidget(m_sidebar);
+    root->addLayout(rightCol, 1);
+
+    setupConnections();
+
+    int last = AppSettings::instance().lastPageIndex();
+    m_stack->setCurrentIndex(last);
+    m_sidebar->setActiveIndex(last);
+}
+
+MainWindow::~MainWindow() {}
+
+void MainWindow::setupConnections()
+{
+    connect(m_sidebar, &Sidebar::pageChanged,
+            this, &MainWindow::onPageChanged);
+    connect(m_topBar, &TopBar::searchTextChanged,
+            this, &MainWindow::onSearchChanged);
+}
+
+void MainWindow::onPageChanged(int index)
+{
+    static const QStringList titles = {
+        "Dashboard", "Assets", "Assignments",
+        "Maintenance", "Reports"
+    };
+    m_stack->setCurrentIndex(index);
+    m_topBar->setPageTitle(titles.value(index, "AssetCore"));
+    AppSettings::instance().setLastPageIndex(index);
+    switch (index) {
+        case 0: m_dashboardPage->refresh();   break;
+        case 1: m_assetListPage->refresh();   break;
+        case 2: m_assignmentPage->refresh();  break;
+        case 3: m_maintenancePage->refresh(); break;
+        case 4: m_reportsPage->refresh();     break;
+        default: break;
+    }
+}
+
+void MainWindow::onSearchChanged(const QString& text)
+{
+    if (m_stack->currentIndex() == 1)
+        m_assetListPage->filterByText(text);
+}

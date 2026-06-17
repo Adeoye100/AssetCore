@@ -1,4 +1,3 @@
-#pragma once
 #include <QSqlDatabase>
 #include <QSqlQuery>
 #include <QSqlError>

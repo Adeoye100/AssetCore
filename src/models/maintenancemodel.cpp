@@ -1,4 +1,3 @@
-  ✏️   maintenancemodel.cpp  →  MaintenanceModel.h  ➜  maintenancemodel.h
 #include "maintenancemodel.h"
 #include <QColor>
 #include <QLocale>

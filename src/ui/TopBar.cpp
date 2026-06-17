@@ -1,4 +1,4 @@
-#include "AppSettings.h"
+#include "core/appsettings.h"
 
 AppSettings& AppSettings::instance()
 {

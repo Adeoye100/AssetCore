@@ -496,9 +496,15 @@
 			null
 		],
 		[
-			"/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.h",
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h",
 			"MU",
-			"YPKJ5OE7LN/moc_Sidebar.cpp",
+			"YPKJ5OE7LN/moc_MainWindow.cpp",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/SideBar.h",
+			"MU",
+			"YPKJ5OE7LN/moc_SideBar.cpp",
 			null
 		],
 		[
@@ -562,9 +568,15 @@
 			null
 		],
 		[
-			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.h",
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.h",
 			"MU",
-			"D23IOS42W3/moc_activityfeed.cpp",
+			"D23IOS42W3/moc_ActivityFeed.cpp",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.h",
+			"MU",
+			"D23IOS42W3/moc_KpiCard.cpp",
 			null
 		],
 		[
@@ -574,15 +586,9 @@
 			null
 		],
 		[
-			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.h",
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h",
 			"MU",
-			"D23IOS42W3/moc_kpicard.cpp",
-			null
-		],
-		[
-			"/home/ad/Documents/CPP/QT/AMS/src/ui/mainwindow.h",
-			"MU",
-			"YPKJ5OE7LN/moc_mainwindow.cpp",
+			"YJYXXKCJV6/moc_MaintenancePage.cpp",
 			null
 		],
 		[
@@ -714,8 +720,7 @@
 			"MU",
 			null
 		],
-		[ "/home/ad/Documents/CPP/QT/AMS/src/ui/Mainwindow.cpp", "MU", null ],
-		[ "/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.cpp", "MU", null ],
+		[ "/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp", "MU", null ],
 		[ "/home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp", "MU", null ],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.cpp",
@@ -763,17 +768,12 @@
 			null
 		],
 		[
-			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.cpp",
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp",
 			"MU",
 			null
 		],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp",
-			"MU",
-			null
-		],
-		[
-			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.cpp",
 			"MU",
 			null
 		],

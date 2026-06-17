@@ -27,9 +27,11 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.h \
 	/home/ad/Documents/CPP/QT/AMS/src/services/reportservice.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/services/reportservice.h \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/Mainwindow.cpp \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.cpp \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/SideBar.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp \
@@ -48,19 +50,16 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.h \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.cpp \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/activityfeed.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.cpp \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/kpicard.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/mainwindow.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/topbar.cpp \
-	/home/ad/Documents/CPP/QT/AMS/src/ui/topbar.h \
 	/home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp \
 	/home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QAbstractTableModel \
@@ -70,7 +69,6 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
@@ -157,7 +155,6 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \

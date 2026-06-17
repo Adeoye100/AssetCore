@@ -23,7 +23,7 @@
 //     auto* layout = new QVBoxLayout(this);
 //     layout->setContentsMargins(0, 0, 0, 0);
 //     layout->setSpacing(4);
-    
+
 //     // Logo
 //     auto* logo = new QLabel("  AssetCore", this);
 //     logo->setFixedHeight(64);
@@ -34,7 +34,7 @@
 //         );
 //     layout->addWidget(logo);
 //     layout->addSpacing(8);
-    
+
 //     // Nav items — icons loaded from Qt resource system
 //     struct NavDef { QString icon; QString label; };
 //     const QList<NavDef> defs = {
@@ -44,7 +44,7 @@
 //                                 {":/icons/wrench.svg",             "Maintenance"},
 //                                 {":/icons/bar-chart-3.svg",        "Reports"},
 //                                 };
-    
+
 //     for (int i = 0; i < defs.size(); ++i) {
 //         auto* item = new NavItem(defs[i].icon, defs[i].label, i, this);
 //         connect(item, &QPushButton::clicked, this, [this, i]() {
@@ -54,7 +54,7 @@
 //         m_items.append(item);
 //         layout->addWidget(item);
 //     }
-    
+
 //     layout->addStretch();
 //     setActiveIndex(0);
 // }
