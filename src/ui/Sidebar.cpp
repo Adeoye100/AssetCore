@@ -1,4 +1,3 @@
-//   ✏️   sidebar.cpp  →  Sidebar.h  ➜  sidebar.h
 // #include "Sidebar.h"
 
 // NavItem::NavItem(const QString& iconPath, const QString& label,
@@ -35,7 +34,6 @@
 //     layout->addWidget(logo);
 //     layout->addSpacing(8);
 
-//     // Nav items — icons loaded from Qt resource system
 //     struct NavDef { QString icon; QString label; };
 //     const QList<NavDef> defs = {
 //                                 {":/icons/layout-dashboard.svg", "Dashboard"},

@@ -1,29 +1,28 @@
 #pragma once
+// assetlistpage.h -- main asset list with search + filter
 #include <QWidget>
 #include <QTableView>
-#include <QLineEdit>
-#include <QComboBox>
 #include <QPushButton>
+#include <QLineEdit>
 #include "../../models/assettablemodel.h"
 
-class AssetListPage : public QWidget {
+class AssetListPage : public QWidget
+{
     Q_OBJECT
-signals:
-    void assetSelected(int assetId);
-public slots:
-    void refresh();
-    void onSearchChanged(const QString& text);
 public:
     explicit AssetListPage(QWidget* parent = nullptr);
+    void refresh();
+    void filterByText(const QString& text);
+
 private slots:
-    void onRowDoubleClicked(const QModelIndex& index);
     void onAddAsset();
-    void onFilterChanged();
+    void onRowDoubleClicked(const QModelIndex& index);
+
 private:
     QTableView*      m_table;
     AssetTableModel* m_model;
-    QLineEdit*       m_search;
-    QComboBox*       m_statusFilter;
-    QComboBox*       m_categoryFilter;
     QPushButton*     m_addBtn;
+
+    void setupUi();
+    void setupConnections();
 };

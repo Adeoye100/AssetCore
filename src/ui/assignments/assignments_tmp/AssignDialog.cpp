@@ -98,7 +98,6 @@ void AssignDialog::loadAssets()
 {
     AssetService svc;
     m_assetCombo->clear();
-    m_assetCombo->addItem("— Select Asset —", -1);
     // Only show active (unassigned) assets
     for (const auto& a : svc.getAll("active")) {
         m_assetCombo->addItem(
@@ -110,7 +109,6 @@ void AssignDialog::loadEmployees()
 {
     EmployeeService svc;
     m_employeeCombo->clear();
-    m_employeeCombo->addItem("— Select Employee —", -1);
     for (const auto& e : svc.getAll(true)) { // active only
         m_employeeCombo->addItem(
             QString("%1 (%2)").arg(e.full_name, e.department), e.id);

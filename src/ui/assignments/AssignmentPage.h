@@ -1,6 +1,5 @@
 #pragma once
 // ============================================================
-//  AssignmentPage.h — All assignments table + return action
 // ============================================================
 #include <QWidget>
 #include <QTableView>

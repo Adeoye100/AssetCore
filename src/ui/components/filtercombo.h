@@ -1,33 +1,23 @@
-#ifndef FILTERCOMBO_H
-#define FILTERCOMBO_H
-
+#pragma once
+// filtercombo.h -- labelled QComboBox for filter bars
+#include <QWidget>
 #include <QComboBox>
-#include <QString>
-#include <QStringList>
+#include <QLabel>
 
-/**
- * Wraps the "All X" placeholder logic and branded styling.
- * Reused across AssetListPage, AssignmentPage, ReportsPage.
- *
- * Mirror of: shadcn/ui Select component with brand theme.
- */
-class FilterCombo : public QComboBox
+class FilterCombo : public QWidget
 {
     Q_OBJECT
-
 public:
-    explicit FilterCombo(const QString& allLabel,
+    explicit FilterCombo(const QString& label,
                          const QStringList& options,
                          QWidget* parent = nullptr);
+    QString currentValue() const;
+    void    reset();
 
-    // Returns "" when the "All" option is selected,
-    // otherwise returns the selected value string.
-    QString activeFilter() const;
-
-    void resetToAll();
+signals:
+    void filterChanged(const QString& value);
 
 private:
-    QString m_allLabel;
+    QComboBox* m_combo;
+    QLabel*    m_label;
 };
-
-#endif // FILTERCOMBO_H

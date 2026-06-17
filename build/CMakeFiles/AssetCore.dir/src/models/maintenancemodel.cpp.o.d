@@ -327,6 +327,13 @@ CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
  /home/ad/Documents/CPP/QT/AMS/src/models/../core/Types.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
@@ -339,12 +346,9 @@ CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
  /home/ad/Documents/CPP/QT/AMS/src/models/../services/maintenanceservice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QLocale \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h

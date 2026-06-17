@@ -11,11 +11,9 @@ int main(int argc, char* argv[]) {
     app.setApplicationVersion("1.0.0");
     app.setOrganizationName("YourCompany");
     
-    // ── Load bundled fonts ──
     QFontDatabase::addApplicationFont(":/fonts/EBGaramond-Regular.ttf");
     QFontDatabase::addApplicationFont(":/fonts/EBGaramond-Medium.ttf");
     
-    // ── Determine database path ──
     // In production: use AppDataLocation so DB persists across runs
     // In debug: use local data/ directory
     QString dbPath;
@@ -29,7 +27,6 @@ int main(int argc, char* argv[]) {
     dbPath = dataDir + "/assets.db";
 #endif
     
-    // ── Open database and run migrations ──
     auto& db = Database::instance();
     if (!db.open(dbPath)) {
         qCritical() << "FATAL: Cannot open database at" << dbPath;
@@ -37,7 +34,6 @@ int main(int argc, char* argv[]) {
     }
     db.initSchema();
     
-    // ── Launch main window ──
     MainWindow window;
     window.show();
     

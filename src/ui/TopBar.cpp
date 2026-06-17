@@ -1,4 +1,4 @@
-#include "core/appsettings.h"
+#include "../core/AppSettings.h"
 
 AppSettings& AppSettings::instance()
 {
@@ -10,7 +10,6 @@ AppSettings::AppSettings()
     : m_settings("YourCompany", "AssetCore")
 {}
 
-// ── Sidebar ──────────────────────────────────────────────────────────────────
 
 bool AppSettings::sidebarCollapsed() const
 {
@@ -22,7 +21,6 @@ void AppSettings::setSidebarCollapsed(bool collapsed)
     m_settings.setValue("ui/sidebarCollapsed", collapsed);
 }
 
-// ── Last page ────────────────────────────────────────────────────────────────
 
 int AppSettings::lastPageIndex() const
 {
@@ -34,7 +32,6 @@ void AppSettings::setLastPageIndex(int index)
     m_settings.setValue("ui/lastPageIndex", index);
 }
 
-// ── Window geometry ──────────────────────────────────────────────────────────
 
 QByteArray AppSettings::windowGeometry() const
 {
@@ -56,7 +53,6 @@ void AppSettings::setWindowState(const QByteArray& state)
     m_settings.setValue("ui/windowState", state);
 }
 
-// ── Database path ────────────────────────────────────────────────────────────
 
 QString AppSettings::dbPath() const
 {
@@ -68,7 +64,6 @@ void AppSettings::setDbPath(const QString& path)
     m_settings.setValue("db/path", path);
 }
 
-// ── Theme ────────────────────────────────────────────────────────────────────
 
 QString AppSettings::theme() const
 {

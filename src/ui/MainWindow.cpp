@@ -1,6 +1,6 @@
 // MainWindow.cpp -- AssetCore main window implementation
 #include "MainWindow.h"
-#include "topbar.h"
+#include "TopBar.h"
 #include "Sidebar.h"
 #include "dashboard/dashboardpage.h"
 #include "assets/assetlistpage.h"

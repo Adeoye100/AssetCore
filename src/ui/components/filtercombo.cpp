@@ -1,60 +1,38 @@
-  ✏️   filtercombo.cpp  →  FilterCombo.h  ➜  filtercombo.h
+// filtercombo.cpp
 #include "filtercombo.h"
+#include <QVBoxLayout>
 
-FilterCombo::FilterCombo(const QString& allLabel,
+FilterCombo::FilterCombo(const QString& label,
                          const QStringList& options,
                          QWidget* parent)
-    : QComboBox(parent), m_allLabel(allLabel)
+    : QWidget(parent)
 {
-    setObjectName("filterCombo");
-    setFixedHeight(36);
-    setCursor(Qt::PointingHandCursor);
+    auto* layout = new QVBoxLayout(this);
+    layout->setContentsMargins(0, 0, 0, 0);
+    layout->setSpacing(4);
 
-    // "All X" is always index 0 and maps to empty filter
-    addItem(allLabel);
-    for (const auto& opt : options)
-        addItem(opt);
+    m_label = new QLabel(label, this);
+    m_label->setStyleSheet(
+        "color:#A8AEA8;font-size:11px;letter-spacing:0.05em;");
 
-    setStyleSheet(
-        "QComboBox#filterCombo {"
-        "  background-color: #2A342A;"
-        "  color: #F5F5F5;"
-        "  border: 1px solid rgba(159,232,112,0.2);"
-        "  border-radius: 4px;"
-        "  padding: 0 10px;"
-        "  font-size: 13px;"
-        "  min-width: 140px;"
-        "}"
-        "QComboBox#filterCombo:focus {"
-        "  border-color: #9FE870;"
-        "}"
-        "QComboBox#filterCombo::drop-down {"
-        "  border: none;"
-        "  width: 24px;"
-        "}"
-        "QComboBox#filterCombo::down-arrow {"
-        "  image: url(:/icons/chevron-down.svg);"
-        "  width: 14px; height: 14px;"
-        "}"
-        "QComboBox#filterCombo QAbstractItemView {"
-        "  background-color: #1E2620;"
-        "  color: #F5F5F5;"
-        "  border: 1px solid rgba(159,232,112,0.2);"
-        "  selection-background-color: rgba(159,232,112,0.12);"
-        "  selection-color: #9FE870;"
-        "  outline: none;"
-        "}"
-        );
+    m_combo = new QComboBox(this);
+    m_combo->addItems(options);
+    m_combo->setFixedHeight(34);
+    m_combo->setCursor(Qt::PointingHandCursor);
+
+    layout->addWidget(m_label);
+    layout->addWidget(m_combo);
+
+    connect(m_combo, &QComboBox::currentTextChanged,
+            this, &FilterCombo::filterChanged);
 }
 
-QString FilterCombo::activeFilter() const
+QString FilterCombo::currentValue() const
 {
-    // Index 0 is always the "All" label → return empty string
-    if (currentIndex() == 0)
-        return QString();
-    return currentText();
+    return m_combo->currentIndex() == 0 ? "" : m_combo->currentText();
 }
 
-void FilterCombo::resetToAll()
+void FilterCombo::reset()
 {
-    setCurrentIndex(0);
+    m_combo->setCurrentIndex(0);
+}

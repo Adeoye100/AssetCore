@@ -1,11 +1,9 @@
 #include "CategoryService.h"
-  ✏️   CategoryService.cpp  →  Database.h  ➜  database.h
 #include "../core/database.h"
 #include <QSqlQuery>
 #include <QSqlError>
 #include <QDebug>
 
-// ── SQL constants ─────────────────────────────────────────────────────────────
 // QT_PORT: mirrors server/src/db/queries.ts CATEGORY_* exports
 
 const QString CategoryService::SQL_GET_ALL = R"(
@@ -38,7 +36,6 @@ const QString CategoryService::SQL_IN_USE = R"(
     SELECT COUNT(*) FROM assets WHERE category_id = :id
 )";
 
-// ── Implementations ───────────────────────────────────────────────────────────
 
 QList<Category> CategoryService::getAll()
 {
@@ -113,3 +110,5 @@ Category CategoryService::rowToCategory(const QSqlQuery& q)
     c.description = q.value("description").toString();
     c.created_at  = q.value("created_at").toString();
     return c;
+}
+}

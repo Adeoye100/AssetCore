@@ -4,7 +4,6 @@
 #include <QSqlError>
 #include <QDebug>
 
-// ─── SQL CONSTANTS ──────────────────────────────────────────────────
 // QT_PORT: These are identical to server/src/db/queries.ts exports.
 // When updating one, update both.
 

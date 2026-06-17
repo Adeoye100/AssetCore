@@ -114,6 +114,13 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
   /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \

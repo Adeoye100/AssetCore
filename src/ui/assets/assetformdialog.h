@@ -1,80 +1,191 @@
-#ifndef ASSETFORMDIALOG_H
-#define ASSETFORMDIALOG_H
+#include "assetformdialog.h"
+#include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QFormLayout>
+#include <QDialogButtonBox>
+#include <QMessageBox>
+#include <QFileDialog>
 
-#include <QDialog>
-#include <QLineEdit>
-#include <QComboBox>
-#include <QDateEdit>
-#include <QDoubleSpinBox>
-#include <QTextEdit>
-#include <QPushButton>
-#include <QLabel>
-#include "../../core/Types.h"
-#include "../../services/AssetService.h"
-#include "../../services/CategoryService.h"
-#include "../../services/employeeservice.h"
-
-/**
- * Handles both create (assetId = -1) and edit modes.
- * Two-column form layout mirrors the web AssetForm.tsx.
- *
- * Mirror of: client/src/routes/assets/AssetForm.tsx
- *            + shadcn/ui Dialog
- */
-class AssetFormDialog : public QDialog
+AssetFormDialog::AssetFormDialog(QWidget* parent)
+    : QDialog(parent), m_editAssetId(-1)
 {
-    Q_OBJECT
+    setWindowTitle("Add Asset");
+    setMinimumWidth(560);
+    setupUi();
+    populateCombos();
+}
 
-public:
-    // Create mode
-    explicit AssetFormDialog(QWidget* parent = nullptr);
-    explicit AssetFormDialog(int assetId, QWidget* parent = nullptr);
+AssetFormDialog::AssetFormDialog(int assetId, QWidget* parent)
+    : QDialog(parent), m_editAssetId(assetId)
+{
+    setWindowTitle("Edit Asset");
+    setMinimumWidth(560);
+    setupUi();
+    populateCombos();
+    loadAsset(assetId);
+}
 
-private slots:
-    void onSave();
-    void onCancel();
-    void onBrowseImage();
+void AssetFormDialog::setupUi()
+{
+    auto* vl = new QVBoxLayout(this);
+    vl->setSpacing(12);
 
-private:
-    QLineEdit*      m_assetTag;
-    QLineEdit*      m_name;
-    QLineEdit*      m_serialNumber;
-    QComboBox*      m_category;
-    QDateEdit*      m_purchaseDate;
-    QDoubleSpinBox* m_purchasePrice;
-    QLineEdit*      m_vendor;
-    QDateEdit*      m_warrantyExpiry;
+    auto* form = new QFormLayout();
+    form->setLabelAlignment(Qt::AlignRight);
 
-    QLineEdit*      m_location;
-    QComboBox*      m_assignedTo;
-    QComboBox*      m_status;
-    QTextEdit*      m_notes;
-    QLabel*         m_imagePathLabel;
-    QPushButton*    m_imageBrowseBtn;
+    m_assetTag      = makeInput("e.g. AST-001");
+    m_name          = makeInput("Asset name");
+    m_serialNumber  = makeInput("Serial number");
+    m_category      = new QComboBox(this);
+    m_purchaseDate  = new QDateEdit(QDate::currentDate(), this);
+    m_purchaseDate->setCalendarPopup(true);
+    m_purchasePrice = new QDoubleSpinBox(this);
+    m_purchasePrice->setRange(0, 10000000);
+    m_purchasePrice->setPrefix("₦ ");
+    m_vendor        = makeInput("Vendor name");
+    m_warrantyExpiry= new QDateEdit(this);
+    m_warrantyExpiry->setCalendarPopup(true);
+    m_location      = makeInput("Location");
+    m_assignedTo    = new QComboBox(this);
+    m_status        = new QComboBox(this);
+    m_status->addItems({"active","assigned","maintenance","retired"});
+    m_notes         = new QTextEdit(this);
+    m_notes->setMaximumHeight(80);
 
-    // Action buttons
-    QPushButton*    m_saveBtn;
-    QPushButton*    m_cancelBtn;
+    form->addRow(makeLabel("Asset Tag *"), m_assetTag);
+    form->addRow(makeLabel("Name *"),      m_name);
+    form->addRow(makeLabel("Serial No."),  m_serialNumber);
+    form->addRow(makeLabel("Category"),    m_category);
+    form->addRow(makeLabel("Purchase Date"), m_purchaseDate);
+    form->addRow(makeLabel("Price"),       m_purchasePrice);
+    form->addRow(makeLabel("Vendor"),      m_vendor);
+    form->addRow(makeLabel("Warranty"),    m_warrantyExpiry);
+    form->addRow(makeLabel("Location"),    m_location);
+    form->addRow(makeLabel("Assigned To"), m_assignedTo);
+    form->addRow(makeLabel("Status"),      m_status);
+    form->addRow(makeLabel("Notes"),       m_notes);
+    vl->addLayout(form);
 
-    // State
-    int             m_editAssetId = -1;
-    QString         m_imagePath;
+    auto* btns = new QDialogButtonBox(
+        QDialogButtonBox::Save | QDialogButtonBox::Cancel, this);
+    m_saveBtn   = btns->button(QDialogButtonBox::Save);
+    m_cancelBtn = btns->button(QDialogButtonBox::Cancel);
+    vl->addWidget(btns);
 
-    // Services
-    AssetService    m_assetService;
-    CategoryService m_categoryService;
-    EmployeeService m_employeeService;
+    connect(m_saveBtn,   &QPushButton::clicked, this, &AssetFormDialog::onSave);
+    connect(m_cancelBtn, &QPushButton::clicked, this, &AssetFormDialog::onCancel);
+}
 
-    void setupUi();
-    void populateCombos();
-    void loadAsset(int id);
-    bool validateForm();
-    void setFieldError(QWidget* field, bool hasError);
-    Asset collectFormData() const;
+void AssetFormDialog::populateCombos()
+{
+    QList<Category> cats = m_categoryService.getAll();
+    m_category->addItem("-- Select Category --", 0);
+    for (const auto& c : cats)
+        m_category->addItem(c.name, c.id);
 
-    static QLineEdit*      makeInput (const QString& placeholder = "");
-    static QLabel*         makeLabel (const QString& text);
-};
+    QList<Employee> emps = m_employeeService.getActiveForCombo();
+    m_assignedTo->addItem("-- Unassigned --", 0);
+    for (const auto& e : emps)
+        m_assignedTo->addItem(e.full_name, e.id);
+}
 
+void AssetFormDialog::loadAsset(int id)
+{
+    auto opt = m_assetService.getById(id);
+    if (!opt) return;
+    const Asset& a = *opt;
 
-#endif // ASSETFORMDIALOG_H
+    m_assetTag->setText(a.asset_tag);
+    m_name->setText(a.name);
+    m_serialNumber->setText(a.asset_tag);
+
+    int catIdx = m_category->findData(a.category_id);
+    if (catIdx >= 0) m_category->setCurrentIndex(catIdx);
+
+    m_purchaseDate->setDate(QDate::fromString(a.purchase_date, "yyyy-MM-dd"));
+    m_purchasePrice->setValue(a.purchase_price);
+    m_vendor->setText(a.vendor);
+    m_warrantyExpiry->setDate(QDate::fromString(a.warranty_expiry, "yyyy-MM-dd"));
+    m_location->setText(a.location);
+
+    int empIdx = m_assignedTo->findData(a.assigned_employee_id);
+    if (empIdx >= 0) m_assignedTo->setCurrentIndex(empIdx);
+
+    int stIdx = m_status->findText(statusToString(a.status));
+    if (stIdx >= 0) m_status->setCurrentIndex(stIdx);
+
+    m_notes->setPlainText(a.notes);
+}
+
+bool AssetFormDialog::validateForm()
+{
+    bool ok = true;
+    if (m_assetTag->text().trimmed().isEmpty()) {
+        setFieldError(m_assetTag, true); ok = false;
+    } else {
+        setFieldError(m_assetTag, false);
+    }
+    if (m_name->text().trimmed().isEmpty()) {
+        setFieldError(m_name, true); ok = false;
+    } else {
+        setFieldError(m_name, false);
+    }
+    return ok;
+}
+
+void AssetFormDialog::setFieldError(QWidget* field, bool hasError)
+{
+    field->setProperty("hasError", hasError);
+    field->style()->unpolish(field);
+    field->style()->polish(field);
+}
+
+Asset AssetFormDialog::collectFormData() const
+{
+    Asset a;
+    a.id             = m_editAssetId;
+    a.asset_tag      = m_assetTag->text().trimmed();
+    a.name           = m_name->text().trimmed();
+    a.vendor         = m_vendor->text().trimmed();
+    a.location       = m_location->text().trimmed();
+    a.notes          = m_notes->toPlainText().trimmed();
+    a.category_id    = m_category->currentData().toInt();
+    a.purchase_date  = m_purchaseDate->date().toString("yyyy-MM-dd");
+    a.purchase_price = m_purchasePrice->value();
+    a.warranty_expiry= m_warrantyExpiry->date().toString("yyyy-MM-dd");
+    a.status         = statusFromString(m_status->currentText());
+    a.assigned_employee_id = m_assignedTo->currentData().toInt();
+    return a;
+}
+
+void AssetFormDialog::onSave()
+{
+    if (!validateForm()) return;
+    Asset a = collectFormData();
+    bool ok = (m_editAssetId < 0)
+                  ? m_assetService.create(a) >= 0
+                  : m_assetService.update(a);
+    if (ok) accept();
+    else QMessageBox::critical(this, "Error", "Failed to save asset.");
+}
+
+void AssetFormDialog::onCancel() { reject(); }
+
+void AssetFormDialog::onBrowseImage()
+{
+    m_imagePath = QFileDialog::getOpenFileName(
+        this, "Select Image", QString(),
+        "Images (*.png *.jpg *.jpeg *.webp)");
+}
+
+QLineEdit* AssetFormDialog::makeInput(const QString& placeholder)
+{
+    auto* w = new QLineEdit(this);
+    w->setPlaceholderText(placeholder);
+    return w;
+}
+
+QLabel* AssetFormDialog::makeLabel(const QString& text)
+{
+    return new QLabel(text, this);
+}

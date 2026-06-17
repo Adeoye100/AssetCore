@@ -56,6 +56,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp \
@@ -72,7 +73,6 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
-	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
@@ -199,6 +199,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
@@ -255,6 +256,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
@@ -279,6 +281,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \

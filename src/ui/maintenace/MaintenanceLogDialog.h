@@ -1,6 +1,5 @@
 #pragma once
 // ============================================================
-//  MaintenancePage.h — Maintenance logs table + actions
 // ============================================================
 #include <QWidget>
 #include <QTableView>

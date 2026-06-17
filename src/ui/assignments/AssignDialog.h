@@ -1,6 +1,5 @@
 #pragma once
 // ============================================================
-//  AssignDialog.h — Dialog to assign an asset to an employee
 // ============================================================
 #include <QDialog>
 #include <QComboBox>

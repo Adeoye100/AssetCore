@@ -9,5 +9,7 @@
 #include "EVB4XBIWDH/moc_AssignmentPage.cpp"
 #include "DFYB2GAN4A/moc_filtercombo.cpp"
 #include "DFYB2GAN4A/moc_toastwidget.cpp"
+#include "D23IOS42W3/moc_ActivityFeed.cpp"
 #include "D23IOS42W3/moc_KpiCard.cpp"
+#include "YJYXXKCJV6/moc_MaintenanceLogDialog.cpp"
 #include "YJYXXKCJV6/moc_MaintenancePage.cpp"

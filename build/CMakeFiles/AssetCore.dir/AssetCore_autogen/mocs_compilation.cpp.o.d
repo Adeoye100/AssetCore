@@ -328,6 +328,13 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/M4YTXQ7V2H/../../../src/models/../core/Types.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
@@ -355,9 +362,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
@@ -372,8 +376,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpoint.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qimage.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixelformat.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
@@ -478,8 +480,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/EVB4XBIWDH/../../../src/ui/assignments/../../models/assignmentmodel.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/DFYB2GAN4A/moc_filtercombo.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/DFYB2GAN4A/../../../src/ui/components/filtercombo.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/DFYB2GAN4A/moc_toastwidget.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/DFYB2GAN4A/../../../src/ui/components/toastwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
@@ -492,9 +492,15 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/moc_ActivityFeed.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/../../../src/ui/dashboard/ActivityFeed.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/moc_KpiCard.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/D23IOS42W3/../../../src/ui/dashboard/KpiCard.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YJYXXKCJV6/moc_MaintenanceLogDialog.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YJYXXKCJV6/../../../src/ui/maintenance/MaintenanceLogDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/AssetCore_autogen/YJYXXKCJV6/../../../src/ui/maintenance/MaintenancePage.h

@@ -1,56 +1,27 @@
 [  0%] Built target AssetCore_autogen_timestamp_deps
 [  2%] Automatic MOC and UIC for target AssetCore
-AutoGen warning: "SRC:/tests/test_Database.cpp" is empty.
-
 AutoGen warning: "SRC:/tests/test_AssetService.cpp" is empty.
+
+AutoGen warning: "SRC:/tests/test_Database.cpp" is empty.
 
 [  2%] Built target AssetCore_autogen
 [  5%] Building CXX object CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o
 [  8%] Building CXX object CMakeFiles/AssetCore.dir/src/main.cpp.o
 [ 11%] Building CXX object CMakeFiles/AssetCore.dir/src/core/database.cpp.o
-/home/ad/Documents/CPP/QT/AMS/src/core/database.cpp:1:9: warning: #pragma once in main file
-    1 | #pragma once
-      |         ^~~~
 [ 14%] Building CXX object CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:2:3: error: extended character ✏ is not valid in an identifier
-    2 |   ✏️   AssetService.cpp  →  Database.h  ➜  database.h
-      |   ^
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:2:25: error: extended character → is not valid in an identifier
-    2 |   ✏️   AssetService.cpp  →  Database.h  ➜  database.h
-      |                         ^
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:2:40: error: extended character ➜ is not valid in an identifier
-    2 |   ✏️   AssetService.cpp  →  Database.h  ➜  database.h
-      |                                        ^
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:2:3: error: ‘✏️’ does not name a type
-    2 |   ✏️   AssetService.cpp  →  Database.h  ➜  database.h
-      |   ^
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp: In member function ‘QList<Asset> AssetService::getAll(const QString&, const QString&, const QString&)’:
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:68:14: error: ‘Database’ has not been declared
-   68 |     auto q = Database::instance().prepare(SQL_GET_ALL);
-      |              ^~~~~~~~
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp: In member function ‘std::optional<Asset> AssetService::getById(int)’:
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:85:14: error: ‘Database’ has not been declared
-   85 |     auto q = Database::instance().prepare(SQL_GET_BY_ID);
-      |              ^~~~~~~~
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp: In member function ‘int AssetService::create(const Asset&)’:
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:92:14: error: ‘Database’ has not been declared
-   92 |     auto q = Database::instance().prepare(SQL_INSERT);
-      |              ^~~~~~~~
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp: In member function ‘bool AssetService::updateStatus(int, AssetStatus)’:
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:113:14: error: ‘Database’ has not been declared
-  113 |     auto q = Database::instance().prepare(SQL_UPDATE_STATUS);
-      |              ^~~~~~~~
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp: In member function ‘DashboardSummary AssetService::getSummary()’:
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:121:14: error: ‘Database’ has not been declared
-  121 |     auto q = Database::instance().prepare(SQL_SUMMARY);
-      |              ^~~~~~~~
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp: In member function ‘Asset AssetService::rowToAsset(const QSqlQuery&)’:
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:152:14: error: expected ‘}’ at end of input
-  152 |     return a;
-      |              ^
-/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:132:52: note: to match this ‘{’
-  132 | Asset AssetService::rowToAsset(const QSqlQuery& q) {
-      |                                                    ^
-gmake[2]: *** [CMakeFiles/AssetCore.dir/build.make:125: CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o] Error 1
+[ 17%] Building CXX object CMakeFiles/AssetCore.dir/src/models/assettablemodel.cpp.o
+[ 20%] Building CXX object CMakeFiles/AssetCore.dir/src/models/assignmentmodel.cpp.o
+[ 23%] Building CXX object CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o
+/home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.cpp: In member function ‘void MaintenanceModel::refresh(int, const QString&)’:
+/home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.cpp:53:30: error: no matching function for call to ‘MaintenanceService::getAll(int&, const QString&)’
+   53 |     m_data = m_service.getAll(assetId, statusFilter);
+      |              ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.h:6,
+                 from /home/ad/Documents/CPP/QT/AMS/src/models/maintenancemodel.cpp:2:
+/home/ad/Documents/CPP/QT/AMS/src/models/../services/maintenanceservice.h:16:27: note: candidate: ‘QList<MaintenanceLog> MaintenanceService::getAll()’
+   16 |     QList<MaintenanceLog> getAll();
+      |                           ^~~~~~
+/home/ad/Documents/CPP/QT/AMS/src/models/../services/maintenanceservice.h:16:27: note:   candidate expects 0 arguments, 2 provided
+gmake[2]: *** [CMakeFiles/AssetCore.dir/build.make:167: CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o] Error 1
 gmake[1]: *** [CMakeFiles/Makefile2:86: CMakeFiles/AssetCore.dir/all] Error 2
 gmake: *** [Makefile:91: all] Error 2

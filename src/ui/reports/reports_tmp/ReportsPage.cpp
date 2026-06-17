@@ -1,5 +1,4 @@
 #include "ReportsPage.h"
-  ✏️   ReportsPage.cpp  →  ToastWidget.h  ➜  toastwidget.h
 #include "../../ui/components/toastwidget.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
@@ -24,7 +23,6 @@ void ReportsPage::setupUi()
     vl->setContentsMargins(24, 24, 24, 24);
     vl->setSpacing(16);
 
-    // ── Page title ────────────────────────────────────────────────────────────
     QFont tf("EB Garamond"); tf.setPointSize(20);
     auto* title = new QLabel("Reports");
     title->setFont(tf);
@@ -35,7 +33,6 @@ void ReportsPage::setupUi()
     vl->addWidget(title);
     vl->addWidget(sub);
 
-    // ── Filter panel ──────────────────────────────────────────────────────────
     auto* filterFrame = new QFrame();
     filterFrame->setObjectName("card");
     filterFrame->setStyleSheet(
@@ -92,7 +89,6 @@ void ReportsPage::setupUi()
     fl->addWidget(clearLink);
     vl->addWidget(filterFrame);
 
-    // ── Summary stats bar ─────────────────────────────────────────────────────
     auto* statsFrame = new QFrame();
     statsFrame->setStyleSheet(
         "background-color: #163300; border-radius: 6px;");
@@ -118,7 +114,6 @@ void ReportsPage::setupUi()
     addStat("Maintenance Cost (YTD)",m_statMaintCost);
     vl->addWidget(statsFrame);
 
-    // ── Results table ─────────────────────────────────────────────────────────
     m_table = new QTableView(this);
     m_table->setObjectName("assetTable");
     m_table->setSelectionBehavior(QAbstractItemView::SelectRows);
@@ -132,7 +127,6 @@ void ReportsPage::setupUi()
     m_table->setSortingEnabled(true);
     vl->addWidget(m_table, 1);
 
-    // ── Export row ────────────────────────────────────────────────────────────
     auto* exportRow = new QHBoxLayout();
     exportRow->addStretch();
 
@@ -154,7 +148,6 @@ void ReportsPage::setupUi()
     refresh();
 }
 
-// ── Data loading ──────────────────────────────────────────────────────────────
 
 void ReportsPage::refresh()
 {
@@ -177,7 +170,6 @@ void ReportsPage::runReport()
     auto* model = new QStandardItemModel(m_currentAssets.size(), 8, this);
     model->setHorizontalHeaderLabels({
         "ASSET TAG", "NAME", "CATEGORY", "STATUS",
-        "ASSIGNED TO", "LOCATION", "PURCHASE DATE", "PRICE (₦)"
     });
 
     for (int row = 0; row < m_currentAssets.size(); ++row) {
@@ -187,7 +179,6 @@ void ReportsPage::runReport()
             a.name,
             a.category_name,
             statusToString(a.status).toUpper(),
-            a.assigned_to_name.isEmpty() ? "—" : a.assigned_to_name,
             a.location,
             a.purchase_date,
             QLocale().toString(a.purchase_price, 'f', 2)
@@ -221,14 +212,11 @@ void ReportsPage::updateSummaryStats()
     const double maintCost = m_reportService.getMaintenanceCostYtd();
 
     m_statValue->setText(
-        QString("₦%1").arg(QLocale().toString(totalVal, 'f', 0)));
     m_statTotal->setText(QString::number(summary.active));
     m_statAge->setText(QString("%1 yrs").arg(avgAge, 0, 'f', 1));
     m_statMaintCost->setText(
-        QString("₦%1").arg(QLocale().toString(maintCost, 'f', 0)));
 }
 
-// ── Slots ─────────────────────────────────────────────────────────────────────
 
 void ReportsPage::onApplyFilters() { runReport(); }
 
@@ -263,7 +251,6 @@ void ReportsPage::onExportCsv()
     }
 }
 
-// ── Static helpers ────────────────────────────────────────────────────────────
 
 QWidget* ReportsPage::makeStat(const QString& label, QLabel*& valueOut)
 {
@@ -272,7 +259,6 @@ QWidget* ReportsPage::makeStat(const QString& label, QLabel*& valueOut)
     vl->setContentsMargins(24, 0, 24, 0);
     vl->setAlignment(Qt::AlignCenter);
 
-    valueOut = new QLabel("—");
     QFont vf("EB Garamond"); vf.setPointSize(16);
     valueOut->setFont(vf);
     valueOut->setStyleSheet("color: #F5F5F5;");

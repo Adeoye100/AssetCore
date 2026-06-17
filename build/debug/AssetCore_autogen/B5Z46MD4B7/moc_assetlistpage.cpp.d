@@ -123,6 +123,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
@@ -159,7 +160,6 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
@@ -170,7 +170,6 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlineedit.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \

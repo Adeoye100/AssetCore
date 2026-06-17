@@ -1,12 +1,9 @@
-  ✏️   EmployeeService.cpp  →  EmployeeService.h  ➜  employeeservice.h
 #include "employeeservice.h"
-  ✏️   EmployeeService.cpp  →  Database.h  ➜  database.h
 #include "../core/database.h"
 #include <QSqlQuery>
 #include <QSqlError>
 #include <QDebug>
 
-// ── SQL constants ─────────────────────────────────────────────────────────────
 
 const QString EmployeeService::SQL_GET_ALL = R"(
     SELECT id, full_name, email, department, position, phone,
@@ -52,7 +49,6 @@ const QString EmployeeService::SQL_REACTIVATE = R"(
     UPDATE employees SET is_active = 1 WHERE id = :id
 )";
 
-// ── Implementations ───────────────────────────────────────────────────────────
 
 QList<Employee> EmployeeService::getAll(bool activeOnly)
 {
@@ -132,3 +128,5 @@ Employee EmployeeService::rowToEmployee(const QSqlQuery& q)
     e.is_active  = q.value("is_active").toBool();
     e.created_at = q.value("created_at").toString();
     return e;
+}
+}

@@ -22,7 +22,6 @@ void AssignmentPage::setupUi()
     vl->setContentsMargins(24, 24, 24, 24);
     vl->setSpacing(16);
 
-    // ── Header ──
     auto* headerRow = new QHBoxLayout();
     auto* title = new QLabel("Assignments", this);
     QFont tf("EB Garamond"); tf.setPointSize(22);
@@ -44,7 +43,6 @@ void AssignmentPage::setupUi()
     headerRow->addWidget(m_assignBtn);
     vl->addLayout(headerRow);
 
-    // ── Filter bar ──
     auto* filterRow = new QHBoxLayout();
     auto* filterLabel = new QLabel("Show:", this);
     filterLabel->setStyleSheet("color:#A8AEA8;");
@@ -56,7 +54,6 @@ void AssignmentPage::setupUi()
     filterRow->addStretch();
     vl->addLayout(filterRow);
 
-    // ── Table ──
     m_model = new AssignmentModel(this);
     m_table = new QTableView(this);
     m_table->setModel(m_model);
