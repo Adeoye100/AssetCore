@@ -365,6 +365,7 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
@@ -372,4 +373,16 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVariant \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h

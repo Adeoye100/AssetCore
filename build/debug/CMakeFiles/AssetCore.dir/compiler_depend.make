@@ -5248,6 +5248,7 @@ CMakeFiles/AssetCore.dir/src/main.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/main.
   /home/ad/Documents/CPP/QT/AMS/src/core/database.h \
   /home/ad/Documents/CPP/QT/AMS/src/core/seed_database.h \
   /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDir \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStandardPaths \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
@@ -13087,6 +13088,8 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.o: /home/ad/Documents/CPP/
 
 CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp \
   /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVariant \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
@@ -13223,6 +13226,15 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: /home/ad/Document
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
