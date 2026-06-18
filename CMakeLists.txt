@@ -25,6 +25,8 @@ find_package(Qt6 REQUIRED COMPONENTS
 set(SOURCES
     src/main.cpp
     src/core/database.cpp
+    src/ui/Sidebar.cpp
+    src/ui/dashboard/KpiCard.cpp
     src/services/AssetService.cpp
 
     src/models/assettablemodel.cpp
@@ -58,7 +60,7 @@ set(HEADERS
     src/models/maintenancemodel.h
 
     src/ui/MainWindow.h
-    src/ui/SideBar.h
+    src/ui/Sidebar.h
 
     src/ui/dashboard/dashboardpage.h
     src/ui/dashboard/KpiCard.h

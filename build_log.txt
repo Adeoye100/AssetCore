@@ -1,86 +1,76 @@
 [  0%] Built target AssetCore_autogen_timestamp_deps
 [  2%] Automatic MOC and UIC for target AssetCore
 [  2%] Built target AssetCore_autogen
-[  5%] Building CXX object CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o
-[  8%] Building CXX object CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o
-[ 11%] Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o
-In file included from [01m[K/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp:1[m[K:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h:11:10:[m[K [01;31m[Kfatal error: [m[K../../services/assetservice.h: No such file or directory
-   11 | #include [01;31m[K"../../services/assetservice.h"[m[K
-      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
-compilation terminated.
-gmake[2]: *** [CMakeFiles/AssetCore.dir/build.make:391: CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o] Error 1
-gmake[2]: *** Waiting for unfinished jobs....
-In file included from [01m[K/home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/moc_assetformdialog.cpp:9[m[K,
-                 from [01m[K/home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/mocs_compilation.cpp:7[m[K:
-[01m[K/home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/assetformdialog.h:11:10:[m[K [01;31m[Kfatal error: [m[K../../services/assetservice.h: No such file or directory
-   11 | #include [01;31m[K"../../services/assetservice.h"[m[K
-      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
-compilation terminated.
-gmake[2]: *** [CMakeFiles/AssetCore.dir/build.make:83: CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o] Error 1
-In file included from [01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:1[m[K:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h:19:34:[m[K [01;31m[Kerror: [m[K‘[01m[KQSqlQuery[m[K’ does not name a type
-   19 |     Category rowToCategory(const [01;31m[KQSqlQuery[m[K& q);
-      |                                  [01;31m[K^~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:9:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst QString CategoryService::SQL_GET_ALL[m[K’ is not a static data member of ‘[01m[Kclass CategoryService[m[K’
-    9 | const QString [01;31m[KCategoryService[m[K::SQL_GET_ALL = R"(
-      |               [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:15:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst QString CategoryService::SQL_GET_BY_ID[m[K’ is not a static data member of ‘[01m[Kclass CategoryService[m[K’
-   15 | const QString [01;31m[KCategoryService[m[K::SQL_GET_BY_ID = R"(
-      |               [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:20:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst QString CategoryService::SQL_INSERT[m[K’ is not a static data member of ‘[01m[Kclass CategoryService[m[K’
-   20 | const QString [01;31m[KCategoryService[m[K::SQL_INSERT = R"(
-      |               [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:25:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst QString CategoryService::SQL_UPDATE[m[K’ is not a static data member of ‘[01m[Kclass CategoryService[m[K’
-   25 | const QString [01;31m[KCategoryService[m[K::SQL_UPDATE = R"(
-      |               [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:31:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst QString CategoryService::SQL_DELETE[m[K’ is not a static data member of ‘[01m[Kclass CategoryService[m[K’
-   31 | const QString [01;31m[KCategoryService[m[K::SQL_DELETE = R"(
-      |               [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:35:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst QString CategoryService::SQL_IN_USE[m[K’ is not a static data member of ‘[01m[Kclass CategoryService[m[K’
-   35 | const QString [01;31m[KCategoryService[m[K::SQL_IN_USE = R"(
-      |               [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:[m[K In member function ‘[01m[KQList<Category> CategoryService::[01;32m[KgetAll[m[K()[m[K’:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:42:43:[m[K [01;31m[Kerror: [m[K‘[01m[KSQL_GET_ALL[m[K’ was not declared in this scope
-   42 |     auto q = Database::instance().prepare([01;31m[KSQL_GET_ALL[m[K);
-      |                                           [01;31m[K^~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:[m[K In member function ‘[01m[Kstd::optional<Category> CategoryService::[01;32m[KgetById[m[K(int)[m[K’:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:54:43:[m[K [01;31m[Kerror: [m[K‘[01m[KSQL_GET_BY_ID[m[K’ was not declared in this scope
-   54 |     auto q = Database::instance().prepare([01;31m[KSQL_GET_BY_ID[m[K);
-      |                                           [01;31m[K^~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:[m[K In member function ‘[01m[Kint CategoryService::[01;32m[Kcreate[m[K(const Category&)[m[K’:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:62:43:[m[K [01;31m[Kerror: [m[K‘[01m[KSQL_INSERT[m[K’ was not declared in this scope; did you mean ‘[01m[KQ_ASSERT[m[K’?
-   62 |     auto q = Database::instance().prepare([01;31m[KSQL_INSERT[m[K);
-      |                                           [01;31m[K^~~~~~~~~~[m[K
-      |                                           [32m[KQ_ASSERT[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:[m[K In member function ‘[01m[Kbool CategoryService::[01;32m[Kupdate[m[K(const Category&)[m[K’:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:74:43:[m[K [01;31m[Kerror: [m[K‘[01m[KSQL_UPDATE[m[K’ was not declared in this scope
-   74 |     auto q = Database::instance().prepare([01;31m[KSQL_UPDATE[m[K);
-      |                                           [01;31m[K^~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:[m[K In member function ‘[01m[Kbool CategoryService::[01;32m[Kremove[m[K(int)[m[K’:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:87:9:[m[K [01;31m[Kerror: [m[K‘[01m[KisInUse[m[K’ was not declared in this scope
-   87 |     if ([01;31m[KisInUse[m[K(id)) {
-      |         [01;31m[K^~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:91:43:[m[K [01;31m[Kerror: [m[K‘[01m[KSQL_DELETE[m[K’ was not declared in this scope
-   91 |     auto q = Database::instance().prepare([01;31m[KSQL_DELETE[m[K);
-      |                                           [01;31m[K^~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:[m[K At global scope:
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:96:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kbool CategoryService::[01;32m[KisInUse[m[K(int)[m[K’
-   96 | bool [01;31m[KCategoryService[m[K::isInUse(int id)
-      |      [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:96:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kbool CategoryService::[01;32m[KisInUse[m[K(int)[m[K’
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h:8:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass CategoryService[m[K’ defined here
-    8 | class [01;36m[KCategoryService[m[K
-      |       [01;36m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:105:10:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[KCategory CategoryService::[01;32m[KrowToCategory[m[K(const QSqlQuery&)[m[K’
-  105 | Category [01;31m[KCategoryService[m[K::rowToCategory(const QSqlQuery& q)
-      |          [01;31m[K^~~~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h:19:14:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[KCategory CategoryService::[01;32m[KrowToCategory[m[K(const int&)[m[K’
-   19 |     Category [01;36m[KrowToCategory[m[K(const QSqlQuery& q);
-      |              [01;36m[K^~~~~~~~~~~~~[m[K
-[01m[K/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h:8:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass CategoryService[m[K’ defined here
-    8 | class [01;36m[KCategoryService[m[K
-      |       [01;36m[K^~~~~~~~~~~~~~~[m[K
-gmake[2]: *** [CMakeFiles/AssetCore.dir/build.make:293: CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o] Error 1
+[  5%] Building CXX object CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o
+[  8%] Linking CXX executable AssetCore
+/usr/bin/ld: CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: in function `QtPrivate::QMetaTypeForType<Sidebar>::getDefaultCtr()::{lambda(QtPrivate::QMetaTypeInterface const*, void*)#1}::operator()(QtPrivate::QMetaTypeInterface const*, void*) const':
+/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h:2404:(.text._ZZN9QtPrivate16QMetaTypeForTypeI7SidebarE13getDefaultCtrEvENKUlPKNS_18QMetaTypeInterfaceEPvE_clES5_S6_[_ZZN9QtPrivate16QMetaTypeForTypeI7SidebarE13getDefaultCtrEvENKUlPKNS_18QMetaTypeInterfaceEPvE_clES5_S6_]+0x42): undefined reference to `Sidebar::Sidebar(QWidget*)'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV7KpiCard[_ZTV7KpiCard]+0x100): undefined reference to `KpiCard::paintEvent(QPaintEvent*)'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV7NavItem[_ZTV7NavItem]+0xa8): undefined reference to `NavItem::mousePressEvent(QMouseEvent*)'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV7NavItem[_ZTV7NavItem]+0xf0): undefined reference to `NavItem::enterEvent(QEnterEvent*)'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o:(.data.rel.ro._ZTV7NavItem[_ZTV7NavItem]+0xf8): undefined reference to `NavItem::leaveEvent(QEvent*)'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/main.cpp.o: in function `main':
+/home/ad/Documents/CPP/QT/AMS/src/main.cpp:30:(.text+0x256): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/main.cpp:31:(.text+0x276): undefined reference to `Database::open(QString const&)'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/main.cpp:35:(.text+0x308): undefined reference to `Database::initSchema()'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o: in function `AssetService::getAll(QString const&, QString const&, QString const&)':
+/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:66:(.text+0x43): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:66:(.text+0x5f): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o: in function `AssetService::getById(int)':
+/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:83:(.text+0x78e): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:83:(.text+0x7aa): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o: in function `AssetService::create(Asset const&)':
+/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:90:(.text+0x982): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:90:(.text+0x99e): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o: in function `AssetService::updateStatus(int, AssetStatus)':
+/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:111:(.text+0x136d): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:111:(.text+0x1389): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o: in function `AssetService::getSummary()':
+/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:119:(.text+0x15a0): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:119:(.text+0x15b9): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/AssetService.cpp.o: in function `AssetService::update(Asset const&)':
+/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:161:(.text+0x264d): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.cpp:161:(.text+0x2669): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: in function `MainWindow::MainWindow(QWidget*)':
+/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp:26:(.text+0x19c): undefined reference to `Sidebar::Sidebar(QWidget*)'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp:55:(.text+0x492): undefined reference to `Sidebar::setActiveIndex(int)'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: in function `CategoryService::getAll()':
+/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:42:(.text+0x2e): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:42:(.text+0x4a): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: in function `CategoryService::getById(int)':
+/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:54:(.text+0x2f8): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:54:(.text+0x314): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: in function `CategoryService::create(Category const&)':
+/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:62:(.text+0x4ec): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:62:(.text+0x508): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: in function `CategoryService::update(Category const&)':
+/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:74:(.text+0x84e): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:74:(.text+0x86a): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: in function `CategoryService::remove(int)':
+/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:91:(.text+0xc99): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:91:(.text+0xcb2): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: in function `CategoryService::isInUse(int)':
+/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:98:(.text+0xe10): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp:98:(.text+0xe29): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: in function `EmployeeService::getAll(bool)':
+/home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:55:(.text+0x36): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:55:(.text+0x6a): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: in function `EmployeeService::getById(int)':
+/home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:72:(.text+0x382): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:72:(.text+0x39e): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: in function `EmployeeService::create(Employee const&)':
+/home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:80:(.text+0x576): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:80:(.text+0x592): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: in function `EmployeeService::update(Employee const&)':
+/home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:95:(.text+0xaaf): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:95:(.text+0xac8): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: in function `EmployeeService::deactivate(int)':
+/home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:107:(.text+0xef2): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:107:(.text+0xf0b): undefined reference to `Database::prepare(QString const&) const'
+/usr/bin/ld: CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: in function `EmployeeService::reactivate(int)':
+/home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:114:(.text+0x1030): undefined reference to `Database::instance()'
+/usr/bin/ld: /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp:114:(.text+0x1049): undefined reference to `Database::prepare(QString const&) const'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/AssetCore.dir/build.make:594: AssetCore] Error 1
 gmake[1]: *** [CMakeFiles/Makefile2:86: CMakeFiles/AssetCore.dir/all] Error 2
 gmake: *** [Makefile:91: all] Error 2

@@ -1,31 +1,37 @@
-#include "kpicard.h"
+#include "KpiCard.h"
 #include <QPainter>
 #include <QFont>
+#include <QColor>
+#include <QRect>
 
 KpiCard::KpiCard(const QString& label, int value,
                  const QIcon& icon, QWidget* parent)
-    : QWidget(parent), m_label(label), m_value(value), m_icon(icon) {}
+    : QWidget(parent), m_label(label), m_value(value), m_icon(icon)
+{
+}
 
-void KpiCard::setValue(int value) {
+void KpiCard::setValue(int value)
+{
     m_value = value;
     update();  // triggers repaint
 }
 
-void KpiCard::paintEvent(QPaintEvent*) {
+void KpiCard::paintEvent(QPaintEvent*)
+{
     QPainter p(this);
     p.setRenderHint(QPainter::Antialiasing);
     const QRect r = rect();
 
     p.setBrush(QColor("#1E2620"));
     p.setPen(Qt::NoPen);
-    p.drawRoundedRect(r.adjusted(0,1,0,0), 6, 6);
+    p.drawRoundedRect(r.adjusted(0, 1, 0, 0), 6, 6);
 
     p.setPen(QPen(QColor(159, 232, 112, 77), 1));
     p.drawLine(12, 0, r.width() - 12, 0);
 
     p.setPen(QPen(QColor(159, 232, 112, 38), 1));
     p.setBrush(Qt::NoBrush);
-    p.drawRoundedRect(r.adjusted(0,1,-1,-1), 6, 6);
+    p.drawRoundedRect(r.adjusted(0, 1, -1, -1), 6, 6);
 
     const QPixmap px = m_icon.pixmap(20, 20);
     p.setOpacity(0.7);
@@ -36,7 +42,7 @@ void KpiCard::paintEvent(QPaintEvent*) {
     numFont.setPointSize(28);
     p.setFont(numFont);
     p.setPen(QColor("#F5F5F5"));
-    p.drawText(QRect(20, 18, r.width()-56, 50),
+    p.drawText(QRect(20, 18, r.width() - 56, 50),
                Qt::AlignLeft | Qt::AlignVCenter,
                QString::number(m_value));
 
@@ -44,6 +50,7 @@ void KpiCard::paintEvent(QPaintEvent*) {
     labelFont.setLetterSpacing(QFont::AbsoluteSpacing, 1.2);
     p.setFont(labelFont);
     p.setPen(QColor("#A8AEA8"));
-    p.drawText(QRect(20, 65, r.width()-40, 30),
+    p.drawText(QRect(20, 65, r.width() - 40, 30),
                Qt::AlignLeft | Qt::AlignVCenter,
                m_label.toUpper());
+}

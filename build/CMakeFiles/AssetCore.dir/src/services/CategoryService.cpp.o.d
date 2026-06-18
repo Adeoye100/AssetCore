@@ -2,10 +2,12 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp \
  /usr/include/stdc-predef.h \
  /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h \
- /home/ad/Documents/CPP/QT/AMS/src/services/../core/Types.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
  /usr/include/c++/13/type_traits \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -155,49 +157,13 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtresource.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qttranslation.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
- /usr/include/c++/13/functional /usr/include/c++/13/bits/stl_function.h \
- /usr/include/c++/13/backward/binders.h \
- /usr/include/c++/13/bits/refwrap.h \
- /usr/include/c++/13/bits/std_function.h \
- /usr/include/c++/13/unordered_map \
- /usr/include/c++/13/bits/unordered_map.h \
- /usr/include/c++/13/bits/hashtable.h \
- /usr/include/c++/13/bits/hashtable_policy.h \
- /usr/include/c++/13/ext/alloc_traits.h \
- /usr/include/c++/13/bits/alloc_traits.h \
- /usr/include/c++/13/bits/memoryfwd.h \
- /usr/include/c++/13/bits/allocator.h \
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
- /usr/include/c++/13/bits/new_allocator.h \
- /usr/include/c++/13/bits/node_handle.h \
- /usr/include/c++/13/bits/range_access.h \
- /usr/include/c++/13/bits/erase_if.h \
- /usr/include/c++/13/bits/memory_resource.h \
- /usr/include/c++/13/bits/uses_allocator_args.h \
- /usr/include/c++/13/vector /usr/include/c++/13/bits/stl_uninitialized.h \
- /usr/include/c++/13/bits/stl_vector.h \
- /usr/include/c++/13/bits/stl_bvector.h \
- /usr/include/c++/13/bits/vector.tcc /usr/include/c++/13/array \
- /usr/include/c++/13/compare /usr/include/c++/13/bits/stl_algo.h \
- /usr/include/c++/13/bits/algorithmfwd.h \
- /usr/include/c++/13/bits/stl_heap.h \
- /usr/include/c++/13/bits/uniform_int_dist.h \
- /usr/include/c++/13/bits/stl_tempbuf.h /usr/include/c++/13/cstdlib \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h /usr/include/string.h \
- /usr/include/strings.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydatapointer.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydataops.h \
+ /usr/include/string.h /usr/include/strings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
  /usr/include/c++/13/cstring /usr/include/c++/13/iterator \
  /usr/include/c++/13/bits/stream_iterator.h /usr/include/c++/13/iosfwd \
- /usr/include/c++/13/bits/stringfwd.h /usr/include/c++/13/bits/postypes.h \
+ /usr/include/c++/13/bits/stringfwd.h \
+ /usr/include/c++/13/bits/memoryfwd.h /usr/include/c++/13/bits/postypes.h \
  /usr/include/c++/13/cwchar /usr/include/wchar.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
@@ -229,12 +195,22 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
  /usr/include/c++/13/bits/locale_classes.h /usr/include/c++/13/string \
  /usr/include/c++/13/bits/char_traits.h \
+ /usr/include/c++/13/bits/allocator.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
+ /usr/include/c++/13/bits/new_allocator.h \
  /usr/include/c++/13/bits/ostream_insert.h \
  /usr/include/c++/13/bits/cxxabi_forced.h \
- /usr/include/c++/13/bits/basic_string.h /usr/include/c++/13/string_view \
+ /usr/include/c++/13/bits/stl_function.h \
+ /usr/include/c++/13/backward/binders.h \
+ /usr/include/c++/13/bits/refwrap.h \
+ /usr/include/c++/13/bits/range_access.h \
+ /usr/include/c++/13/bits/basic_string.h \
+ /usr/include/c++/13/ext/alloc_traits.h \
+ /usr/include/c++/13/bits/alloc_traits.h /usr/include/c++/13/string_view \
  /usr/include/c++/13/bits/string_view.tcc \
- /usr/include/c++/13/ext/string_conversions.h /usr/include/c++/13/cstdio \
- /usr/include/stdio.h /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+ /usr/include/c++/13/ext/string_conversions.h /usr/include/c++/13/cstdlib \
+ /usr/include/c++/13/cstdio /usr/include/stdio.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
@@ -246,11 +222,14 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/13/bits/charconv.h \
  /usr/include/c++/13/bits/basic_string.tcc \
+ /usr/include/c++/13/bits/memory_resource.h \
+ /usr/include/c++/13/bits/uses_allocator_args.h \
  /usr/include/c++/13/bits/locale_classes.tcc \
  /usr/include/c++/13/system_error \
  /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h \
  /usr/include/c++/13/stdexcept /usr/include/c++/13/bits/streambuf.tcc \
- /usr/include/c++/13/memory \
+ /usr/include/c++/13/memory /usr/include/c++/13/bits/stl_tempbuf.h \
+ /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
  /usr/include/c++/13/bits/align.h /usr/include/c++/13/bits/unique_ptr.h \
  /usr/include/c++/13/bits/shared_ptr.h \
@@ -261,7 +240,30 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /usr/include/c++/13/backward/auto_ptr.h \
  /usr/include/c++/13/pstl/glue_memory_defs.h \
  /usr/include/c++/13/pstl/execution_defs.h /usr/include/c++/13/algorithm \
+ /usr/include/c++/13/bits/stl_algo.h \
+ /usr/include/c++/13/bits/algorithmfwd.h \
+ /usr/include/c++/13/bits/stl_heap.h \
+ /usr/include/c++/13/bits/uniform_int_dist.h \
  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtmetamacros.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
+ /usr/include/c++/13/functional /usr/include/c++/13/bits/std_function.h \
+ /usr/include/c++/13/unordered_map \
+ /usr/include/c++/13/bits/unordered_map.h \
+ /usr/include/c++/13/bits/hashtable.h \
+ /usr/include/c++/13/bits/hashtable_policy.h \
+ /usr/include/c++/13/bits/node_handle.h \
+ /usr/include/c++/13/bits/erase_if.h /usr/include/c++/13/vector \
+ /usr/include/c++/13/bits/stl_vector.h \
+ /usr/include/c++/13/bits/stl_bvector.h \
+ /usr/include/c++/13/bits/vector.tcc /usr/include/c++/13/array \
+ /usr/include/c++/13/compare \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearray.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringfwd.h \
@@ -273,11 +275,22 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringtokenizer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringbuilder.h \
+ /usr/include/c++/13/numeric /usr/include/c++/13/bits/stl_numeric.h \
+ /usr/include/c++/13/pstl/glue_numeric_defs.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
@@ -285,11 +298,7 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfloat16.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
- /usr/include/c++/13/numeric /usr/include/c++/13/bits/stl_numeric.h \
- /usr/include/c++/13/pstl/glue_numeric_defs.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmath.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetacontainer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
@@ -316,11 +325,6 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringmatcher.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qshareddata_impl.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
@@ -332,20 +336,15 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbindingstorage.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/chrono.h \
  /usr/include/c++/13/ratio /usr/include/c++/13/ctime \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+ /home/ad/Documents/CPP/QT/AMS/src/services/../core/Types.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
  /home/ad/Documents/CPP/QT/AMS/src/services/../core/database.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
- /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \

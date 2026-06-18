@@ -8,7 +8,7 @@
 #include <QPushButton>
 #include <QLabel>
 #include "../../core/Types.h"
-#include "../../services/assetservice.h"
+#include "../../services/AssetService.h"
 #include "../../services/CategoryService.h"
 #include "../../services/employeeservice.h"
 

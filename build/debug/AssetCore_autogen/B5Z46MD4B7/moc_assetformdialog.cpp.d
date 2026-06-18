@@ -1,13 +1,13 @@
 /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/moc_assetformdialog.cpp: /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h \
   /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/moc_predefs.h \
   /home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
+  /home/ad/Documents/CPP/QT/AMS/src/services/AssetService.h \
   /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h \
   /home/ad/Documents/CPP/QT/AMS/src/services/employeeservice.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \

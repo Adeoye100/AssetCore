@@ -394,8 +394,8 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstackedwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YPKJ5OE7LN/moc_SideBar.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YPKJ5OE7LN/../../../../src/ui/SideBar.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YPKJ5OE7LN/moc_Sidebar.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YPKJ5OE7LN/../../../../src/ui/Sidebar.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
@@ -439,16 +439,10 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YPKJ5OE7LN/../../../../src/ui/TopBar.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlineedit.h \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/moc_assetlistpage.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/assetlistpage.h \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignDialog.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignDialog.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/moc_assetformdialog.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/assetformdialog.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignmentPage.h \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_filtercombo.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/filtercombo.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
@@ -462,6 +456,27 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/../../services/CategoryService.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/../../services/employeeservice.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/moc_assetlistpage.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/assetlistpage.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignDialog.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignDialog.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignmentPage.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_filtercombo.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/filtercombo.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_toastwidget.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/toastwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
@@ -478,11 +493,11 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/../../../../src/ui/dashboard/ActivityFeed.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/moc_KpiCard.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/../../../../src/ui/dashboard/KpiCard.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/moc_dashboardpage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/../../../../src/ui/dashboard/dashboardpage.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenanceLogDialog.cpp \

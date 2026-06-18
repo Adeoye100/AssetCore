@@ -534,9 +534,9 @@
 			null
 		],
 		[
-			"/home/ad/Documents/CPP/QT/AMS/src/ui/SideBar.h",
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.h",
 			"MU",
-			"YPKJ5OE7LN/moc_SideBar.cpp",
+			"YPKJ5OE7LN/moc_Sidebar.cpp",
 			null
 		],
 		[
@@ -760,6 +760,7 @@
 			null
 		],
 		[ "/home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp", "MU", null ],
+		[ "/home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.cpp", "MU", null ],
 		[ "/home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp", "MU", null ],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.cpp",
@@ -808,6 +809,11 @@
 		],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.cpp",
 			"MU",
 			null
 		],

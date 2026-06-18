@@ -491,6 +491,30 @@ src/ui/MainWindow.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.s
 .PHONY : src/ui/MainWindow.cpp.s
 
+src/ui/Sidebar.o: src/ui/Sidebar.cpp.o
+.PHONY : src/ui/Sidebar.o
+
+# target to build an object file
+src/ui/Sidebar.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.o
+.PHONY : src/ui/Sidebar.cpp.o
+
+src/ui/Sidebar.i: src/ui/Sidebar.cpp.i
+.PHONY : src/ui/Sidebar.i
+
+# target to preprocess a source file
+src/ui/Sidebar.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.i
+.PHONY : src/ui/Sidebar.cpp.i
+
+src/ui/Sidebar.s: src/ui/Sidebar.cpp.s
+.PHONY : src/ui/Sidebar.s
+
+# target to generate assembly for a file
+src/ui/Sidebar.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.s
+.PHONY : src/ui/Sidebar.cpp.s
+
 src/ui/TopBar.o: src/ui/TopBar.cpp.o
 .PHONY : src/ui/TopBar.o
 
@@ -755,6 +779,30 @@ src/ui/dashboard/ActivityFeed.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.s
 .PHONY : src/ui/dashboard/ActivityFeed.cpp.s
 
+src/ui/dashboard/KpiCard.o: src/ui/dashboard/KpiCard.cpp.o
+.PHONY : src/ui/dashboard/KpiCard.o
+
+# target to build an object file
+src/ui/dashboard/KpiCard.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.o
+.PHONY : src/ui/dashboard/KpiCard.cpp.o
+
+src/ui/dashboard/KpiCard.i: src/ui/dashboard/KpiCard.cpp.i
+.PHONY : src/ui/dashboard/KpiCard.i
+
+# target to preprocess a source file
+src/ui/dashboard/KpiCard.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.i
+.PHONY : src/ui/dashboard/KpiCard.cpp.i
+
+src/ui/dashboard/KpiCard.s: src/ui/dashboard/KpiCard.cpp.s
+.PHONY : src/ui/dashboard/KpiCard.s
+
+# target to generate assembly for a file
+src/ui/dashboard/KpiCard.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.s
+.PHONY : src/ui/dashboard/KpiCard.cpp.s
+
 src/ui/dashboard/dashboardpage.o: src/ui/dashboard/dashboardpage.cpp.o
 .PHONY : src/ui/dashboard/dashboardpage.o
 
@@ -952,6 +1000,9 @@ help:
 	@echo "... src/ui/MainWindow.o"
 	@echo "... src/ui/MainWindow.i"
 	@echo "... src/ui/MainWindow.s"
+	@echo "... src/ui/Sidebar.o"
+	@echo "... src/ui/Sidebar.i"
+	@echo "... src/ui/Sidebar.s"
 	@echo "... src/ui/TopBar.o"
 	@echo "... src/ui/TopBar.i"
 	@echo "... src/ui/TopBar.s"
@@ -985,6 +1036,9 @@ help:
 	@echo "... src/ui/dashboard/ActivityFeed.o"
 	@echo "... src/ui/dashboard/ActivityFeed.i"
 	@echo "... src/ui/dashboard/ActivityFeed.s"
+	@echo "... src/ui/dashboard/KpiCard.o"
+	@echo "... src/ui/dashboard/KpiCard.i"
+	@echo "... src/ui/dashboard/KpiCard.s"
 	@echo "... src/ui/dashboard/dashboardpage.o"
 	@echo "... src/ui/dashboard/dashboardpage.i"
 	@echo "... src/ui/dashboard/dashboardpage.s"

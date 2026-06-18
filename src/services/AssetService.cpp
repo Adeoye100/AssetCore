@@ -149,3 +149,33 @@ Asset AssetService::rowToAsset(const QSqlQuery& q) {
     a.assigned_employee_id = q.value("assigned_employee_id").toInt();
     return a;
 }
+bool AssetService::update(const Asset& asset) {
+    static const QString SQL =
+        "UPDATE assets SET "
+        "  asset_tag=:tag, name=:name, category_id=:catId, "
+        "  purchase_date=:pd, purchase_price=:pp, vendor=:vendor, "
+        "  warranty_expiry=:we, status=:status, location=:loc, "
+        "  assigned_to=:assignedTo, notes=:notes, image_path=:img, "
+        "  updated_at=datetime('now') "
+        "WHERE id=:id";
+    auto q = Database::instance().prepare(SQL);
+    q.bindValue(":tag",        asset.asset_tag);
+    q.bindValue(":name",       asset.name);
+    q.bindValue(":catId",      asset.category_id);
+    q.bindValue(":pd",         asset.purchase_date);
+    q.bindValue(":pp",         asset.purchase_price);
+    q.bindValue(":vendor",     asset.vendor);
+    q.bindValue(":we",         asset.warranty_expiry);
+    q.bindValue(":status",     statusToString(asset.status));
+    q.bindValue(":loc",        asset.location);
+    q.bindValue(":assignedTo", asset.assigned_to_name);
+    q.bindValue(":notes",      asset.notes);
+    q.bindValue(":img",        asset.image_path);
+    q.bindValue(":id",         asset.id);
+    if (!q.exec()) {
+        qWarning() << "AssetService::update failed:" << q.lastError().text();
+        return false;
+    }
+    return q.numRowsAffected() > 0;
+}
+

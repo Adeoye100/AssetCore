@@ -1,16 +1,21 @@
+#pragma once
 #include <QWidget>
 #include <QString>
 #include <QIcon>
+#include <QPaintEvent>
 
-class KpiCard : public QWidget {
+class KpiCard : public QWidget
+{
     Q_OBJECT
 public:
-    KpiCard(const QString& label, int value,
-            const QIcon& icon, QWidget* parent = nullptr);
+    explicit KpiCard(const QString& label, int value,
+                     const QIcon& icon, QWidget* parent = nullptr);
+
     void setValue(int value);
-    QSize sizeHint() const override { return {220, 110}; }
+
 protected:
-    void paintEvent(QPaintEvent*) override;
+    void paintEvent(QPaintEvent* event) override;
+
 private:
     QString m_label;
     int     m_value;
