@@ -12,6 +12,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/mocs_compilation.cpp" "CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp" "CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/core/database.cpp" "CMakeFiles/AssetCore.dir/src/core/database.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/core/database.cpp.o.d"
+  "/home/ad/Documents/CPP/QT/AMS/src/core/seed_database.cpp" "CMakeFiles/AssetCore.dir/src/core/seed_database.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/core/seed_database.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/main.cpp" "CMakeFiles/AssetCore.dir/src/main.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/main.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.cpp" "CMakeFiles/AssetCore.dir/src/models/assettablemodel.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/models/assettablemodel.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/models/assignmentmodel.cpp" "CMakeFiles/AssetCore.dir/src/models/assignmentmodel.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/models/assignmentmodel.cpp.o.d"

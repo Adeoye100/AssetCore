@@ -338,9 +338,6 @@ QT_CREATOR_ENABLE_PACKAGE_MANAGER_SETUP:BOOL=ON
 QT_CREATOR_SOURCE_GROUPS:BOOL=ON
 
 //No help, variable specified on the command line.
-QT_ENABLE_QML_DEBUG:BOOL=ON
-
-//No help, variable specified on the command line.
 QT_QMAKE_EXECUTABLE:FILEPATH=/home/ad/Qt/6.5.3/gcc_64/bin/qmake
 
 //The directory containing a CMake configuration file for Qt6Charts.
@@ -1400,6 +1397,6 @@ Vulkan_LIBRARY-ADVANCED:INTERNAL=1
 //linker supports push/pop state
 _CMAKE_LINKER_PUSHPOP_STATE_SUPPORTED:INTERNAL=TRUE
 //CMAKE_INSTALL_PREFIX during last run
-_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/usr/local
+_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/tmp
 __pkg_config_checked_PKG_XKB:INTERNAL=1
 

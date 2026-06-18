@@ -1,7 +1,7 @@
 # Company Asset Management System
 ## Technical Proposal & Implementation Plan
 
-**Author:** Opeyemi  
+**Author:** Adeoye Opeyemi  
 **Project Type:** Desktop Application Development  
 **Technology Stack:** Qt 6.8 (C++), SQLite  
 **Timeline:** 2 Weeks  
@@ -154,57 +154,6 @@ A **cross-platform desktop application** built with Qt/C++ and SQLite that provi
 │ notes               │
 │ created_at          │
 └─────────────────────┘
-```
-
-### Database Schema
-
-```sql
--- Categories table: Asset classification
-CREATE TABLE categories (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    name TEXT NOT NULL UNIQUE,
-    description TEXT,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-
--- Assets table: Core asset records
-CREATE TABLE assets (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    name TEXT NOT NULL,
-    category_id INTEGER NOT NULL,
-    serial_number TEXT UNIQUE,
-    purchase_date DATE,
-    purchase_cost REAL CHECK(purchase_cost >= 0),
-    location TEXT,
-    assigned_to TEXT,
-    status TEXT CHECK(status IN ('Available', 'In Use', 'Maintenance', 'Retired')) DEFAULT 'Available',
-    notes TEXT,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE RESTRICT
-);
-
--- Indexes for performance
-CREATE INDEX idx_assets_category ON assets(category_id);
-CREATE INDEX idx_assets_status ON assets(status);
-CREATE INDEX idx_assets_serial ON assets(serial_number);
-CREATE INDEX idx_assets_location ON assets(location);
-
--- Trigger to update timestamp on modification
-CREATE TRIGGER update_asset_timestamp 
-AFTER UPDATE ON assets
-BEGIN
-    UPDATE assets SET updated_at = CURRENT_TIMESTAMP WHERE id = NEW.id;
-END;
-
--- Sample categories (initial data)
-INSERT INTO categories (name, description) VALUES 
-    ('Computer Hardware', 'Laptops, desktops, servers, workstations'),
-    ('Peripherals', 'Monitors, keyboards, mice, printers, scanners'),
-    ('Furniture', 'Desks, chairs, filing cabinets, shelving'),
-    ('Office Equipment', 'Projectors, whiteboards, phones, cameras'),
-    ('Software Licenses', 'Operating systems, productivity suites, development tools'),
-    ('Networking', 'Routers, switches, access points, cables');
 ```
 
 ### Data Validation Rules
@@ -701,7 +650,6 @@ As the master craftsman Bezalel was *"filled with the Spirit of God, with wisdom
 - **Knowledge** (Qt framework, C++ mastery, SQLite)
 - **Skill** (translating requirements into working software)
 
----
 
 ## Conclusion
 
@@ -748,65 +696,6 @@ This Company Asset Management System represents a strategic pivot from web techn
 
 ### Appendix A: Code Sample (Asset Class Definition)
 
-```cpp
-// asset.h - Data model for an asset
-#ifndef ASSET_H
-#define ASSET_H
-
-#include <QString>
-#include <QDate>
-
-class Asset {
-public:
-    int id;                     // Primary key (auto-increment)
-    QString name;               // Asset name
-    int categoryId;             // Foreign key to categories
-    QString serialNumber;       // Unique identifier
-    QDate purchaseDate;         // Date of purchase
-    double purchaseCost;        // Purchase cost
-    QString location;           // Physical location
-    QString assignedTo;         // Person responsible
-    QString status;             // Available, In Use, Maintenance, Retired
-    QString notes;              // Additional information
-    
-    // Validation
-    bool isValid() const {
-        return !name.isEmpty() && 
-               categoryId > 0 && 
-               purchaseCost >= 0;
-    }
-};
-
-#endif // ASSET_H
-```
-
-### Appendix B: Sample SQL Queries
-
-```sql
--- Search assets by keyword across multiple fields
-SELECT a.*, c.name as category_name 
-FROM assets a
-JOIN categories c ON a.category_id = c.id
-WHERE a.name LIKE '%laptop%' 
-   OR a.serial_number LIKE '%laptop%'
-   OR a.location LIKE '%laptop%'
-   OR a.assigned_to LIKE '%laptop%';
-
--- Generate category breakdown report
-SELECT c.name AS category, 
-       COUNT(a.id) AS asset_count,
-       SUM(a.purchase_cost) AS total_value
-FROM categories c
-LEFT JOIN assets a ON c.id = a.category_id
-GROUP BY c.id, c.name
-ORDER BY asset_count DESC;
-
--- Find assets needing maintenance (example extension)
-SELECT * FROM assets 
-WHERE status = 'Maintenance'
-ORDER BY updated_at DESC;
-```
-
 ### Appendix C: References
 
 **Technical Documentation:**
@@ -825,11 +714,9 @@ ORDER BY updated_at DESC;
 
 ---
 
-**Prepared by:** Opeyemi  
-**Contact:** [Your Email/LinkedIn]  
+**Prepared by:** AdeoyeOpeyemi  
+**Contact:** [adeoyeopeyemi951@gmail.com]  
 **Date:** May 7, 2026  
 **Version:** 1.0 - Final Proposal
 
 ---
-
-*"Commit your work to the LORD, and your plans will be established."* (Proverbs 16:3)

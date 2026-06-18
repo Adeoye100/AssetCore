@@ -12,6 +12,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/core/database.cpp.o"
   "CMakeFiles/AssetCore.dir/src/core/database.cpp.o.d"
+  "CMakeFiles/AssetCore.dir/src/core/seed_database.cpp.o"
+  "CMakeFiles/AssetCore.dir/src/core/seed_database.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/main.cpp.o"
   "CMakeFiles/AssetCore.dir/src/main.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/models/assettablemodel.cpp.o"

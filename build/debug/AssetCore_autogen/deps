@@ -11,6 +11,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
 	/home/ad/Documents/CPP/QT/AMS/src/core/database.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/core/database.h \
+	/home/ad/Documents/CPP/QT/AMS/src/core/seed_database.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/core/seed_database.h \
 	/home/ad/Documents/CPP/QT/AMS/src/main.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.h \

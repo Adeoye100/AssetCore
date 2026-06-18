@@ -403,6 +403,7 @@ CMakeFiles/AssetCore.dir/src/main.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+ /home/ad/Documents/CPP/QT/AMS/src/core/seed_database.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \

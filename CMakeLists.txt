@@ -25,6 +25,7 @@ find_package(Qt6 REQUIRED COMPONENTS
 set(SOURCES
     src/main.cpp
     src/core/database.cpp
+    src/core/seed_database.cpp
     src/ui/Sidebar.cpp
     src/ui/dashboard/KpiCard.cpp
     src/services/AssetService.cpp

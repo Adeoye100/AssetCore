@@ -227,6 +227,30 @@ src/core/database.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/database.cpp.s
 .PHONY : src/core/database.cpp.s
 
+src/core/seed_database.o: src/core/seed_database.cpp.o
+.PHONY : src/core/seed_database.o
+
+# target to build an object file
+src/core/seed_database.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/seed_database.cpp.o
+.PHONY : src/core/seed_database.cpp.o
+
+src/core/seed_database.i: src/core/seed_database.cpp.i
+.PHONY : src/core/seed_database.i
+
+# target to preprocess a source file
+src/core/seed_database.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/seed_database.cpp.i
+.PHONY : src/core/seed_database.cpp.i
+
+src/core/seed_database.s: src/core/seed_database.cpp.s
+.PHONY : src/core/seed_database.s
+
+# target to generate assembly for a file
+src/core/seed_database.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/seed_database.cpp.s
+.PHONY : src/core/seed_database.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -967,6 +991,9 @@ help:
 	@echo "... src/core/database.o"
 	@echo "... src/core/database.i"
 	@echo "... src/core/database.s"
+	@echo "... src/core/seed_database.o"
+	@echo "... src/core/seed_database.i"
+	@echo "... src/core/seed_database.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

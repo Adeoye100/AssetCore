@@ -2094,18 +2094,6 @@
 			"value" : "ON"
 		},
 		{
-			"name" : "QT_ENABLE_QML_DEBUG",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "No help, variable specified on the command line."
-				}
-			],
-			"type" : "BOOL",
-			"value" : "ON"
-		},
-		{
 			"name" : "QT_FEATURE_abstractbutton",
 			"properties" : 
 			[
@@ -6967,7 +6955,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/usr/local"
+			"value" : "/tmp"
 		},
 		{
 			"name" : "__pkg_config_checked_PKG_XKB",

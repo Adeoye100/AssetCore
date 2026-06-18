@@ -442,6 +442,12 @@
 			null
 		],
 		[
+			"/home/ad/Documents/CPP/QT/AMS/src/core/seed_database.h",
+			"MU",
+			"PRMOGMWJPH/moc_seed_database.cpp",
+			null
+		],
+		[
 			"/home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.h",
 			"MU",
 			"M4YTXQ7V2H/moc_assettablemodel.cpp",
@@ -680,6 +686,11 @@
 	[
 		[ "/home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp", "MU", null ],
 		[ "/home/ad/Documents/CPP/QT/AMS/src/core/database.cpp", "MU", null ],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/core/seed_database.cpp",
+			"MU",
+			null
+		],
 		[ "/home/ad/Documents/CPP/QT/AMS/src/main.cpp", "MU", null ],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/models/assettablemodel.cpp",
