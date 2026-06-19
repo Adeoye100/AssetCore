@@ -394,6 +394,8 @@ CMakeFiles/AssetCore.dir/src/main.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstandardpaths.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
  /home/ad/Documents/CPP/QT/AMS/src/core/database.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \

@@ -384,5 +384,28 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVariant \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtablewidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHeaderView \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qheaderview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h

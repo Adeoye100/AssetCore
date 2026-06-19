@@ -411,12 +411,12 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/../core/AppSettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout

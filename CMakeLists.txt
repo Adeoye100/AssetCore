@@ -52,6 +52,7 @@ set(SOURCES
 set(HEADERS
 
     src/core/database.h
+    src/core/seed_database.h
     src/core/AppSettings.h
     src/core/Types.h
     src/services/AssetService.h

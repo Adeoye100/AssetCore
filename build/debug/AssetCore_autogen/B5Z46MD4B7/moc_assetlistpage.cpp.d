@@ -1,6 +1,5 @@
 /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/moc_assetlistpage.cpp: /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.h \
   /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/moc_predefs.h \
-  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \

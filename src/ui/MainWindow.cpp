@@ -9,6 +9,7 @@
 #include "../core/AppSettings.h"
 #include <QHBoxLayout>
 #include <QVBoxLayout>
+#include <QStackedWidget>
 
 MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent)
 {
@@ -59,10 +60,10 @@ MainWindow::~MainWindow() {}
 
 void MainWindow::setupConnections()
 {
-    connect(m_sidebar, &Sidebar::pageChanged,
-            this, &MainWindow::onPageChanged);
-    connect(m_topBar, &TopBar::searchTextChanged,
-            this, &MainWindow::onSearchChanged);
+    // The clean connections with no broken parenthesis
+    connect(m_sidebar, &Sidebar::pageChanged, this, &MainWindow::onPageChanged);
+    connect(m_topBar, &TopBar::searchTextChanged, this, &MainWindow::onSearchChanged);
+    connect(m_dashboardPage, &DashboardPage::kpiClicked, this, &MainWindow::onKpiClicked);
 }
 
 void MainWindow::onPageChanged(int index)
@@ -73,6 +74,7 @@ void MainWindow::onPageChanged(int index)
     m_stack->setCurrentIndex(index);
     m_topBar->setPageTitle(titles.value(index, "AssetCore"));
     AppSettings::instance().setLastPageIndex(index);
+    
     switch (index) {
         case 0: m_dashboardPage->refresh();   break;
         case 1: m_assetListPage->refresh();   break;
@@ -87,4 +89,10 @@ void MainWindow::onSearchChanged(const QString& text)
 {
     if (m_stack->currentIndex() == 1)
         m_assetListPage->filterByText(text);
+}
+
+void MainWindow::onKpiClicked(const QString& filterId)
+{
+    m_sidebar->setActiveIndex(1);
+    m_assetListPage->filterByStatus(filterId);
 }

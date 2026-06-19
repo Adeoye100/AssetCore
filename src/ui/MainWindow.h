@@ -20,6 +20,7 @@ public:
 private slots:
     void onPageChanged(int index);
     void onSearchChanged(const QString& text);
+    void onKpiClicked(const QString& filterId);
 
 private:
     TopBar*          m_topBar;
