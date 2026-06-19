@@ -410,6 +410,46 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtablewidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidgetItem \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
@@ -418,5 +458,4 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h

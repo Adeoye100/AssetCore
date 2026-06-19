@@ -81,6 +81,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
@@ -129,6 +130,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
@@ -203,12 +205,14 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
@@ -225,6 +229,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qkeysequence.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpaintdevice.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpalette.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
@@ -259,17 +264,21 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidget \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidgetItem \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
@@ -294,6 +303,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtablewidget.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \

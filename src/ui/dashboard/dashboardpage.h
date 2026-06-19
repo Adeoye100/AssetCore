@@ -2,36 +2,83 @@
 #define DASHBOARDPAGE_H
 
 #include <QWidget>
-
-class QLabel;
-class QVBoxLayout;
-class QHBoxLayout;
-class QTableWidget;
+#include <QLabel>
+#include <QLineEdit>
+#include <QPushButton>
+#include <QHBoxLayout>
+#include <QVBoxLayout>
+#include <QFrame>
+#include <QTableWidget>
+#include <QTableWidgetItem>
+#include <QSqlQuery>
+#include <QColor>
+#include <QPainter>
+#include <QPaintEvent>
+#include <QMouseEvent>
+#include <QVector>
+#include <QPair>
 
 class DashboardPage : public QWidget
 {
     Q_OBJECT
 public:
-    explicit DashboardPage(QWidget* parent = nullptr);
+    explicit DashboardPage(QWidget *parent = nullptr);
+    ~DashboardPage();
+
+public slots:
     void refresh();
 
 signals:
-    // Signal to tell MainWindow to jump to the Asset page and filter
-    void kpiClicked(const QString& filterText);
+    void kpiClicked(const QString &statusFilter);
 
-protected:
-    bool eventFilter(QObject* watched, QEvent* event) override;
+private slots:
+    void onGenerateReport();
+    void onAddAsset();
 
 private:
-    QWidget* createKpiCard(const QString& title, QLabel*& valueLabel, const QString& accentColor, const QString& filterId);
-    void setupRecentActivityTable();
+    void setupUi();
+    void createKpiCard(const QString &label, int value, const QString &status,
+                       const QColor &textColor);
+    void populateKpiData();
+    void populateChart();
+    void populateActivity();
+    void populateRecentTable();
+    void clearKpiCards();
 
-    QLabel* m_lblTotalAssets;
-    QLabel* m_lblActiveAssets;
-    QLabel* m_lblAssignedAssets;
-    QLabel* m_lblMaintenanceAssets;
-    
-    QTableWidget* m_recentTable;
+    bool eventFilter(QObject *obj, QEvent *event) override;
+
+    // style constants
+    const QColor ColorSidebar      = QColor(0x16,0x33,0x00);
+    const QColor ColorAccent       = QColor(0x9F,0xE8,0x70);
+    const QColor ColorSurfaceDark  = QColor(0x2A,0x2C,0x2A);
+    const QColor ColorSurfaceCard  = QColor(0x3D,0x3F,0x3D);
+    const QColor ColorTextPrimary  = QColor(0xF5,0xF5,0xF5);
+    const QColor ColorTextMuted    = QColor(0x9A,0x9C,0x9A);
+    const QColor ColorMaintenance  = QColor(0xE8,0xC8,0x70);
+
+    // UI components
+    QLabel *titleLabel;
+    QLineEdit *searchLineEdit;
+    QPushButton *generateReportBtn;
+    QPushButton *addAssetBtn;
+    QLabel *welcomeLabel;
+    QLabel *welcomeSubtitle;
+    QWidget *welcomeContainer;
+    QWidget *kpiContainer;
+    QHBoxLayout *kpiLayout;
+    class ChartWidget : public QWidget {
+    public:
+        explicit ChartWidget(QWidget *parent = nullptr);
+        void setData(const QVector<QPair<QString,int>> &data);
+    protected:
+        void paintEvent(QPaintEvent *event) override;
+    private:
+        QVector<QPair<QString,int>> chartData;
+    };
+    ChartWidget *chartWidget;
+    QWidget *activityContainer;
+    QVBoxLayout *activityLayout;
+    QTableWidget *recentTable;
 };
 
 #endif // DASHBOARDPAGE_H

@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "../../../../src/ui/dashboard/dashboardpage.h"
+#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #if __has_include(<QtCore/qtmochelpers.h>)
@@ -41,15 +42,21 @@ static constexpr auto qt_meta_stringdata_CLASSDashboardPageENDCLASS = QtMocHelpe
     "DashboardPage",
     "kpiClicked",
     "",
-    "filterText"
+    "statusFilter",
+    "refresh",
+    "onGenerateReport",
+    "onAddAsset"
 );
 #else  // !QT_MOC_HAS_STRING_DATA
 struct qt_meta_stringdata_CLASSDashboardPageENDCLASS_t {
-    uint offsetsAndSizes[8];
+    uint offsetsAndSizes[14];
     char stringdata0[14];
     char stringdata1[11];
     char stringdata2[1];
-    char stringdata3[11];
+    char stringdata3[13];
+    char stringdata4[8];
+    char stringdata5[17];
+    char stringdata6[11];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_CLASSDashboardPageENDCLASS_t::offsetsAndSizes) + ofs), len 
@@ -58,12 +65,18 @@ Q_CONSTINIT static const qt_meta_stringdata_CLASSDashboardPageENDCLASS_t qt_meta
         QT_MOC_LITERAL(0, 13),  // "DashboardPage"
         QT_MOC_LITERAL(14, 10),  // "kpiClicked"
         QT_MOC_LITERAL(25, 0),  // ""
-        QT_MOC_LITERAL(26, 10)   // "filterText"
+        QT_MOC_LITERAL(26, 12),  // "statusFilter"
+        QT_MOC_LITERAL(39, 7),  // "refresh"
+        QT_MOC_LITERAL(47, 16),  // "onGenerateReport"
+        QT_MOC_LITERAL(64, 10)   // "onAddAsset"
     },
     "DashboardPage",
     "kpiClicked",
     "",
-    "filterText"
+    "statusFilter",
+    "refresh",
+    "onGenerateReport",
+    "onAddAsset"
 };
 #undef QT_MOC_LITERAL
 #endif // !QT_MOC_HAS_STRING_DATA
@@ -75,7 +88,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSDashboardPageENDCLASS[] = {
       11,       // revision
        0,       // classname
        0,    0, // classinfo
-       1,   14, // methods
+       4,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -83,10 +96,20 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSDashboardPageENDCLASS[] = {
        1,       // signalCount
 
  // signals: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    1,   20,    2, 0x06,    1 /* Public */,
+       1,    1,   38,    2, 0x06,    1 /* Public */,
+
+ // slots: name, argc, parameters, tag, flags, initial metatype offsets
+       4,    0,   41,    2, 0x0a,    3 /* Public */,
+       5,    0,   42,    2, 0x08,    4 /* Private */,
+       6,    0,   43,    2, 0x08,    5 /* Private */,
 
  // signals: parameters
     QMetaType::Void, QMetaType::QString,    3,
+
+ // slots: parameters
+    QMetaType::Void,
+    QMetaType::Void,
+    QMetaType::Void,
 
        0        // eod
 };
@@ -102,7 +125,13 @@ Q_CONSTINIT const QMetaObject DashboardPage::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<DashboardPage, std::true_type>,
         // method 'kpiClicked'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
+        // method 'refresh'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'onGenerateReport'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'onAddAsset'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>
     >,
     nullptr
 } };
@@ -114,6 +143,9 @@ void DashboardPage::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
         (void)_t;
         switch (_id) {
         case 0: _t->kpiClicked((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
+        case 1: _t->refresh(); break;
+        case 2: _t->onGenerateReport(); break;
+        case 3: _t->onAddAsset(); break;
         default: ;
         }
     } else if (_c == QMetaObject::IndexOfMethod) {
@@ -147,13 +179,13 @@ int DashboardPage::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
+        if (_id < 4)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 4;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
+        if (_id < 4)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 1;
+        _id -= 4;
     }
     return _id;
 }

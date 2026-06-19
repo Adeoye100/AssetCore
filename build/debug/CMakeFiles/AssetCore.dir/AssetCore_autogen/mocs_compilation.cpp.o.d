@@ -500,6 +500,17 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/moc_dashboardpage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/../../../../src/ui/dashboard/dashboardpage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtablewidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidgetItem \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenanceLogDialog.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/../../../../src/ui/maintenance/MaintenanceLogDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp \
