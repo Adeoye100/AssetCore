@@ -15,7 +15,7 @@ NavItem::NavItem(const QString& icon, const QString& label,
     m_iconLabel->setFixedWidth(20);
     m_iconLabel->setAlignment(Qt::AlignCenter);
     m_textLabel = new QLabel(label, this);
-    m_textLabel->setStyleSheet("font-size:13px;");
+    m_textLabel->setStyleSheet("font-size:10px;");
     hl->addWidget(m_iconLabel);
     hl->addWidget(m_textLabel, 1);
     updateStyle();

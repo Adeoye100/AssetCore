@@ -17,6 +17,7 @@ AssetListPage::AssetListPage(QWidget* parent) : QWidget(parent)
     layout->addWidget(headerLbl);
 
     setupTable();
+    refresh();
     layout->addWidget(m_tableView);
 }
 

@@ -60,7 +60,6 @@ MainWindow::~MainWindow() {}
 
 void MainWindow::setupConnections()
 {
-    // The clean connections with no broken parenthesis
     connect(m_sidebar, &Sidebar::pageChanged, this, &MainWindow::onPageChanged);
     connect(m_topBar, &TopBar::searchTextChanged, this, &MainWindow::onSearchChanged);
     connect(m_dashboardPage, &DashboardPage::kpiClicked, this, &MainWindow::onKpiClicked);
@@ -93,6 +92,12 @@ void MainWindow::onSearchChanged(const QString& text)
 
 void MainWindow::onKpiClicked(const QString& filterId)
 {
+    // 1. Visually update the sidebar highlight
     m_sidebar->setActiveIndex(1);
+    
+    // 2. FORCE the page routing (switch stack, update title, execute page refresh)
+    onPageChanged(1);
+    
+    // 3. Apply the specific SQL filter to the master table model
     m_assetListPage->filterByStatus(filterId);
 }
