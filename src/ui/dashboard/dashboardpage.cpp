@@ -31,10 +31,13 @@ DashboardPage::DashboardPage(QWidget *parent)
 // ---------------------------------------------------------------------------
 void DashboardPage::refresh()
 {
-    // Clear existing KPI cards before recreating them
-    qDeleteAll(kpiLayout->takeAt(0));
-    while (QWidget *w = kpiLayout->takeWidget()) {
-        delete w;
+    // Delete existing KPI cards
+    QLayoutItem *item;
+    while ((item = kpiLayout->takeAt(0))) {
+        if (item->widget()) {
+            delete item->widget();
+        }
+        delete item;
     }
     populateKpiData();
     populateChart();
@@ -330,12 +333,12 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
 
         // Category label below bar
         QString cat = pair.first;
-        painter.setPen(ColorTextMuted);
+        painter.setPen(DashboardPage::ColorTextMuted);
         painter.drawText(xStart + i * (barWidth * 2 + spacing), height - 4, cat);
     }
 
     // Y-axis gridlines (4-5)
-    painter.setPen(ColorTextMuted);
+        painter.setPen(DashboardPage::ColorTextMuted);
     int yStep = height / 5;
     for (int i = 0; i <= 5; ++i) {
         int y = height - i * yStep;
@@ -403,7 +406,7 @@ void DashboardPage::populateActivity()
         QString line = QString("%1 %2 (%3)").arg(icon).arg(descr).arg(relTime);
         QLabel *item = new QLabel(line, this);
         item->setStyleSheet(QString("color: #F5F5F5;"));
-        activityWidget->layout()->addWidget(item);
+        activityLayout->addWidget(item);
         ++row;
     }
 }

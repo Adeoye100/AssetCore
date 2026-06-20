@@ -48,13 +48,13 @@ private:
     bool eventFilter(QObject *obj, QEvent *event) override;
 
     // style constants
-    const QColor ColorSidebar      = QColor(0x16,0x33,0x00);
-    const QColor ColorAccent       = QColor(0x9F,0xE8,0x70);
-    const QColor ColorSurfaceDark  = QColor(0x2A,0x2C,0x2A);
-    const QColor ColorSurfaceCard  = QColor(0x3D,0x3F,0x3D);
-    const QColor ColorTextPrimary  = QColor(0xF5,0xF5,0xF5);
-    const QColor ColorTextMuted    = QColor(0x9A,0x9C,0x9A);
-    const QColor ColorMaintenance  = QColor(0xE8,0xC8,0x70);
+    static const QColor ColorSidebar      = QColor(0x16,0x33,0x00);
+    static const QColor ColorAccent       = QColor(0x9F,0xE8,0x70);
+    static const QColor ColorSurfaceDark  = QColor(0x2A,0x2C,0x2A);
+    static const QColor ColorSurfaceCard  = QColor(0x3D,0x3F,0x3D);
+    static const QColor ColorTextPrimary  = QColor(0xF5,0xF5,0xF5);
+    static const QColor ColorTextMuted    = QColor(0x9A,0x9C,0x9A);
+    static const QColor ColorMaintenance  = QColor(0xE8,0xC8,0x70);
 
     // UI components
     QLabel *titleLabel;
