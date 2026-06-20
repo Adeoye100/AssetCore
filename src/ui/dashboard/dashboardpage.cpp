@@ -23,8 +23,11 @@
 #include <QDebug>
 #include <utility>
 
-// ---------------------------------------------------------------------------
-// Style constant definitions
+#include <QtCharts/QChart>
+#include <QtCharts/QPieSeries>
+#include <QtCharts/QPieSlice>
+#include <QtCharts/QLegend>
+
 // ---------------------------------------------------------------------------
 const QColor DashboardPage::ColorSidebar     = QColor(0x16, 0x33, 0x00);
 const QColor DashboardPage::ColorAccent      = QColor(0x9F, 0xE8, 0x70);
@@ -33,12 +36,13 @@ const QColor DashboardPage::ColorSurfaceCard = QColor(0x3D, 0x3F, 0x3D);
 const QColor DashboardPage::ColorTextPrimary = QColor(0xF5, 0xF5, 0xF5);
 const QColor DashboardPage::ColorTextMuted   = QColor(0x9A, 0x9C, 0x9A);
 const QColor DashboardPage::ColorMaintenance = QColor(0xE8, 0xC8, 0x70);
+const QColor DashboardPage::ColorAssigned    = QColor(0x7F, 0xB2, 0xE8);
+const QColor DashboardPage::ColorRetired     = QColor(0x9A, 0x9C, 0x9A);
 
 // ---------------------------------------------------------------------------
-// ChartWidget — simple QPainter bar chart
+// ChartWidget — bar chart, unchanged
 // ---------------------------------------------------------------------------
-DashboardPage::ChartWidget::ChartWidget(QWidget *parent)
-    : QWidget(parent)
+DashboardPage::ChartWidget::ChartWidget(QWidget *parent) : QWidget(parent)
 {
     setMinimumHeight(200);
 }
@@ -53,9 +57,7 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
 {
     QPainter painter(this);
     painter.setRenderHint(QPainter::Antialiasing, true);
-
-    if (chartData.isEmpty())
-        return;
+    if (chartData.isEmpty()) return;
 
     const int width  = this->width();
     const int height = this->height();
@@ -64,13 +66,12 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
     int maxValue = 0;
     for (const auto &p : std::as_const(chartData))
         maxValue = qMax(maxValue, p.second);
-    if (maxValue == 0)
-        return;
+    if (maxValue == 0) return;
 
     const int barWidth = qMin(width / (barCount * 2), 20);
     const int spacing = (width - barCount * (barWidth * 2)) / barCount;
     const int xStart = spacing;
-    const int chartHeight = height - 40; // reserve room for axis labels
+    const int chartHeight = height - 40;
 
     for (int i = 0; i < barCount; ++i) {
         const auto &pair = chartData.at(i);
@@ -98,10 +99,7 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
 }
 
 // ---------------------------------------------------------------------------
-// NotificationBell — small hand-drawn bell glyph. No emoji, no icon assets.
-// ---------------------------------------------------------------------------
-DashboardPage::NotificationBell::NotificationBell(QWidget *parent)
-    : QWidget(parent)
+DashboardPage::NotificationBell::NotificationBell(QWidget *parent) : QWidget(parent)
 {
     setFixedSize(18, 18);
 }
@@ -124,34 +122,24 @@ void DashboardPage::NotificationBell::paintEvent(QPaintEvent *)
 }
 
 // ---------------------------------------------------------------------------
-// Construction / destruction
-// ---------------------------------------------------------------------------
-DashboardPage::DashboardPage(QWidget *parent)
-    : QWidget(parent)
+DashboardPage::DashboardPage(QWidget *parent) : QWidget(parent)
 {
     setupUi();
     resize(800, 600);
     refresh();
 }
 
-DashboardPage::~DashboardPage()
-{
-}
+DashboardPage::~DashboardPage() {}
 
-// ---------------------------------------------------------------------------
-// Public slot
-// ---------------------------------------------------------------------------
 void DashboardPage::refresh()
 {
     clearKpiCards();
     populateKpiData();
     populateChart();
+    populateStatusDonut();
     populateRecentTable();
 }
 
-// ---------------------------------------------------------------------------
-// Slots
-// ---------------------------------------------------------------------------
 void DashboardPage::onGenerateReport()
 {
     emit reportRequested();
@@ -165,22 +153,18 @@ void DashboardPage::onAddAsset()
 }
 
 // ---------------------------------------------------------------------------
-// UI Construction
-// ---------------------------------------------------------------------------
 void DashboardPage::setupUi()
 {
-     // ---------- Title Bar ----------
-     titleLabel = new QLabel(tr("Dashboard Overview"), this);
-     titleLabel->setObjectName("titleLabel");
-     titleLabel->setStyleSheet(QString(
-         "font-family: 'EB Garamond', serif; font-size: 22px; color: %1;")
-         .arg(ColorTextPrimary.name()));
+    titleLabel = new QLabel(tr("Dashboard Overview"), this);
+    titleLabel->setObjectName("titleLabel");
+    titleLabel->setStyleSheet(QString(
+                                  "font-family: 'EB Garamond', serif; font-size: 22px; color: %1;")
+                                  .arg(ColorTextPrimary.name()));
 
-     QHBoxLayout *titleBar = new QHBoxLayout;
-     titleBar->addWidget(titleLabel);
-     titleBar->addStretch();
+    QHBoxLayout *titleBar = new QHBoxLayout;
+    titleBar->addWidget(titleLabel);
+    titleBar->addStretch();
 
-    // ---------- Welcome Row ----------
     welcomeLabel = new QLabel(tr("WELCOME BACK, OPERATIONS"), this);
     welcomeLabel->setObjectName("welcomeLabel");
     welcomeLabel->setStyleSheet(
@@ -198,6 +182,7 @@ void DashboardPage::setupUi()
 
     generateReportBtn = new QPushButton(tr("GENERATE REPORT"), this);
     generateReportBtn->setObjectName("generateReportBtn");
+    generateReportBtn->setCursor(Qt::PointingHandCursor);
     generateReportBtn->setStyleSheet(
         "border: 1px solid #5A8A40; background: transparent; color: #5A8A40; "
         "padding: 6px 12px; border-radius: 4px;");
@@ -205,9 +190,10 @@ void DashboardPage::setupUi()
 
     addAssetBtn = new QPushButton(tr("+ ADD NEW ASSET"), this);
     addAssetBtn->setObjectName("addAssetBtn");
+    addAssetBtn->setCursor(Qt::PointingHandCursor);
     addAssetBtn->setStyleSheet(
-        "background-color: #9FE870; color: #000000; border-radius: 4px; "
-        "padding: 6px 12px; font-weight: bold; font-size: 7px;");
+        "background-color: #9FE870; color: #000000; border-radius: 50px; "
+        "padding: 6px 12px; font-weight: bold; font-size: 12px;");
     connect(addAssetBtn, &QPushButton::clicked, this, &DashboardPage::onAddAsset);
 
     QHBoxLayout *buttonsLayout = new QHBoxLayout;
@@ -220,14 +206,15 @@ void DashboardPage::setupUi()
     welcomeRow->addStretch();
     welcomeRow->addLayout(buttonsLayout);
 
-    // ---------- KPI Row ----------
     kpiContainer = new QWidget(this);
     kpiLayout = new QHBoxLayout(kpiContainer);
     kpiLayout->setContentsMargins(0, 0, 0, 0);
     kpiLayout->setSpacing(12);
-    // Cards are created by populateKpiData() on every refresh() — none pre-created here.
 
-    // ---------- Chart Card ----------
+    // ---- Chart row: bar chart (left, wider) + donut chart (right) ----------
+    QHBoxLayout *chartRow = new QHBoxLayout;
+    chartRow->setSpacing(12);
+
     QFrame *chartCard = new QFrame(this);
     chartCard->setStyleSheet(
         "background-color:#3D3F3D; border:1px solid #4A4C4A; border-radius:8px;");
@@ -240,6 +227,40 @@ void DashboardPage::setupUi()
     chartCardLayout->addWidget(chartTitle);
     chartWidget = new ChartWidget(chartCard);
     chartCardLayout->addWidget(chartWidget);
+
+    QFrame *donutCard = new QFrame(this);
+    donutCard->setStyleSheet(
+        "background-color:#3D3F3D; border:1px solid #4A4C4A; border-radius:8px;");
+    donutCard->setMinimumWidth(280);
+    QVBoxLayout *donutCardLayout = new QVBoxLayout(donutCard);
+    donutCardLayout->setContentsMargins(16, 16, 16, 16);
+    QLabel *donutTitle = new QLabel(tr("ASSET STATUS BREAKDOWN"), donutCard);
+    donutTitle->setStyleSheet(
+        "font-size: 11px; font-weight: bold; color: #9FE870; "
+        "text-transform: uppercase; letter-spacing: 1px;");
+    donutCardLayout->addWidget(donutTitle);
+
+    auto *chart = new QChart();
+    chart->setBackgroundVisible(false);
+    chart->setMargins(QMargins(0, 0, 0, 0));
+    chart->legend()->setVisible(true);
+    chart->legend()->setAlignment(Qt::AlignRight);
+    chart->legend()->setLabelColor(ColorTextMuted);
+    chart->legend()->setFont(QFont("", 9));
+
+    statusPieSeries = new QPieSeries();
+    statusPieSeries->setHoleSize(0.55);
+    chart->addSeries(statusPieSeries);
+    chart->setAnimationOptions(QChart::SeriesAnimations);
+
+    statusDonutView = new QChartView(chart, donutCard);
+    statusDonutView->setRenderHint(QPainter::Antialiasing);
+    statusDonutView->setStyleSheet("background: transparent;");
+    statusDonutView->setMinimumHeight(200);
+    donutCardLayout->addWidget(statusDonutView);
+
+    chartRow->addWidget(chartCard, 3);
+    chartRow->addWidget(donutCard, 2);
 
     // ---------- Recent Assets Card ----------
     QFrame *recentCard = new QFrame(this);
@@ -254,7 +275,7 @@ void DashboardPage::setupUi()
         "font-size: 11px; font-weight: bold; color: #9FE870; "
         "text-transform: uppercase; letter-spacing: 1px;");
     QLabel *viewAllLink = new QLabel(QString("<a href='#' style='color:#9FE870;'>%1</a>")
-                                          .arg(tr("VIEW ALL")), recentCard);
+                                         .arg(tr("VIEW ALL")), recentCard);
     viewAllLink->setStyleSheet("font-size: 11px;");
     recentHeader->addWidget(recentTitle);
     recentHeader->addStretch();
@@ -273,12 +294,11 @@ void DashboardPage::setupUi()
     recentTable->verticalHeader()->hide();
     recentCardLayout->addWidget(recentTable);
 
-    // ---------- Main Layout ----------
     QVBoxLayout *mainLayout = new QVBoxLayout(this);
     mainLayout->addLayout(titleBar);
     mainLayout->addLayout(welcomeRow);
     mainLayout->addWidget(kpiContainer);
-    mainLayout->addWidget(chartCard);
+    mainLayout->addLayout(chartRow);
     mainLayout->addWidget(recentCard);
     mainLayout->setSpacing(12);
     mainLayout->setContentsMargins(12, 12, 12, 12);
@@ -290,10 +310,8 @@ void DashboardPage::setupUi()
 }
 
 // ---------------------------------------------------------------------------
-// Helper: create a KPI card
-// ---------------------------------------------------------------------------
 void DashboardPage::createKpiCard(const QString &label, int value, const QString &status,
-                                   const QColor &textColor, const QString &trendText)
+                                  const QColor &textColor, const QString &trendText)
 {
     QFrame *frame = new QFrame(this);
     frame->setObjectName("kpiFrame");
@@ -315,7 +333,7 @@ void DashboardPage::createKpiCard(const QString &label, int value, const QString
     QLabel *swatch = new QLabel(frame);
     swatch->setFixedSize(8, 8);
     swatch->setStyleSheet(QString("background-color:%1; border-radius:4px;")
-                               .arg(textColor.name()));
+                              .arg(textColor.name()));
     topRow->addWidget(lbl);
     topRow->addStretch();
     topRow->addWidget(swatch);
@@ -323,8 +341,8 @@ void DashboardPage::createKpiCard(const QString &label, int value, const QString
 
     QLabel *num = new QLabel(QString::number(value), frame);
     num->setStyleSheet(QString(
-        "font-family:'EB Garamond', serif; font-size:28px; font-weight:bold; color:%1;")
-        .arg(textColor.name()));
+                           "font-family:'EB Garamond', serif; font-size:28px; font-weight:bold; color:%1;")
+                           .arg(textColor.name()));
     lay->addWidget(num);
 
     QLabel *trend = new QLabel(trendText, frame);
@@ -336,8 +354,6 @@ void DashboardPage::createKpiCard(const QString &label, int value, const QString
     frame->installEventFilter(this);
 }
 
-// ---------------------------------------------------------------------------
-// Helper: status pill widget for the recent-assets table
 // ---------------------------------------------------------------------------
 QLabel *DashboardPage::createStatusPill(const QString &status)
 {
@@ -353,14 +369,12 @@ QLabel *DashboardPage::createStatusPill(const QString &status)
     QLabel *pill = new QLabel(status.isEmpty() ? tr("UNKNOWN") : status.toUpper());
     pill->setAlignment(Qt::AlignCenter);
     pill->setStyleSheet(QString(
-        "background-color:%1; color:%2; border-radius:8px; "
-        "padding:2px 10px; font-size:11px; font-weight:bold;")
-        .arg(bg, fg));
+                            "background-color:%1; color:%2; border-radius:8px; "
+                            "padding:2px 10px; font-size:11px; font-weight:bold;")
+                            .arg(bg, fg));
     return pill;
 }
 
-// ---------------------------------------------------------------------------
-// Clear KPI cards before a refresh
 // ---------------------------------------------------------------------------
 void DashboardPage::clearKpiCards()
 {
@@ -371,8 +385,6 @@ void DashboardPage::clearKpiCards()
     }
 }
 
-// ---------------------------------------------------------------------------
-// Populate KPI data from SQLite
 // ---------------------------------------------------------------------------
 void DashboardPage::populateKpiData()
 {
@@ -395,7 +407,7 @@ void DashboardPage::populateKpiData()
     if (q.exec("SELECT COUNT(*) FROM assets WHERE status = 'active'") && q.next())
         available = q.value(0).toInt();
 
-    if (q.exec("SELECT COUNT(DISTINCT category_name) FROM assets") && q.next())
+    if (q.exec("SELECT COUNT(DISTINCT category_id) FROM assets") && q.next())
         categoryCount = q.value(0).toInt();
 
     const int utilization = total > 0 ? (assigned * 100) / total : 0;
@@ -410,8 +422,6 @@ void DashboardPage::populateKpiData()
                   tr("Ready for assignment"));
 }
 
-// ---------------------------------------------------------------------------
-// Populate chart data (top 5 categories by value)
 // ---------------------------------------------------------------------------
 void DashboardPage::populateChart()
 {
@@ -436,7 +446,46 @@ void DashboardPage::populateChart()
 }
 
 // ---------------------------------------------------------------------------
-// Populate Recent Assets table
+// NEW: status-breakdown donut chart
+// ---------------------------------------------------------------------------
+void DashboardPage::populateStatusDonut()
+{
+    if (!statusPieSeries) return;
+    statusPieSeries->clear();
+
+    QSqlDatabase db = QSqlDatabase::database();
+    QSqlQuery q(db);
+    const QString sql = "SELECT status, COUNT(*) AS cnt FROM assets GROUP BY status";
+
+    if (!q.exec(sql)) {
+        qWarning() << "populateStatusDonut: query failed:" << q.lastError().text();
+        return;
+    }
+
+    static const QHash<QString, QColor> statusColors = {
+                                                        {"active",      ColorAccent},
+                                                        {"assigned",    ColorAssigned},
+                                                        {"maintenance", ColorMaintenance},
+                                                        {"retired",     ColorRetired},
+                                                        };
+
+    while (q.next()) {
+        const QString status = q.value(0).toString();
+        const int count = q.value(1).toInt();
+        if (count <= 0) continue;
+
+        QPieSlice *slice = statusPieSeries->append(
+            QString("%1 (%2)").arg(status.isEmpty() ? "Unknown" : status.toUpper()).arg(count),
+            count);
+
+        const QColor color = statusColors.value(status.toLower(), ColorTextMuted);
+        slice->setColor(color);
+        slice->setBorderColor(ColorSurfaceCard);
+        slice->setBorderWidth(2);
+        slice->setLabelVisible(false);
+    }
+}
+
 // ---------------------------------------------------------------------------
 void DashboardPage::populateRecentTable()
 {
@@ -477,8 +526,6 @@ void DashboardPage::populateRecentTable()
     }
 }
 
-// ---------------------------------------------------------------------------
-// Mouse event handling for KPI cards
 // ---------------------------------------------------------------------------
 bool DashboardPage::eventFilter(QObject *obj, QEvent *event)
 {

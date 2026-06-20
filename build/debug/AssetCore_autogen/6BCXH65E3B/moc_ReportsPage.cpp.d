@@ -1,7 +1,35 @@
 /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/6BCXH65E3B/moc_ReportsPage.cpp: /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
   /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/moc_predefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QAbstractAxis \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QAbstractSeries \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChart \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChartGlobal \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChartView \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QLegend \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QPieSeries \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QPieSlice \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qabstractaxis.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qabstractseries.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qchart.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qchartglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qchartview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qlegend.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieseries.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieslice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qtcharts-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qtchartsexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QMargins \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVariant \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
@@ -26,6 +54,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainerinfo.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontainertools_impl.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
@@ -39,11 +68,13 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobalstatic.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
@@ -53,6 +84,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmetatype.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qminmax.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnumeric.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject_impl.h \
@@ -61,9 +93,11 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qoverload.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpoint.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
@@ -103,37 +137,91 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtversionchecks.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypeinfo.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtypes.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qutf8stringview.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qversiontagging.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qxptype_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QBrush \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPen \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontinfo.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfontmetrics.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qimage.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qkeysequence.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpaintdevice.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainterpath.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpalette.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixelformat.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpolygon.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qregion.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgb.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextoption.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtgui-config.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QGraphicsView \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QGraphicsWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicsitem.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicslayoutitem.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicsscene.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicsview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicswidget.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \

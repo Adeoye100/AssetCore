@@ -18,6 +18,11 @@
 #include <QVector>
 #include <QPair>
 
+#include <QtCharts/QChartView>
+#include <QtCharts/QPieSeries>
+
+QT_USE_NAMESPACE
+
 class DashboardPage : public QWidget
 {
     Q_OBJECT
@@ -39,16 +44,17 @@ private slots:
 private:
     void setupUi();
     void createKpiCard(const QString &label, int value, const QString &status,
-                        const QColor &textColor, const QString &trendText);
+                       const QColor &textColor, const QString &trendText);
     void populateKpiData();
     void populateChart();
+    void populateStatusDonut();
     void populateRecentTable();
     void clearKpiCards();
     QLabel *createStatusPill(const QString &status);
 
     bool eventFilter(QObject *obj, QEvent *event) override;
 
-    // style constants
+    // Style constants -- mirrors DashboardPage palette
     static const QColor ColorSidebar;
     static const QColor ColorAccent;
     static const QColor ColorSurfaceDark;
@@ -56,6 +62,8 @@ private:
     static const QColor ColorTextPrimary;
     static const QColor ColorTextMuted;
     static const QColor ColorMaintenance;
+    static const QColor ColorAssigned;
+    static const QColor ColorRetired;
 
     // UI components
     QLabel *titleLabel;
@@ -87,6 +95,10 @@ private:
     };
 
     QTableWidget *recentTable;
+
+    // Donut chart members -- status breakdown
+    QPieSeries  *statusPieSeries  = nullptr;
+    QChartView  *statusDonutView  = nullptr;
 };
 
 #endif // DASHBOARDPAGE_H

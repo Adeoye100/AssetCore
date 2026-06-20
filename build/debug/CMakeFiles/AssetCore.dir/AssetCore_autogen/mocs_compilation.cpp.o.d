@@ -513,6 +513,45 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChartView \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qchartview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QAbstractAxis \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qabstractaxis.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChartGlobal \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qchartglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qtcharts-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qtchartsexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPen \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVariant \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariant.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QAbstractSeries \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qabstractseries.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChart \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qchart.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QLegend \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qlegend.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QGraphicsWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicswidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicslayoutitem.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicsitem.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainterpath.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QBrush \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QMargins \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmargins.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QGraphicsView \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicsview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgraphicsscene.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QPieSeries \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieseries.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QPieSlice \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieslice.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenanceLogDialog.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/../../../../src/ui/maintenance/MaintenanceLogDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp \

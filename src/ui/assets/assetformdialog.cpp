@@ -106,16 +106,15 @@ void AssetFormDialog::setupUi()
         /* ── MongoDB Style Interactive Buttons ── */
         QWidget#bottomBar {
             background-color: #1A1C1A;
-            border-top: 1px solid #2E3631;
+            border-top: 1px #2E3631;
         }
 
         QPushButton#saveBtn {
             background-color: #73B877;
             color: #000000;
-            font-weight: bold;
             border-radius: 4px;
             padding: 10px 24px;
-            border: 2px solid transparent;
+            border: 2px transparent;
         }
         QPushButton#saveBtn:hover {
             background-color: #1A1C1A;
