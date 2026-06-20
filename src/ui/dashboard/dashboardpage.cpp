@@ -1,4 +1,26 @@
 #include "dashboardpage.h"
+
+DashboardPage::ChartWidget::ChartWidget(QWidget *parent)
+    : QWidget(parent)
+{
+}
+
+void DashboardPage::ChartWidget::setData(const QVector<QPair<QString,int>> &data)
+{
+    chartData = data;
+    update();
+}
+
+DashboardPage::~DashboardPage()
+{
+}
+const QColor DashboardPage::ColorTextMuted = QColor(0x9A,0x9C,0x9A);
+const QColor DashboardPage::ColorTextPrimary = QColor(0xF5,0xF5,0xF5);
+const QColor DashboardPage::ColorSurfaceCard = QColor(0x3D,0x3F,0x3D);
+const QColor DashboardPage::ColorAccent = QColor(0x9F,0xE8,0x70);
+const QColor DashboardPage::ColorMaintenance = QColor(0xE8,0xC8,0x70);
+const QColor DashboardPage::ColorSurfaceDark = QColor(0x2A,0x2C,0x2A);
+const QColor DashboardPage::ColorSidebar = QColor(0x16,0x33,0x00);
 #include <QPainter>
 #include <QBrush>
 #include <QPalette>
@@ -75,14 +97,14 @@ void DashboardPage::setupUi()
     searchLineEdit->setPlaceholderText(tr("Search assets..."));
     // Bell icon placeholder
     QLabel *bellLabel = new QLabel(this);
-    bellLabel->setPixmap(style()->standardItemPixmap(QLStyle::SP_ComputerIcon));
+    bellLabel->setText("🔔"); bellLabel->setStyleSheet("font-size:16px;");
     // Avatar placeholder
     QLabel *avatarLabel = new QLabel(this);
     avatarLabel->setAlignment(Qt::AlignCenter);
     avatarLabel->setStyleSheet(
         "background-color: #2A2C2A; border-radius: 9px; padding: 4px;");
     QLabel *avatarInitials = new QLabel("AD", this);
-    avatarInitials->setAlignment(Qt::CorePosts);
+    avatarInitials->setAlignment(Qt::AlignCenter);
     avatarInitials->setStyleSheet(
         "font-family: 'EB Garamond', serif; font-size: 10px; color: #F5F5F5;");
     // Assemble right side
@@ -183,7 +205,6 @@ void DashboardPage::setupUi()
     QLabel *seeAllLink = new QLabel(tr("SEE ALL"), this);
     seeAllLink->setStyleSheet("color: #9FE870; text-decoration: underline;");
     activityLayout->addWidget(seeAllLink);
-    activityWidget = activityContainer; // placeholder
     activityLayout->addWidget(new QLabel(tr("Recent entries will appear here"), this));
     twoColumnLayout->addWidget(activityContainer, 2); // weight ~40%
 
@@ -193,7 +214,7 @@ void DashboardPage::setupUi()
     recentTable = new QTableWidget(0, 4, this);
     recentTable->setHorizontalHeaderLabels(
         QStringList() << tr("ASSET ID") << tr("TYPE") << tr("ASSIGNEE") << tr("STATUS"));
-    recentTable->horizontalHeader()->setStretchPolicy(QHeaderView::Stretch);
+    recentTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
     recentTable->setAlternatingRowColors(true);
     recentTable->setStyleSheet(
         "gridline-color: #4A4C4A; background-color: #2A2C2A; "
@@ -217,7 +238,7 @@ void DashboardPage::setupUi()
 
     // Apply dark palette
     QPalette pal;
-    pal.setColor(QPalette::Background, ColorSurfaceDark);
+    pal.setColor(QPalette::Window, ColorSurfaceDark);
     setPalette(pal);
     setAutoFillBackground(true);
 }
