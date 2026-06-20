@@ -43,11 +43,11 @@ const QString AssetService::SQL_INSERT = R"(
     VALUES
         (:asset_tag, :name, :description, :category_id, :purchase_date,
          :purchase_price, :vendor, :warranty_expiry, :status, :location,
-         :image_path, :notes, datetime("now"), datetime("now"))
+         :image_path, :notes, datetime('now'), datetime('now'))
 )";
 
 const QString AssetService::SQL_UPDATE_STATUS = R"(
-    UPDATE assets SET status = :status, updated_at = datetime("now")
+    UPDATE assets SET status = :status, updated_at = datetime('now')
     WHERE id = :id
 )";
 
@@ -100,6 +100,8 @@ int AssetService::create(const Asset& a) {
     q.bindValue(":location",       a.location);
     q.bindValue(":image_path",     a.image_path);
     q.bindValue(":notes",          a.notes);
+    qDebug() << "DEBUG create() SQL:" << q.lastQuery();
+    qDebug() << "DEBUG create() bound values:" << q.boundValues();
     if (!q.exec()) {
         qWarning() << "AssetService::create failed:" << q.lastError().text();
         return -1;

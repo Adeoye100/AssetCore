@@ -83,6 +83,8 @@ void seedDemoData()
         q.bindValue(":loc",    a.location);
         q.bindValue(":cat",    a.cat);
         q.bindValue(":price",  a.price);
+        qDebug() << "DEBUG seed SQL:" << q.lastQuery();
+        qDebug() << "DEBUG seed bound:" << q.boundValues();
         if (!q.exec())
             qWarning() << "Seed asset failed:" << q.lastError().text();
     }

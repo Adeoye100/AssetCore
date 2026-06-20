@@ -13,7 +13,7 @@
 
 MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent)
 {
-    setWindowTitle("AssetCore");
+    setWindowTitle("AssetCore™");
     setMinimumSize(1100, 700);
     resize(1280, 800);
 
@@ -71,7 +71,7 @@ void MainWindow::onPageChanged(int index)
         "Dashboard","Assets","Assignments","Maintenance","Reports"
     };
     m_stack->setCurrentIndex(index);
-    m_topBar->setPageTitle(titles.value(index, "AssetCore"));
+    m_topBar->setPageTitle(titles.value(index, "AssetCore™"));
     AppSettings::instance().setLastPageIndex(index);
     
     switch (index) {

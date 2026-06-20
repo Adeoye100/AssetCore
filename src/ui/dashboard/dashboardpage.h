@@ -30,6 +30,7 @@ public slots:
 
 signals:
     void kpiClicked(const QString &statusFilter);
+    void reportRequested();
 
 private slots:
     void onGenerateReport();
@@ -38,12 +39,12 @@ private slots:
 private:
     void setupUi();
     void createKpiCard(const QString &label, int value, const QString &status,
-                       const QColor &textColor);
+                        const QColor &textColor, const QString &trendText);
     void populateKpiData();
     void populateChart();
-    void populateActivity();
     void populateRecentTable();
     void clearKpiCards();
+    QLabel *createStatusPill(const QString &status);
 
     bool eventFilter(QObject *obj, QEvent *event) override;
 
@@ -66,6 +67,7 @@ private:
     QWidget *welcomeContainer;
     QWidget *kpiContainer;
     QHBoxLayout *kpiLayout;
+
     class ChartWidget : public QWidget {
     public:
         explicit ChartWidget(QWidget *parent = nullptr);
@@ -76,8 +78,14 @@ private:
         QVector<QPair<QString,int>> chartData;
     };
     ChartWidget *chartWidget;
-    QWidget *activityContainer;
-    QVBoxLayout *activityLayout;
+
+    class NotificationBell : public QWidget {
+    public:
+        explicit NotificationBell(QWidget *parent = nullptr);
+    protected:
+        void paintEvent(QPaintEvent *event) override;
+    };
+
     QTableWidget *recentTable;
 };
 

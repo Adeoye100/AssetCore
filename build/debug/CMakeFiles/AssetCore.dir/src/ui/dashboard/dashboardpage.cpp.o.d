@@ -442,16 +442,41 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/../assets/assetformdialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/../assets/../../core/Types.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/../assets/../../services/AssetService.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/../assets/../../services/CategoryService.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/../assets/../../services/employeeservice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainterPath \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainterpath.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPen \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QBrush \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPalette \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpalette.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHeaderView \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qheaderview.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h

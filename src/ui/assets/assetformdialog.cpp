@@ -175,11 +175,24 @@ void AssetFormDialog::onSave()
 {
     if (!validateForm()) return;
     Asset a = collectFormData();
-    bool ok = (m_editAssetId < 0)
-              ? m_assetService.create(a) >= 0
-              : m_assetService.update(a);
-    if (ok) accept();
-    else QMessageBox::critical(this, "Error", "Failed to save asset.");
+
+    int newId = -1;
+    bool ok;
+    if (m_editAssetId < 0) {
+        newId = m_assetService.create(a);
+        ok = newId >= 0;
+    } else {
+        ok = m_assetService.update(a);
+    }
+
+    if (ok) {
+        accept();
+    } else {
+        QMessageBox::critical(this, "Error",
+            "Failed to save asset.\n\n"
+            "Check Application Output for the exact database error "
+            "(AssetService::create failed: ...).");
+    }
 }
 
 void AssetFormDialog::onCancel() { reject(); }

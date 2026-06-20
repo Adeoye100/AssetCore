@@ -57,7 +57,7 @@ void Sidebar::setupUi()
     m_layout = new QVBoxLayout(this);
     m_layout->setContentsMargins(12, 0, 12, 24);
     m_layout->setSpacing(4);
-    m_logo = new QLabel("AssetCore", this);
+    m_logo = new QLabel("AssetCore™", this);
     QFont f; f.setPointSize(18);
     m_logo->setFont(f);
     m_logo->setStyleSheet("color:#9FE870;padding:24px 8px 20px 8px;");

@@ -38,7 +38,11 @@ bool Database::isOpen() const
 
 QSqlQuery Database::prepare(const QString& sql) const
 {
-    return QSqlQuery(sql, m_db);
+    QSqlQuery q(m_db);
+    if (!q.prepare(sql))
+        qWarning() << "Database::prepare failed:" << q.lastError().text()
+                   << "SQL:" << sql;
+    return q;
 }
 
 bool Database::initSchema()
