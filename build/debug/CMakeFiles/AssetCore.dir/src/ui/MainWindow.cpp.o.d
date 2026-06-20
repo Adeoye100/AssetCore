@@ -451,11 +451,23 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../../models/assettablemodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QAbstractTableModel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../../models/../core/Types.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../../models/../services/AssetService.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/../core/AppSettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h

@@ -8,7 +8,7 @@ FilterCombo::FilterCombo(const QString& label,
     layout->setContentsMargins(0, 0, 0, 0);
     layout->setSpacing(4);
     m_label = new QLabel(label, this);
-    m_label->setStyleSheet("color:#A8AEA8;font-size:11px;");
+    m_label->setStyleSheet("color:#A8AEA8;font-size:7px;");
     m_combo = new QComboBox(this);
     m_combo->addItems(options);
     m_combo->setFixedHeight(34);

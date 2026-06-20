@@ -1,18 +1,30 @@
+#include <utility>
 #include "assetformdialog.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
-#include <QFormLayout>
+#include <QGridLayout>
+#include <QGroupBox>
 #include <QDialogButtonBox>
 #include <QMessageBox>
-#include <QFileDialog>
+#include <QDateEdit>
+#include <QDoubleSpinBox>
+#include <QComboBox>
+#include <QLineEdit>
+#include <QTextEdit>
+#include <QLabel>
+#include <QPushButton>
+#include <QScrollArea>
+#include <QScrollBar>
+#include <QStyle>
 
 // ── Constructors ─────────────────────────────────────────────────────────────
 
 AssetFormDialog::AssetFormDialog(QWidget* parent)
     : QDialog(parent), m_editAssetId(-1)
 {
-    setWindowTitle("Add Asset");
-    setMinimumWidth(560);
+    setWindowTitle("Add New Asset");
+    setMinimumWidth(660);
+    setMinimumHeight(600);
     setupUi();
     populateCombos();
 }
@@ -21,7 +33,8 @@ AssetFormDialog::AssetFormDialog(int assetId, QWidget* parent)
     : QDialog(parent), m_editAssetId(assetId)
 {
     setWindowTitle("Edit Asset");
-    setMinimumWidth(560);
+    setMinimumWidth(660);
+    setMinimumHeight(600);
     setupUi();
     populateCombos();
     loadAsset(assetId);
@@ -31,51 +44,221 @@ AssetFormDialog::AssetFormDialog(int assetId, QWidget* parent)
 
 void AssetFormDialog::setupUi()
 {
-    auto* vl = new QVBoxLayout(this);
-    vl->setSpacing(12);
+    // Apply local styling: Dark theme + Scrollbars + MongoDB-style Hover snappiness
+    this->setStyleSheet(R"(
+        QDialog { background-color: #1A1C1A; }
 
-    auto* form = new QFormLayout();
-    form->setLabelAlignment(Qt::AlignRight);
+        /* Scroll Area & Scrollbar Styling */
+        QScrollArea { border: none; background-color: transparent; }
+        QWidget#scrollContent { background-color: #1A1C1A; }
 
-    m_assetTag       = makeInput("e.g. AST-001");
-    m_name           = makeInput("Asset name");
-    m_serialNumber   = makeInput("Serial number");
-    m_category       = new QComboBox(this);
-    m_purchaseDate   = new QDateEdit(QDate::currentDate(), this);
-    m_purchaseDate->setCalendarPopup(true);
-    m_purchasePrice  = new QDoubleSpinBox(this);
-    m_purchasePrice->setRange(0, 10000000);
-    m_purchasePrice->setPrefix("N ");
-    m_vendor         = makeInput("Vendor name");
-    m_warrantyExpiry = new QDateEdit(this);
-    m_warrantyExpiry->setCalendarPopup(true);
-    m_location       = makeInput("Location");
-    m_assignedTo     = new QComboBox(this);
-    m_status         = new QComboBox(this);
+        QScrollBar:vertical {
+            border: none;
+            background: #1A1C1A;
+            width: 10px;
+            margin: 0px;
+        }
+        QScrollBar::handle:vertical {
+            background: #4A554E;
+            min-height: 30px;
+            border-radius: 5px;
+        }
+        QScrollBar::handle:vertical:hover { background: #73B877; }
+        QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { border: none; background: none; }
+
+        /* Group Boxes & Typography (Fixed Text Clipping) */
+        QGroupBox {
+            background-color: #222623;
+            border: 1px solid #2E3631;
+            border-radius: 8px;
+            margin-top: 28px;    /* Space ABOVE the box for the title */
+            padding-top: 12px;   /* Space INSIDE the box so fields don't hit the border */
+            font-size: 14px;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        QGroupBox::title {
+            subcontrol-origin: margin;
+            subcontrol-position: top left;
+            padding: 0 6px;
+            left: 12px; /* Indent the title slightly */
+            /* Removed the negative top property that was slicing the text */
+        }
+        QLabel {
+            color: #8A958E;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        /* Inputs */
+        QLineEdit, QComboBox, QDateEdit, QDoubleSpinBox, QTextEdit {
+            background-color: #161816;
+            border: 1px solid #2E3631;
+            border-radius: 4px;
+            padding: 8px;
+            color: #E0E0E0;
+            selection-background-color: #73B877;
+        }
+        QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QDoubleSpinBox:focus, QTextEdit:focus {
+            border: 1px solid #73B877;
+        }
+
+        /* ── MongoDB Style Interactive Buttons ── */
+        QWidget#bottomBar {
+            background-color: #1A1C1A;
+            border-top: 1px solid #2E3631;
+        }
+
+        QPushButton#saveBtn {
+            background-color: #73B877;
+            color: #000000;
+            font-weight: bold;
+            border-radius: 4px;
+            padding: 10px 24px;
+            border: 2px solid transparent;
+        }
+        QPushButton#saveBtn:hover {
+            background-color: #1A1C1A;
+            color: #73B877;
+            border: 2px solid #73B877;
+            border-radius: 20px; /* Instant shape morph */
+        }
+
+        QPushButton#cancelBtn {
+            background-color: transparent;
+            color: #8A958E;
+            font-weight: bold;
+            padding: 10px 24px;
+            border: 2px solid transparent;
+            border-radius: 4px;
+        }
+        QPushButton#cancelBtn:hover {
+            color: #FFFFFF;
+            background-color: #2E3631;
+            border-radius: 20px; /* Instant shape morph */
+        }
+    )");
+
+    // ── Root Layout ──
+    auto* rootLayout = new QVBoxLayout(this);
+    rootLayout->setContentsMargins(0, 0, 0, 0);
+    rootLayout->setSpacing(0);
+
+    // ── Scroll Area Setup ──
+    QScrollArea* scrollArea = new QScrollArea(this);
+    scrollArea->setWidgetResizable(true);
+    scrollArea->setFrameShape(QFrame::NoFrame);
+
+    QWidget* scrollContent = new QWidget();
+    scrollContent->setObjectName("scrollContent");
+    auto* contentLayout = new QVBoxLayout(scrollContent);
+    contentLayout->setSpacing(20);
+    contentLayout->setContentsMargins(32, 24, 32, 24);
+
+    // ── Section 1: Basic Information ──
+    QGroupBox* basicGrp = new QGroupBox("Basic Information");
+    QGridLayout* basicGrid = new QGridLayout(basicGrp);
+    basicGrid->setSpacing(16);
+    basicGrid->setContentsMargins(20, 16, 20, 20);
+
+    m_name         = makeInput("e.g. MacBook Pro 16\"");
+    m_category     = new QComboBox(this);
+    m_assetTag     = makeInput("e.g. AST-001");
+    m_serialNumber = makeInput("Enter S/N");
+    m_status       = new QComboBox(this);
     m_status->addItems({"active", "assigned", "maintenance", "retired"});
-    m_notes          = new QTextEdit(this);
-    m_notes->setMaximumHeight(80);
 
-    form->addRow(makeLabel("Asset Tag *"),    m_assetTag);
-    form->addRow(makeLabel("Name *"),         m_name);
-    form->addRow(makeLabel("Serial No."),     m_serialNumber);
-    form->addRow(makeLabel("Category"),       m_category);
-    form->addRow(makeLabel("Purchase Date"),  m_purchaseDate);
-    form->addRow(makeLabel("Price"),          m_purchasePrice);
-    form->addRow(makeLabel("Vendor"),         m_vendor);
-    form->addRow(makeLabel("Warranty"),       m_warrantyExpiry);
-    form->addRow(makeLabel("Location"),       m_location);
-    form->addRow(makeLabel("Assigned To"),    m_assignedTo);
-    form->addRow(makeLabel("Status"),         m_status);
-    form->addRow(makeLabel("Notes"),          m_notes);
-    vl->addLayout(form);
+    basicGrid->addWidget(makeLabel("ASSET NAME *"), 0, 0);
+    basicGrid->addWidget(m_name, 1, 0);
+    basicGrid->addWidget(makeLabel("CATEGORY *"), 0, 1);
+    basicGrid->addWidget(m_category, 1, 1);
 
-    auto* btns = new QDialogButtonBox(
-        QDialogButtonBox::Save | QDialogButtonBox::Cancel, this);
-    m_saveBtn   = btns->button(QDialogButtonBox::Save);
-    m_cancelBtn = btns->button(QDialogButtonBox::Cancel);
-    vl->addWidget(btns);
+    basicGrid->addWidget(makeLabel("ASSET TAG *"), 2, 0);
+    basicGrid->addWidget(m_assetTag, 3, 0);
+    basicGrid->addWidget(makeLabel("SERIAL NUMBER"), 2, 1);
+    basicGrid->addWidget(m_serialNumber, 3, 1);
 
+    basicGrid->addWidget(makeLabel("STATUS"), 4, 0);
+    basicGrid->addWidget(m_status, 5, 0);
+
+    // ── Section 2: Purchase Details ──
+    QGroupBox* purchaseGrp = new QGroupBox("Purchase Details");
+    QGridLayout* purchaseGrid = new QGridLayout(purchaseGrp);
+    purchaseGrid->setSpacing(16);
+    purchaseGrid->setContentsMargins(20, 16, 20, 20);
+
+    m_purchaseDate = new QDateEdit(QDate::currentDate(), this);
+    m_purchaseDate->setCalendarPopup(true);
+    m_purchasePrice = new QDoubleSpinBox(this);
+    m_purchasePrice->setRange(0, 10000000);
+    m_purchasePrice->setPrefix("$ ");
+    m_purchasePrice->setButtonSymbols(QAbstractSpinBox::NoButtons);
+
+    m_vendor = makeInput("e.g. Apple Enterprise");
+    m_warrantyExpiry = new QDateEdit(QDate::currentDate().addYears(1), this);
+    m_warrantyExpiry->setCalendarPopup(true);
+
+    purchaseGrid->addWidget(makeLabel("PURCHASE DATE"), 0, 0);
+    purchaseGrid->addWidget(m_purchaseDate, 1, 0);
+    purchaseGrid->addWidget(makeLabel("PURCHASE PRICE ($)"), 0, 1);
+    purchaseGrid->addWidget(m_purchasePrice, 1, 1);
+
+    purchaseGrid->addWidget(makeLabel("VENDOR"), 2, 0);
+    purchaseGrid->addWidget(m_vendor, 3, 0);
+    purchaseGrid->addWidget(makeLabel("WARRANTY EXPIRY / PO"), 2, 1);
+    purchaseGrid->addWidget(m_warrantyExpiry, 3, 1);
+
+    // ── Section 3: Initial Assignment ──
+    QGroupBox* assignGrp = new QGroupBox("Initial Assignment");
+    QGridLayout* assignGrid = new QGridLayout(assignGrp);
+    assignGrid->setSpacing(16);
+    assignGrid->setContentsMargins(20, 16, 20, 20);
+
+    m_assignedTo = new QComboBox(this);
+    m_location   = makeInput("Select location");
+    m_notes      = new QTextEdit(this);
+    m_notes->setMaximumHeight(60);
+    m_notes->setPlaceholderText("Optional notes or department details...");
+
+    assignGrid->addWidget(makeLabel("ASSIGN TO EMPLOYEE"), 0, 0, 1, 2);
+    assignGrid->addWidget(m_assignedTo, 1, 0, 1, 2);
+
+    assignGrid->addWidget(makeLabel("LOCATION"), 2, 0);
+    assignGrid->addWidget(m_location, 3, 0);
+    assignGrid->addWidget(makeLabel("NOTES / DEPARTMENT"), 2, 1);
+    assignGrid->addWidget(m_notes, 3, 1);
+
+    // Add all groups to the scrolling container
+    contentLayout->addWidget(basicGrp);
+    contentLayout->addWidget(purchaseGrp);
+    contentLayout->addWidget(assignGrp);
+    contentLayout->addStretch(); // Pushes everything to the top
+
+    // Finalize Scroll Area
+    scrollArea->setWidget(scrollContent);
+    rootLayout->addWidget(scrollArea, 1); // Expanding priority
+
+    // ── Fixed Bottom Action Bar ──
+    QWidget* bottomBar = new QWidget(this);
+    bottomBar->setObjectName("bottomBar");
+    auto* btnLayout = new QHBoxLayout(bottomBar);
+    btnLayout->setContentsMargins(32, 16, 32, 16);
+
+    m_cancelBtn = new QPushButton("CANCEL");
+    m_cancelBtn->setObjectName("cancelBtn");
+    m_cancelBtn->setCursor(Qt::PointingHandCursor);
+
+    m_saveBtn = new QPushButton("✓ SAVE ASSET");
+    m_saveBtn->setObjectName("saveBtn");
+    m_saveBtn->setCursor(Qt::PointingHandCursor);
+
+    btnLayout->addStretch();
+    btnLayout->addWidget(m_cancelBtn);
+    btnLayout->addWidget(m_saveBtn);
+
+    rootLayout->addWidget(bottomBar, 0); // Fixed at minimum size
+
+    // Connections
     connect(m_saveBtn,   &QPushButton::clicked, this, &AssetFormDialog::onSave);
     connect(m_cancelBtn, &QPushButton::clicked, this, &AssetFormDialog::onCancel);
 }
@@ -86,12 +269,12 @@ void AssetFormDialog::populateCombos()
 {
     QList<Category> cats = m_categoryService.getAll();
     m_category->addItem("-- Select Category --", 0);
-    for (const auto& c : cats)
+    for (const auto& c : std::as_const(cats))
         m_category->addItem(c.name, c.id);
 
     QList<Employee> emps = m_employeeService.getActiveForCombo();
     m_assignedTo->addItem("-- Unassigned --", 0);
-    for (const auto& e : emps)
+    for (const auto& e : std::as_const(emps))
         m_assignedTo->addItem(e.full_name, e.id);
 }
 
@@ -144,9 +327,11 @@ bool AssetFormDialog::validateForm()
 
 void AssetFormDialog::setFieldError(QWidget* field, bool hasError)
 {
-    field->setProperty("hasError", hasError);
-    field->style()->unpolish(field);
-    field->style()->polish(field);
+    if (hasError) {
+        field->setStyleSheet("border: 1px solid #D9534F;");
+    } else {
+        field->setStyleSheet("");
+    }
 }
 
 // ── Data collection ───────────────────────────────────────────────────────────
@@ -189,20 +374,12 @@ void AssetFormDialog::onSave()
         accept();
     } else {
         QMessageBox::critical(this, "Error",
-            "Failed to save asset.\n\n"
-            "Check Application Output for the exact database error "
-            "(AssetService::create failed: ...).");
+                              "Failed to save asset.\n\n"
+                              "Check Application Output for the exact database error.");
     }
 }
 
 void AssetFormDialog::onCancel() { reject(); }
-
-void AssetFormDialog::onBrowseImage()
-{
-    m_imagePath = QFileDialog::getOpenFileName(
-        this, "Select Image", QString(),
-        "Images (*.png *.jpg *.jpeg *.webp)");
-}
 
 // ── Static helpers ────────────────────────────────────────────────────────────
 
@@ -210,10 +387,12 @@ QLineEdit* AssetFormDialog::makeInput(const QString& placeholder)
 {
     auto* w = new QLineEdit();
     w->setPlaceholderText(placeholder);
+    w->setMinimumHeight(36);
     return w;
 }
 
 QLabel* AssetFormDialog::makeLabel(const QString& text)
 {
-    return new QLabel(text);
+    auto* lbl = new QLabel(text);
+    return lbl;
 }

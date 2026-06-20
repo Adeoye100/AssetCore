@@ -20,7 +20,7 @@ ToastWidget::ToastWidget(QWidget* parent, const QString& message,
         case Info:    bg="#0D2035"; border="#70B8E8"; break;
     }
     setStyleSheet(QString("QFrame{background:%1;border:1px solid %2;"
-                          "border-radius:6px;padding:12px 20px;}")
+                          "border-radius:50px;padding:12px 20px;}")
                   .arg(bg, border));
 
     auto* layout = new QHBoxLayout(this);

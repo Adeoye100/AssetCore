@@ -1,13 +1,6 @@
 CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp \
- /usr/include/stdc-predef.h \
- /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
- /usr/include/c++/13/type_traits \
+ /usr/include/stdc-predef.h /usr/include/c++/13/utility \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -18,11 +11,19 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o: \
  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
- /usr/include/c++/13/pstl/pstl_config.h /usr/include/c++/13/cstddef \
+ /usr/include/c++/13/pstl/pstl_config.h \
+ /usr/include/c++/13/bits/stl_relops.h \
+ /usr/include/c++/13/bits/stl_pair.h /usr/include/c++/13/type_traits \
+ /usr/include/c++/13/bits/move.h /usr/include/c++/13/bits/utility.h \
+ /usr/include/c++/13/initializer_list \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
+ /usr/include/c++/13/cstddef \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
- /usr/include/c++/13/utility /usr/include/c++/13/bits/stl_relops.h \
- /usr/include/c++/13/bits/stl_pair.h /usr/include/c++/13/bits/move.h \
- /usr/include/c++/13/bits/utility.h /usr/include/c++/13/initializer_list \
  /usr/include/c++/13/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
@@ -425,39 +426,18 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFormLayout \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qformlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLayout \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QGridLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QGroupBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgroupbox.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialogButtonBox \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialogbuttonbox.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMessageBox \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmessagebox.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFileDialog \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qfiledialog.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdir.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfile.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfiledevice.h \
- /usr/include/c++/13/filesystem /usr/include/c++/13/bits/fs_fwd.h \
- /usr/include/c++/13/bits/fs_path.h /usr/include/c++/13/locale \
- /usr/include/c++/13/bits/locale_facets.h /usr/include/c++/13/cwctype \
- /usr/include/wctype.h /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
- /usr/include/c++/13/bits/locale_facets.tcc \
- /usr/include/c++/13/bits/locale_facets_nonio.h \
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
- /usr/include/libintl.h /usr/include/c++/13/bits/codecvt.h \
- /usr/include/c++/13/bits/locale_facets_nonio.tcc \
- /usr/include/c++/13/bits/locale_conv.h /usr/include/c++/13/iomanip \
- /usr/include/c++/13/bits/quoted_string.h /usr/include/c++/13/sstream \
- /usr/include/c++/13/istream /usr/include/c++/13/ios \
- /usr/include/c++/13/bits/basic_ios.h \
- /usr/include/c++/13/bits/basic_ios.tcc /usr/include/c++/13/ostream \
- /usr/include/c++/13/bits/ostream.tcc \
- /usr/include/c++/13/bits/istream.tcc \
- /usr/include/c++/13/bits/sstream.tcc /usr/include/c++/13/codecvt \
- /usr/include/c++/13/bits/fs_dir.h /usr/include/c++/13/bits/fs_ops.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfileinfo.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollBar \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollbar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStyle \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h

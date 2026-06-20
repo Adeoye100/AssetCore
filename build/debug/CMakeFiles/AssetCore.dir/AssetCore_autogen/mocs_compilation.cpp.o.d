@@ -471,6 +471,10 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/../../services/employeeservice.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/moc_assetlistpage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/assetlistpage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignDialog.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
@@ -504,8 +508,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidget \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtablewidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidgetItem \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \

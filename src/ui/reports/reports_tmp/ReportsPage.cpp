@@ -64,9 +64,9 @@ void ReportsPage::setupUi()
     m_dateTo->setStyleSheet(m_dateFrom->styleSheet());
 
     auto* fromLabel = new QLabel("From:");
-    fromLabel->setStyleSheet("color:#A8AEA8;font-size:12px;");
+    fromLabel->setStyleSheet("color:#A8AEA8;font-size:7px;");
     auto* toLabel = new QLabel("To:");
-    toLabel->setStyleSheet("color:#A8AEA8;font-size:12px;");
+    toLabel->setStyleSheet("color:#A8AEA8;font-size:7px;");
 
     auto* applyBtn = new QPushButton("Apply Filters");
     applyBtn->setObjectName("primaryBtn");
@@ -75,7 +75,7 @@ void ReportsPage::setupUi()
 
     auto* clearLink = new QPushButton("Clear");
     clearLink->setFlat(true);
-    clearLink->setStyleSheet("color:#9FE870;font-size:12px;background:transparent;border:none;");
+    clearLink->setStyleSheet("color:#9FE870;font-size:12px;background:transparent;border:none; border-radius:50px;");
     clearLink->setCursor(Qt::PointingHandCursor);
 
     fl->addWidget(m_statusFilter);
@@ -91,7 +91,7 @@ void ReportsPage::setupUi()
 
     auto* statsFrame = new QFrame();
     statsFrame->setStyleSheet(
-        "background-color: #163300; border-radius: 6px;");
+        "background-color: #163300; border-radius: 50px;");
     statsFrame->setFixedHeight(72);
     auto* sl = new QHBoxLayout(statsFrame);
     sl->setContentsMargins(24, 0, 24, 0);

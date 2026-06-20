@@ -207,7 +207,7 @@ void DashboardPage::setupUi()
     addAssetBtn->setObjectName("addAssetBtn");
     addAssetBtn->setStyleSheet(
         "background-color: #9FE870; color: #000000; border-radius: 4px; "
-        "padding: 6px 12px; font-weight: bold;");
+        "padding: 6px 12px; font-weight: bold; font-size: 7px;");
     connect(addAssetBtn, &QPushButton::clicked, this, &DashboardPage::onAddAsset);
 
     QHBoxLayout *buttonsLayout = new QHBoxLayout;

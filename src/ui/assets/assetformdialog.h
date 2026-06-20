@@ -23,7 +23,6 @@ public:
 private slots:
     void onSave();
     void onCancel();
-    void onBrowseImage();
 
 private:
     void  setupUi();
