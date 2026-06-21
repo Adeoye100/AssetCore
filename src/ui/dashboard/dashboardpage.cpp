@@ -68,6 +68,21 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
         maxValue = qMax(maxValue, p.second);
     if (maxValue == 0) return;
 
+    // Pick a "nice" integer step so gridlines never repeat the same
+    // rounded label twice. With small counts (1-10) this gives whole-
+    // number steps like 1, 2, or 5 instead of fractional 0.2/0.4 steps.
+    auto niceStep = [](int maxVal) -> int {
+        if (maxVal <= 5)   return 1;
+        if (maxVal <= 10)  return 2;
+        if (maxVal <= 25)  return 5;
+        if (maxVal <= 50)  return 10;
+        if (maxVal <= 250) return 50;
+        return 100;
+    };
+    const int step = niceStep(maxValue);
+    const int axisMax = ((maxValue + step - 1) / step) * step; // round up to step
+    const int gridLines = axisMax / step;
+
     const int barWidth = qMin(width / (barCount * 2), 20);
     const int spacing = (width - barCount * (barWidth * 2)) / barCount;
     const int xStart = spacing;
@@ -75,7 +90,7 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
 
     for (int i = 0; i < barCount; ++i) {
         const auto &pair = chartData.at(i);
-        const float ratio = maxValue > 0 ? static_cast<float>(pair.second) / maxValue : 0.0f;
+        const float ratio = axisMax > 0 ? static_cast<float>(pair.second) / axisMax : 0.0f;
         const int barHeight = static_cast<int>(chartHeight * ratio);
         const int xPos = xStart + i * (barWidth * 2 + spacing);
         const int yTop = chartHeight - barHeight;
@@ -85,15 +100,17 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
         painter.fillRect(xPos, yTop, barWidth, barHeight, barColor);
 
         painter.setPen(DashboardPage::ColorTextMuted);
-        painter.drawText(xPos, height - 4, pair.first);
+        QFontMetrics fm(painter.font());
+        const QString elided = fm.elidedText(pair.first, Qt::ElideRight, barWidth + spacing - 4);
+        painter.drawText(xPos, height - 4, elided);
     }
 
     painter.setPen(DashboardPage::ColorTextMuted);
-    const int yStep = chartHeight / 5;
-    for (int i = 0; i <= 5; ++i) {
-        const int y = chartHeight - i * yStep;
+    for (int i = 0; i <= gridLines; ++i) {
+        const int value = i * step;
+        const int y = chartHeight - static_cast<int>(chartHeight * (static_cast<float>(value) / axisMax));
         painter.drawLine(0, y, width, y);
-        const QString val = QString::number(maxValue * (i / 5.0), 'f', 0);
+        const QString val = QString::number(value);
         painter.drawText(2, y - 2, val);
     }
 }
@@ -442,6 +459,9 @@ void DashboardPage::populateChart()
     QVector<QPair<QString, int>> data;
     while (q.next())
         data.append({q.value(0).toString(), q.value(1).toInt()});
+    qDebug() << "populateChart: rows =" << data.size()
+             << "chartWidget visible =" << (chartWidget ? chartWidget->isVisible() : false)
+             << "chartWidget ptr =" << chartWidget;
     chartWidget->setData(data);
 }
 

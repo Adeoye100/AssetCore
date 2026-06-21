@@ -235,20 +235,22 @@ void AssetListPage::onDeleteAsset()
     int id = selectedAssetId();
     if (id < 0) return;
 
-    auto reply = QMessageBox::question(this, "Retire Asset",
-        "Are you sure you want to retire this asset?\n"
-        "This sets its status to 'retired'.",
-        QMessageBox::Yes | QMessageBox::No);
+    auto reply = QMessageBox::question(this, "Delete Asset",
+        "Permanently delete this asset?\n\n"
+        "This cannot be undone. Any assignment or maintenance "
+        "history for this asset will also be removed.",
+        QMessageBox::Yes | QMessageBox::No,
+        QMessageBox::No);
 
     if (reply != QMessageBox::Yes) return;
 
     AssetService svc;
-    if (svc.retire(id)) {
+    if (svc.remove(id)) {
         refresh();
-        ToastWidget::show(window(), "Asset retired successfully.",
+        ToastWidget::show(window(), "Asset deleted permanently.",
                           ToastWidget::Success);
     } else {
-        ToastWidget::show(window(), "Failed to retire asset.",
+        ToastWidget::show(window(), "Failed to delete asset.",
                           ToastWidget::Error);
     }
 }

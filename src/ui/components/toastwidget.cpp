@@ -1,4 +1,5 @@
 #include "toastwidget.h"
+#include <QDebug>
 #include <QHBoxLayout>
 #include <QEasingCurve>
 
@@ -12,6 +13,7 @@ ToastWidget::ToastWidget(QWidget* parent, const QString& message,
                          Type type, int durationMs)
     : QFrame(parent)
 {
+    qDebug() << "ToastWidget constructor -- message:" << message << "isEmpty:" << message.isEmpty();
     QString bg, border;
     switch (type) {
         case Success: bg="#1A3A10"; border="#9FE870"; break;
@@ -20,21 +22,26 @@ ToastWidget::ToastWidget(QWidget* parent, const QString& message,
         case Info:    bg="#0D2035"; border="#70B8E8"; break;
     }
     setStyleSheet(QString("QFrame{background:%1;border:1px solid %2;"
-                          "border-radius:50px;padding:12px 20px;}")
+                          "border-radius:8px;padding:12px 20px;}")
                   .arg(bg, border));
 
     auto* layout = new QHBoxLayout(this);
     layout->setContentsMargins(0, 0, 0, 0);
+    layout->setSpacing(10);
 
     auto* dot = new QLabel("*", this);
     dot->setStyleSheet(QString("color:%1;font-size:8px;").arg(border));
+    dot->setFixedWidth(10);
+    dot->setAlignment(Qt::AlignTop | Qt::AlignHCenter);
 
     m_label = new QLabel(message, this);
-    m_label->setStyleSheet("color:#F5F5F5;font-size:13px;");
+    m_label->setStyleSheet("color:#F5F5F5;font-size:13px;background:transparent;");
     m_label->setWordWrap(true);
+    m_label->setAlignment(Qt::AlignVCenter | Qt::AlignLeft);
 
     layout->addWidget(dot);
     layout->addWidget(m_label, 1);
+    layout->setAlignment(dot, Qt::AlignTop);
 
     const int w = 320, h = 52;
     int x      = parent->width()  - w - 24;

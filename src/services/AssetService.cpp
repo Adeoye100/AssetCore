@@ -235,3 +235,36 @@ bool AssetService::retire(int id)
     }
     return true;
 }
+
+bool AssetService::remove(int id)
+{
+    // Hard delete. The assets table has no ON DELETE CASCADE, so any
+    // existing assignment or maintenance history must be cleared first
+    // or this will fail on the foreign key constraint.
+    QSqlQuery cleanupAssignments;
+    cleanupAssignments.prepare("DELETE FROM assignments WHERE asset_id = :id");
+    cleanupAssignments.bindValue(":id", id);
+    if (!cleanupAssignments.exec()) {
+        qWarning() << "AssetService::remove (assignments cleanup) failed:"
+                   << cleanupAssignments.lastError().text();
+        return false;
+    }
+
+    QSqlQuery cleanupMaintenance;
+    cleanupMaintenance.prepare("DELETE FROM maintenance_logs WHERE asset_id = :id");
+    cleanupMaintenance.bindValue(":id", id);
+    if (!cleanupMaintenance.exec()) {
+        qWarning() << "AssetService::remove (maintenance cleanup) failed:"
+                   << cleanupMaintenance.lastError().text();
+        return false;
+    }
+
+    QSqlQuery q;
+    q.prepare("DELETE FROM assets WHERE id = :id");
+    q.bindValue(":id", id);
+    if (!q.exec()) {
+        qWarning() << "AssetService::remove failed:" << q.lastError().text();
+        return false;
+    }
+    return q.numRowsAffected() > 0;
+}

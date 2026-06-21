@@ -24,6 +24,7 @@ public:
 
     // QT_PORT: mirrors DELETE /api/v1/assets/:id (soft delete)
     bool retire(int id);
+    bool remove(int id);  // hard delete — clears assignments/maintenance first
 
     // QT_PORT: mirrors automatic status transition on assignment
     bool updateStatus(int id, AssetStatus status);

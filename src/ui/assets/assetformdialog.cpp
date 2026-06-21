@@ -321,6 +321,18 @@ bool AssetFormDialog::validateForm()
     } else {
         setFieldError(m_name, false);
     }
+    if (m_category->currentData().toInt() <= 0) {
+        setFieldError(m_category, true);
+        ok = false;
+    } else {
+        setFieldError(m_category, false);
+    }
+    if (!ok) {
+        QMessageBox::warning(this, "Missing Information",
+            "Please fill in all required fields marked with *.\n\n"
+            "A valid Category must be selected -- "
+            "\"-- Select Category --\" is a placeholder, not a real choice.");
+    }
     return ok;
 }
 

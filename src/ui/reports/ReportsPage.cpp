@@ -67,6 +67,20 @@ void ReportsPage::BarChartWidget::paintEvent(QPaintEvent*)
         maxValue = qMax(maxValue, p.second);
     if (maxValue == 0) return;
 
+    // Pick a "nice" integer step so gridlines never repeat the same
+    // rounded label twice -- mirrors DashboardPage::ChartWidget's fix.
+    auto niceStep = [](int maxVal) -> int {
+        if (maxVal <= 5)   return 1;
+        if (maxVal <= 10)  return 2;
+        if (maxVal <= 25)  return 5;
+        if (maxVal <= 50)  return 10;
+        if (maxVal <= 250) return 50;
+        return 100;
+    };
+    const int step = niceStep(maxValue);
+    const int axisMax = ((maxValue + step - 1) / step) * step;
+    const int gridLines = axisMax / step;
+
     const int barWidth = qMin(width / (barCount * 2), 28);
     const int spacing = (width - barCount * (barWidth * 2)) / barCount;
     const int xStart = spacing;
@@ -74,7 +88,7 @@ void ReportsPage::BarChartWidget::paintEvent(QPaintEvent*)
 
     for (int i = 0; i < barCount; ++i) {
         const auto& pair = m_data.at(i);
-        const float ratio = maxValue > 0 ? static_cast<float>(pair.second) / maxValue : 0.0f;
+        const float ratio = axisMax > 0 ? static_cast<float>(pair.second) / axisMax : 0.0f;
         const int barHeight = static_cast<int>(chartHeight * ratio);
         const int xPos = xStart + i * (barWidth * 2 + spacing);
         const int yTop = chartHeight - barHeight;
@@ -91,11 +105,11 @@ void ReportsPage::BarChartWidget::paintEvent(QPaintEvent*)
     }
 
     painter.setPen(ReportsPage::ColorTextMuted);
-    const int yStep = chartHeight / 4;
-    for (int i = 0; i <= 4; ++i) {
-        const int y = chartHeight - i * yStep;
+    for (int i = 0; i <= gridLines; ++i) {
+        const int value = i * step;
+        const int y = chartHeight - static_cast<int>(chartHeight * (static_cast<float>(value) / axisMax));
         painter.drawLine(0, y, width, y);
-        const QString val = QString::number(maxValue * (i / 4.0), 'f', 0);
+        const QString val = QString::number(value);
         painter.drawText(2, y - 2, val);
     }
 }
