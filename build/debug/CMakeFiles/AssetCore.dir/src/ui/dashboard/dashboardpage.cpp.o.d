@@ -481,6 +481,8 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieseries.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QPieSlice \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieslice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/../assets/assetformdialog.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \

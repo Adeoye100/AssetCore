@@ -1,4 +1,5 @@
 #include "dashboardpage.h"
+#include <QScrollArea>
 #include "../assets/assetformdialog.h"
 
 #include <QPainter>
@@ -44,10 +45,10 @@ const QColor DashboardPage::ColorRetired     = QColor(0x9A, 0x9C, 0x9A);
 // ---------------------------------------------------------------------------
 DashboardPage::ChartWidget::ChartWidget(QWidget *parent) : QWidget(parent)
 {
-    setMinimumHeight(200);
+    setMinimumHeight(320);
 }
 
-void DashboardPage::ChartWidget::setData(const QVector<QPair<QString,int>> &data)
+void DashboardPage::ChartWidget::setData(const QVector<QPair<QString,qint64>> &data)
 {
     chartData = data;
     update();
@@ -63,30 +64,47 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
     const int height = this->height();
     const int barCount = chartData.size();
 
-    int maxValue = 0;
+    qint64 maxValue = 0;
     for (const auto &p : std::as_const(chartData))
         maxValue = qMax(maxValue, p.second);
     if (maxValue == 0) return;
 
-    // Pick a "nice" integer step so gridlines never repeat the same
-    // rounded label twice. With small counts (1-10) this gives whole-
-    // number steps like 1, 2, or 5 instead of fractional 0.2/0.4 steps.
-    auto niceStep = [](int maxVal) -> int {
-        if (maxVal <= 5)   return 1;
-        if (maxVal <= 10)  return 2;
-        if (maxVal <= 25)  return 5;
-        if (maxVal <= 50)  return 10;
-        if (maxVal <= 250) return 50;
-        return 100;
+    // Pick a "nice" step so gridlines never repeat the same rounded label
+    // twice, scaled for dollar totals that can run from single digits
+    // into the millions.
+    auto niceStep = [](qint64 maxVal) -> qint64 {
+        if (maxVal <= 5)        return 1;
+        if (maxVal <= 10)       return 2;
+        if (maxVal <= 25)       return 5;
+        if (maxVal <= 50)       return 10;
+        if (maxVal <= 250)      return 50;
+        if (maxVal <= 2500)     return 500;
+        if (maxVal <= 25000)    return 2500;
+        if (maxVal <= 250000)   return 25000;
+        if (maxVal <= 2500000)  return 250000;
+        if (maxVal <= 25000000) return 2500000;
+        return 5000000;
     };
-    const int step = niceStep(maxValue);
-    const int axisMax = ((maxValue + step - 1) / step) * step; // round up to step
-    const int gridLines = axisMax / step;
+    const qint64 step = niceStep(maxValue);
+    const qint64 axisMax = ((maxValue + step - 1) / step) * step; // round up to step
+    const int gridLines = static_cast<int>(axisMax / step);
+
+    // Dollar-formatted axis labels: $1.2M / $480K / $50 -- never a raw
+    // seven-digit number crammed into a narrow chart.
+    auto formatCurrency = [](qint64 v) -> QString {
+        if (v >= 1000000) {
+            const double m = v / 1000000.0;
+            return QString("$%1M").arg(m, 0, 'f', (v % 1000000 == 0) ? 0 : 1);
+        }
+        if (v >= 1000) return QString("$%1K").arg(v / 1000);
+        return QString("$%1").arg(v);
+    };
 
     const int barWidth = qMin(width / (barCount * 2), 20);
     const int spacing = (width - barCount * (barWidth * 2)) / barCount;
     const int xStart = spacing;
     const int chartHeight = height - 40;
+    const QFont originalFont = painter.font();
 
     for (int i = 0; i < barCount; ++i) {
         const auto &pair = chartData.at(i);
@@ -99,19 +117,27 @@ void DashboardPage::ChartWidget::paintEvent(QPaintEvent *)
         const QColor barColor = QColor::fromHsvF(qMax(hue, 0) / 360.0, 0.6, 0.9);
         painter.fillRect(xPos, yTop, barWidth, barHeight, barColor);
 
+        // Full category name, never elided -- shrink the font instead of
+        // cutting the word off when the column is too narrow for it.
         painter.setPen(DashboardPage::ColorTextMuted);
-        QFontMetrics fm(painter.font());
-        const QString elided = fm.elidedText(pair.first, Qt::ElideRight, barWidth + spacing - 4);
-        painter.drawText(xPos, height - 4, elided);
+        const int availableWidth = barWidth + spacing - 4;
+        QFont labelFont = originalFont;
+        QFontMetrics fm(labelFont);
+        while (fm.horizontalAdvance(pair.first) > availableWidth && labelFont.pointSizeF() > 6.0) {
+            labelFont.setPointSizeF(labelFont.pointSizeF() - 0.5);
+            fm = QFontMetrics(labelFont);
+        }
+        painter.setFont(labelFont);
+        painter.drawText(xPos, height - 4, pair.first);
     }
 
+    painter.setFont(originalFont);
     painter.setPen(DashboardPage::ColorTextMuted);
     for (int i = 0; i <= gridLines; ++i) {
-        const int value = i * step;
+        const qint64 value = i * step;
         const int y = chartHeight - static_cast<int>(chartHeight * (static_cast<float>(value) / axisMax));
         painter.drawLine(0, y, width, y);
-        const QString val = QString::number(value);
-        painter.drawText(2, y - 2, val);
+        painter.drawText(2, y - 2, formatCurrency(value));
     }
 }
 
@@ -273,7 +299,7 @@ void DashboardPage::setupUi()
     statusDonutView = new QChartView(chart, donutCard);
     statusDonutView->setRenderHint(QPainter::Antialiasing);
     statusDonutView->setStyleSheet("background: transparent;");
-    statusDonutView->setMinimumHeight(200);
+    statusDonutView->setMinimumHeight(320);
     donutCardLayout->addWidget(statusDonutView);
 
     chartRow->addWidget(chartCard, 3);
@@ -311,7 +337,10 @@ void DashboardPage::setupUi()
     recentTable->verticalHeader()->hide();
     recentCardLayout->addWidget(recentTable);
 
-    QVBoxLayout *mainLayout = new QVBoxLayout(this);
+    // ---------- Scrollable content wrap ----------
+    QWidget *scrollContent = new QWidget;
+    scrollContent->setObjectName("dashboardScrollContent");
+    QVBoxLayout *mainLayout = new QVBoxLayout(scrollContent);
     mainLayout->addLayout(titleBar);
     mainLayout->addLayout(welcomeRow);
     mainLayout->addWidget(kpiContainer);
@@ -319,6 +348,21 @@ void DashboardPage::setupUi()
     mainLayout->addWidget(recentCard);
     mainLayout->setSpacing(12);
     mainLayout->setContentsMargins(12, 12, 12, 12);
+    scrollContent->setStyleSheet(QString("#dashboardScrollContent { background-color: %1; }")
+                                      .arg(ColorSurfaceDark.name()));
+
+    QScrollArea *scrollArea = new QScrollArea(this);
+    scrollArea->setWidget(scrollContent);
+    scrollArea->setWidgetResizable(true);
+    scrollArea->setFrameShape(QFrame::NoFrame);
+    scrollArea->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    scrollArea->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
+    scrollArea->setStyleSheet("QScrollArea { background: transparent; border: none; }");
+    scrollArea->viewport()->setStyleSheet("background: transparent;");
+
+    QVBoxLayout *outerLayout = new QVBoxLayout(this);
+    outerLayout->setContentsMargins(0, 0, 0, 0);
+    outerLayout->addWidget(scrollArea);
 
     QPalette pal;
     pal.setColor(QPalette::Window, ColorSurfaceDark);
@@ -456,9 +500,9 @@ void DashboardPage::populateChart()
         return;
     }
 
-    QVector<QPair<QString, int>> data;
+    QVector<QPair<QString, qint64>> data;
     while (q.next())
-        data.append({q.value(0).toString(), q.value(1).toInt()});
+        data.append({q.value(0).toString(), q.value(1).toLongLong()});
     qDebug() << "populateChart: rows =" << data.size()
              << "chartWidget visible =" << (chartWidget ? chartWidget->isVisible() : false)
              << "chartWidget ptr =" << chartWidget;
@@ -544,6 +588,13 @@ void DashboardPage::populateRecentTable()
 
         recentTable->setCellWidget(rowIdx, 3, createStatusPill(q.value(3).toString()));
     }
+
+    recentTable->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+    int tableHeight = recentTable->horizontalHeader()->height() + 4;
+    for (int r = 0; r < recentTable->rowCount(); ++r)
+        tableHeight += recentTable->rowHeight(r);
+    recentTable->setMinimumHeight(tableHeight);
+    recentTable->setMaximumHeight(tableHeight);
 }
 
 // ---------------------------------------------------------------------------

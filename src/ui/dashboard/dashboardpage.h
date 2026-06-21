@@ -79,11 +79,11 @@ private:
     class ChartWidget : public QWidget {
     public:
         explicit ChartWidget(QWidget *parent = nullptr);
-        void setData(const QVector<QPair<QString,int>> &data);
+        void setData(const QVector<QPair<QString,qint64>> &data);
     protected:
         void paintEvent(QPaintEvent *event) override;
     private:
-        QVector<QPair<QString,int>> chartData;
+        QVector<QPair<QString,qint64>> chartData;
     };
     ChartWidget *chartWidget;
 
