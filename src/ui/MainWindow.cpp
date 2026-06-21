@@ -62,6 +62,11 @@ void MainWindow::setupConnections()
 {
     connect(m_sidebar, &Sidebar::pageChanged, this, &MainWindow::onPageChanged);
     connect(m_topBar, &TopBar::searchTextChanged, this, &MainWindow::onSearchChanged);
+    connect(m_topBar, &TopBar::searchSuggestionChosen, this, [this](const QString& term) {
+        m_sidebar->setActiveIndex(1);
+        onPageChanged(1);
+        m_assetListPage->filterByText(term);
+    });
     connect(m_dashboardPage, &DashboardPage::kpiClicked, this, &MainWindow::onKpiClicked);
 }
 

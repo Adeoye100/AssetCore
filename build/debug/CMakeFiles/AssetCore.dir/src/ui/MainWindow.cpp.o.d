@@ -509,4 +509,6 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/../core/AppSettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h

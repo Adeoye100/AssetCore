@@ -327,4 +327,6 @@ CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvarlengtharray.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h

@@ -556,6 +556,12 @@
 			null
 		],
 		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.h",
+			"MU",
+			"DFYB2GAN4A/moc_SearchDropdown.cpp",
+			null
+		],
+		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.h",
 			"MU",
 			"DFYB2GAN4A/moc_filtercombo.cpp",
@@ -767,6 +773,11 @@
 		],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.cpp",
 			"MU",
 			null
 		],

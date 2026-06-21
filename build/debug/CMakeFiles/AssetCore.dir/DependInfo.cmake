@@ -32,6 +32,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ad/Documents/CPP/QT/AMS/src/ui/assets/statusbadge.cpp" "CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.cpp" "CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp" "CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o.d"
+  "/home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.cpp" "CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.cpp" "CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.cpp" "CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.cpp" "CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o.d"

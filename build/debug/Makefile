@@ -707,6 +707,30 @@ src/ui/assignments/AssignmentPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.s
 .PHONY : src/ui/assignments/AssignmentPage.cpp.s
 
+src/ui/components/SearchDropdown.o: src/ui/components/SearchDropdown.cpp.o
+.PHONY : src/ui/components/SearchDropdown.o
+
+# target to build an object file
+src/ui/components/SearchDropdown.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o
+.PHONY : src/ui/components/SearchDropdown.cpp.o
+
+src/ui/components/SearchDropdown.i: src/ui/components/SearchDropdown.cpp.i
+.PHONY : src/ui/components/SearchDropdown.i
+
+# target to preprocess a source file
+src/ui/components/SearchDropdown.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.i
+.PHONY : src/ui/components/SearchDropdown.cpp.i
+
+src/ui/components/SearchDropdown.s: src/ui/components/SearchDropdown.cpp.s
+.PHONY : src/ui/components/SearchDropdown.s
+
+# target to generate assembly for a file
+src/ui/components/SearchDropdown.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.s
+.PHONY : src/ui/components/SearchDropdown.cpp.s
+
 src/ui/components/filtercombo.o: src/ui/components/filtercombo.cpp.o
 .PHONY : src/ui/components/filtercombo.o
 
@@ -1051,6 +1075,9 @@ help:
 	@echo "... src/ui/assignments/AssignmentPage.o"
 	@echo "... src/ui/assignments/AssignmentPage.i"
 	@echo "... src/ui/assignments/AssignmentPage.s"
+	@echo "... src/ui/components/SearchDropdown.o"
+	@echo "... src/ui/components/SearchDropdown.i"
+	@echo "... src/ui/components/SearchDropdown.s"
 	@echo "... src/ui/components/filtercombo.o"
 	@echo "... src/ui/components/filtercombo.i"
 	@echo "... src/ui/components/filtercombo.s"

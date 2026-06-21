@@ -42,15 +42,23 @@ static constexpr auto qt_meta_stringdata_CLASSTopBarENDCLASS = QtMocHelpers::str
     "TopBar",
     "searchTextChanged",
     "",
-    "text"
+    "text",
+    "searchSuggestionChosen",
+    "term",
+    "onTextEdited",
+    "onDebounceTimeout"
 );
 #else  // !QT_MOC_HAS_STRING_DATA
 struct qt_meta_stringdata_CLASSTopBarENDCLASS_t {
-    uint offsetsAndSizes[8];
+    uint offsetsAndSizes[16];
     char stringdata0[7];
     char stringdata1[18];
     char stringdata2[1];
     char stringdata3[5];
+    char stringdata4[23];
+    char stringdata5[5];
+    char stringdata6[13];
+    char stringdata7[18];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_CLASSTopBarENDCLASS_t::offsetsAndSizes) + ofs), len 
@@ -59,12 +67,20 @@ Q_CONSTINIT static const qt_meta_stringdata_CLASSTopBarENDCLASS_t qt_meta_string
         QT_MOC_LITERAL(0, 6),  // "TopBar"
         QT_MOC_LITERAL(7, 17),  // "searchTextChanged"
         QT_MOC_LITERAL(25, 0),  // ""
-        QT_MOC_LITERAL(26, 4)   // "text"
+        QT_MOC_LITERAL(26, 4),  // "text"
+        QT_MOC_LITERAL(31, 22),  // "searchSuggestionChosen"
+        QT_MOC_LITERAL(54, 4),  // "term"
+        QT_MOC_LITERAL(59, 12),  // "onTextEdited"
+        QT_MOC_LITERAL(72, 17)   // "onDebounceTimeout"
     },
     "TopBar",
     "searchTextChanged",
     "",
-    "text"
+    "text",
+    "searchSuggestionChosen",
+    "term",
+    "onTextEdited",
+    "onDebounceTimeout"
 };
 #undef QT_MOC_LITERAL
 #endif // !QT_MOC_HAS_STRING_DATA
@@ -76,18 +92,28 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSTopBarENDCLASS[] = {
       11,       // revision
        0,       // classname
        0,    0, // classinfo
-       1,   14, // methods
+       4,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
        0,       // flags
-       1,       // signalCount
+       2,       // signalCount
 
  // signals: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    1,   20,    2, 0x06,    1 /* Public */,
+       1,    1,   38,    2, 0x06,    1 /* Public */,
+       4,    1,   41,    2, 0x06,    3 /* Public */,
+
+ // slots: name, argc, parameters, tag, flags, initial metatype offsets
+       6,    1,   44,    2, 0x08,    5 /* Private */,
+       7,    0,   47,    2, 0x08,    7 /* Private */,
 
  // signals: parameters
     QMetaType::Void, QMetaType::QString,    3,
+    QMetaType::Void, QMetaType::QString,    5,
+
+ // slots: parameters
+    QMetaType::Void, QMetaType::QString,    3,
+    QMetaType::Void,
 
        0        // eod
 };
@@ -103,7 +129,15 @@ Q_CONSTINIT const QMetaObject TopBar::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<TopBar, std::true_type>,
         // method 'searchTextChanged'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
+        // method 'searchSuggestionChosen'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
+        // method 'onTextEdited'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
+        // method 'onDebounceTimeout'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>
     >,
     nullptr
 } };
@@ -115,6 +149,9 @@ void TopBar::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void
         (void)_t;
         switch (_id) {
         case 0: _t->searchTextChanged((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
+        case 1: _t->searchSuggestionChosen((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
+        case 2: _t->onTextEdited((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
+        case 3: _t->onDebounceTimeout(); break;
         default: ;
         }
     } else if (_c == QMetaObject::IndexOfMethod) {
@@ -123,6 +160,13 @@ void TopBar::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void
             using _t = void (TopBar::*)(const QString & );
             if (_t _q_method = &TopBar::searchTextChanged; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
                 *result = 0;
+                return;
+            }
+        }
+        {
+            using _t = void (TopBar::*)(const QString & );
+            if (_t _q_method = &TopBar::searchSuggestionChosen; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
+                *result = 1;
                 return;
             }
         }
@@ -148,13 +192,13 @@ int TopBar::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
+        if (_id < 4)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 4;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
+        if (_id < 4)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 1;
+        _id -= 4;
     }
     return _id;
 }
@@ -164,5 +208,12 @@ void TopBar::searchTextChanged(const QString & _t1)
 {
     void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
     QMetaObject::activate(this, &staticMetaObject, 0, _a);
+}
+
+// SIGNAL 1
+void TopBar::searchSuggestionChosen(const QString & _t1)
+{
+    void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
+    QMetaObject::activate(this, &staticMetaObject, 1, _a);
 }
 QT_WARNING_POP

@@ -372,9 +372,38 @@ CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextformat.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextoption.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/../services/AssetService.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/../services/../core/Types.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpair.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/../core/AppSettings.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h

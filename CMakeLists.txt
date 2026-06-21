@@ -44,6 +44,8 @@ set(SOURCES
     src/ui/assets/assetlistpage.cpp
 
     src/ui/components/toastwidget.cpp
+    src/ui/components/SearchDropdown.cpp
+    src/ui/components/SearchDropdown.h
     src/ui/components/searchbar.cpp
     src/ui/components/filtercombo.cpp
 )

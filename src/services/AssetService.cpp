@@ -181,3 +181,44 @@ bool AssetService::update(const Asset& asset) {
     return q.numRowsAffected() > 0;
 }
 
+
+QList<AssetService::Suggestion> AssetService::searchSuggestions(
+    const QString& term, int limit)
+{
+    QList<Suggestion> results;
+    if (term.trimmed().isEmpty()) return results;
+
+    QString like = "%" + term + "%";
+    QSqlQuery q;
+    q.prepare(R"(
+        SELECT name AS text, 'Asset' AS category FROM assets
+        WHERE name LIKE :t1
+        UNION
+        SELECT asset_tag, 'Tag' FROM assets
+        WHERE asset_tag LIKE :t2
+        UNION
+        SELECT c.name, 'Category' FROM categories c
+        WHERE c.name LIKE :t3
+        UNION
+        SELECT e.full_name, 'Employee' FROM employees e
+        WHERE e.full_name LIKE :t4
+        LIMIT :lim
+    )");
+    q.bindValue(":t1", like);
+    q.bindValue(":t2", like);
+    q.bindValue(":t3", like);
+    q.bindValue(":t4", like);
+    q.bindValue(":lim", limit);
+
+    if (q.exec()) {
+        while (q.next()) {
+            Suggestion s;
+            s.text     = q.value("text").toString();
+            s.category = q.value("category").toString();
+            results.append(s);
+        }
+    } else {
+        qWarning() << "searchSuggestions failed:" << q.lastError().text();
+    }
+    return results;
+}

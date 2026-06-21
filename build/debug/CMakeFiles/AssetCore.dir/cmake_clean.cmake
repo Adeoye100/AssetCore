@@ -52,6 +52,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o"
   "CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o.d"
+  "CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o"
+  "CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o"
   "CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o"

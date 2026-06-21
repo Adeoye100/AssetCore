@@ -1,5 +1,9 @@
 #include "TopBar.h"
+#include "components/SearchDropdown.h"
+#include "../services/AssetService.h"
+#include "../core/AppSettings.h"
 #include <QHBoxLayout>
+#include <QTimer>
 
 TopBar::TopBar(QWidget* parent) : QWidget(parent)
 {
@@ -30,11 +34,66 @@ TopBar::TopBar(QWidget* parent) : QWidget(parent)
     layout->addWidget(m_searchInput);
     layout->addWidget(m_userBadge);
 
+    m_debounceTimer = new QTimer(this);
+    m_debounceTimer->setSingleShot(true);
+    m_debounceTimer->setInterval(250);
+    connect(m_debounceTimer, &QTimer::timeout,
+            this, &TopBar::onDebounceTimeout);
+
+    m_dropdown = new SearchDropdown(this);
+    connect(m_dropdown, &SearchDropdown::suggestionChosen,
+            this, [this](const QString& term) {
+                m_searchInput->setText(term);
+                emit searchSuggestionChosen(term);
+            });
+
     connect(m_searchInput, &QLineEdit::textChanged,
             this, &TopBar::searchTextChanged);
+    connect(m_searchInput, &QLineEdit::textEdited,
+            this, &TopBar::onTextEdited);
+    connect(m_searchInput, &QLineEdit::returnPressed,
+            this, [this]() {
+                QString term = m_searchInput->text().trimmed();
+                if (!term.isEmpty()) {
+                    AppSettings::instance().addRecentSearch(term);
+                    emit searchSuggestionChosen(term);
+                    m_dropdown->hideDropdown();
+                }
+            });
 }
 
 void TopBar::setPageTitle(const QString& title)
 {
     m_pageTitle->setText(title);
+}
+
+void TopBar::onTextEdited(const QString&)
+{
+    m_debounceTimer->start();
+}
+
+void TopBar::onDebounceTimeout()
+{
+    QString term = m_searchInput->text().trimmed();
+
+    if (term.isEmpty()) {
+        auto recents = AppSettings::instance().recentSearches();
+        if (recents.isEmpty()) {
+            m_dropdown->hideDropdown();
+            return;
+        }
+        m_dropdown->positionBelow(m_searchInput);
+        m_dropdown->showRecent(recents);
+        return;
+    }
+
+    AssetService svc;
+    auto suggestions = svc.searchSuggestions(term, 8);
+
+    QList<SearchMatch> matches;
+    for (const auto& s : suggestions)
+        matches.append({s.text, s.category, s.text});
+
+    m_dropdown->positionBelow(m_searchInput);
+    m_dropdown->showMatches(matches);
 }

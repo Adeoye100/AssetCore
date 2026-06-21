@@ -479,12 +479,16 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignmentPage.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_SearchDropdown.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/SearchDropdown.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_filtercombo.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/filtercombo.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_toastwidget.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/toastwidget.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \

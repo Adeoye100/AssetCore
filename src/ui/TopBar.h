@@ -3,6 +3,9 @@
 #include <QLabel>
 #include <QLineEdit>
 
+class QTimer;
+class SearchDropdown;
+
 class TopBar : public QWidget
 {
     Q_OBJECT
@@ -12,9 +15,16 @@ public:
 
 signals:
     void searchTextChanged(const QString& text);
+    void searchSuggestionChosen(const QString& term);
+
+private slots:
+    void onTextEdited(const QString& text);
+    void onDebounceTimeout();
 
 private:
-    QLabel*    m_pageTitle;
-    QLineEdit* m_searchInput;
-    QLabel*    m_userBadge;
+    QLabel*         m_pageTitle;
+    QLineEdit*      m_searchInput;
+    QLabel*         m_userBadge;
+    QTimer*         m_debounceTimer;
+    SearchDropdown* m_dropdown;
 };

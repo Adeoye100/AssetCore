@@ -75,3 +75,18 @@ void AppSettings::setTheme(const QString& theme)
 {
     m_settings.setValue("ui/theme", theme);
 }
+QStringList AppSettings::recentSearches() const
+{
+    return m_settings.value("search/recent").toStringList();
+}
+
+void AppSettings::addRecentSearch(const QString& term)
+{
+    if (term.trimmed().isEmpty()) return;
+    QStringList list = recentSearches();
+    list.removeAll(term);
+    list.prepend(term);
+    while (list.size() > 8) list.removeLast();
+    m_settings.setValue("search/recent", list);
+    m_settings.sync();
+}

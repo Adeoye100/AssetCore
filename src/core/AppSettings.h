@@ -2,6 +2,7 @@
 
 #include <QSettings>
 #include <QString>
+#include <QStringList>
 
 /**
  * Stores user preferences that persist across sessions.
@@ -34,8 +35,11 @@ public:
     QString theme() const;
     void    setTheme(const QString& theme);
 
+    // Recent searches -- max 8, most recent first
+    QStringList recentSearches() const;
+    void        addRecentSearch(const QString& term);
+
 private:
     AppSettings();
     QSettings m_settings;
 };
-

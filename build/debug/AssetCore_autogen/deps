@@ -50,6 +50,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.cpp \
@@ -99,6 +101,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVariant \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
