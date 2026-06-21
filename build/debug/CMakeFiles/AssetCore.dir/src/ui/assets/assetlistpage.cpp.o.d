@@ -384,6 +384,9 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
@@ -411,6 +414,33 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../../services/CategoryService.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../../services/employeeservice.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../components/toastwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
@@ -420,7 +450,6 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHeaderView \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qheaderview.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMessageBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmessagebox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h

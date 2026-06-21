@@ -157,7 +157,7 @@ bool AssetService::update(const Asset& asset) {
         "  asset_tag=:tag, name=:name, category_id=:catId, "
         "  purchase_date=:pd, purchase_price=:pp, vendor=:vendor, "
         "  warranty_expiry=:we, status=:status, location=:loc, "
-        "  assigned_to=:assignedTo, notes=:notes, image_path=:img, "
+        "  notes=:notes, image_path=:img, "
         "  updated_at=datetime('now') "
         "WHERE id=:id";
     auto q = Database::instance().prepare(SQL);
@@ -170,7 +170,6 @@ bool AssetService::update(const Asset& asset) {
     q.bindValue(":we",         asset.warranty_expiry);
     q.bindValue(":status",     statusToString(asset.status));
     q.bindValue(":loc",        asset.location);
-    q.bindValue(":assignedTo", asset.assigned_to_name);
     q.bindValue(":notes",      asset.notes);
     q.bindValue(":img",        asset.image_path);
     q.bindValue(":id",         asset.id);
@@ -221,4 +220,18 @@ QList<AssetService::Suggestion> AssetService::searchSuggestions(
         qWarning() << "searchSuggestions failed:" << q.lastError().text();
     }
     return results;
+}
+
+bool AssetService::retire(int id)
+{
+    QSqlQuery q;
+    q.prepare(
+        "UPDATE assets SET status = 'retired', "
+        "updated_at = datetime('now') WHERE id = :id");
+    q.bindValue(":id", id);
+    if (!q.exec()) {
+        qWarning() << "AssetService::retire failed:" << q.lastError().text();
+        return false;
+    }
+    return true;
 }
