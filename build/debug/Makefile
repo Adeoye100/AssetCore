@@ -155,6 +155,30 @@ AssetCore_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore_autogen.dir/build.make CMakeFiles/AssetCore_autogen.dir/build
 .PHONY : AssetCore_autogen/fast
 
+AssetCore_autogen/3YJK5W5UP7/qrc_resources.o: AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o
+.PHONY : AssetCore_autogen/3YJK5W5UP7/qrc_resources.o
+
+# target to build an object file
+AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o
+.PHONY : AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o
+
+AssetCore_autogen/3YJK5W5UP7/qrc_resources.i: AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.i
+.PHONY : AssetCore_autogen/3YJK5W5UP7/qrc_resources.i
+
+# target to preprocess a source file
+AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.i
+.PHONY : AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.i
+
+AssetCore_autogen/3YJK5W5UP7/qrc_resources.s: AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.s
+.PHONY : AssetCore_autogen/3YJK5W5UP7/qrc_resources.s
+
+# target to generate assembly for a file
+AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.s
+.PHONY : AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.s
+
 AssetCore_autogen/mocs_compilation.o: AssetCore_autogen/mocs_compilation.cpp.o
 .PHONY : AssetCore_autogen/mocs_compilation.o
 
@@ -1054,6 +1078,9 @@ help:
 	@echo "... AssetCore_autogen"
 	@echo "... AssetCore_autogen_timestamp_deps"
 	@echo "... AssetCore"
+	@echo "... AssetCore_autogen/3YJK5W5UP7/qrc_resources.o"
+	@echo "... AssetCore_autogen/3YJK5W5UP7/qrc_resources.i"
+	@echo "... AssetCore_autogen/3YJK5W5UP7/qrc_resources.s"
 	@echo "... AssetCore_autogen/mocs_compilation.o"
 	@echo "... AssetCore_autogen/mocs_compilation.i"
 	@echo "... AssetCore_autogen/mocs_compilation.s"

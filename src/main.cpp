@@ -18,7 +18,10 @@ int main(int argc, char* argv[])
     app.setOrganizationName("YourCompany");
 
     // Fonts
-    QFontDatabase::addApplicationFont(":/fonts/EBGaramond-Regular.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/ITCGaramondStd-LtCond.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/Poppins-Regular.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/Poppins-Medium.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/Poppins-SemiBold.ttf");
 
     // Set application-wide UI font (Helvetica Neue fallback)
     QFont appFont("Helvetica Neue");

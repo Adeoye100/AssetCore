@@ -78,6 +78,10 @@ set(HEADERS
 )
 
 # UI files (if any .ui files exist, list them here)
+set(RESOURCES
+    "resources/resources.qrc"
+)
+
 set(UI_FILES
     widget.ui
 )
@@ -87,6 +91,7 @@ qt_add_executable(AssetCore
     ${SOURCES}
     ${HEADERS}
     ${UI_FILES}
+    ${RESOURCES}
     src/core/AppSettings.cpp
     src/core/AppSettings.h
     src/core/Types.h

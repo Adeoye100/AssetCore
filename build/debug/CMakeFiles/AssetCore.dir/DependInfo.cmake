@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "AssetCore_autogen/timestamp" "custom" "AssetCore_autogen/deps"
+  "/home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp" "CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/mocs_compilation.cpp" "CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp" "CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/core/database.cpp" "CMakeFiles/AssetCore.dir/src/core/database.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/core/database.cpp.o.d"

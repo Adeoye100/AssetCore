@@ -72,7 +72,7 @@ AssetCore_autogen/timestamp: /home/ad/Qt/6.5.3/gcc_64/./libexec/moc
 AssetCore_autogen/timestamp: /home/ad/Qt/6.5.3/gcc_64/./libexec/uic
 AssetCore_autogen/timestamp: CMakeFiles/AssetCore_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target AssetCore"
-	/home/ad/Qt/Tools/CMake/bin/cmake -E cmake_autogen /home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen.dir/AutogenInfo.json Debug
+	/home/ad/Qt/Tools/CMake/bin/cmake -E cmake_autogen /home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen.dir/AutogenInfo.json ""
 	/home/ad/Qt/Tools/CMake/bin/cmake -E touch /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/timestamp
 
 AssetCore_autogen: AssetCore_autogen/timestamp
