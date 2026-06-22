@@ -2,8 +2,8 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.cpp \
  /usr/include/stdc-predef.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/KpiCard.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qglobal.h \
@@ -159,6 +159,7 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobjectdefs.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnamespace.h \
@@ -359,16 +360,24 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QEnterEvent \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
@@ -391,8 +400,14 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextoption.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QRadialGradient \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbrush.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QEasingCurve \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h

@@ -165,7 +165,14 @@ QPushButton#PrimaryButton:disabled { background-color: #3A3E3A; color: #6B7068; 
 }
 
 /* ── KPI and Chart cards ─────────────────────────────────────────────────── */
-QFrame#KpiCard, QFrame#ChartCard, QFrame#DonutCard, QFrame#RecentCard {
+QFrame#KpiCard {
+    background: #2A2E2A;
+    border: 1px solid #3A3E3A;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+QFrame#ChartCard, QFrame#DonutCard, QFrame#RecentCard {
     background-color: #2A2E2A;
     border: 1px solid #3A3E3A;
     border-radius: 8px;

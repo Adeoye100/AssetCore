@@ -479,6 +479,8 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignmentPage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQueryModel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquerymodel.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_SearchDropdown.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/SearchDropdown.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
@@ -503,9 +505,7 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qscrollarea.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/moc_KpiCard.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/../../../../src/ui/dashboard/KpiCard.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QEnterEvent \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/moc_dashboardpage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/../../../../src/ui/dashboard/dashboardpage.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
@@ -515,6 +515,7 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidgetItem \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChartView \
@@ -556,6 +557,8 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieseries.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QPieSlice \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieslice.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/IYECXEJARV/moc_AboutDialog.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/IYECXEJARV/../../../../src/ui/dialogs/AboutDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenanceLogDialog.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/../../../../src/ui/maintenance/MaintenanceLogDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp \

@@ -359,17 +359,102 @@ CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQueryModel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquerymodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/../dashboard/KpiCard.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QColor \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcolor.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QEnterEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlineedit.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextcursor.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextformat.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextoption.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDoubleSpinBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHeaderView \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qheaderview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDebug \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h

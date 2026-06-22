@@ -9,12 +9,12 @@
 
 const QString AssetService::SQL_GET_ALL = R"(
     SELECT a.*, c.name AS category_name,
-           e.full_name AS assigned_to_name,
+           COALESCE(e.full_name, 'Unassigned') AS assigned_to_name,
            asn.employee_id AS assigned_employee_id
     FROM assets a
     LEFT JOIN categories c ON a.category_id = c.id
     LEFT JOIN assignments asn ON asn.asset_id = a.id
-        AND asn.returned_date IS NULL
+        AND (asn.returned_date IS NULL OR asn.returned_date = '')
     LEFT JOIN employees e ON e.id = asn.employee_id
     WHERE (:status = "" OR a.status = :status)
       AND (:category = "" OR c.name = :category)
@@ -25,12 +25,12 @@ const QString AssetService::SQL_GET_ALL = R"(
 
 const QString AssetService::SQL_GET_BY_ID = R"(
     SELECT a.*, c.name AS category_name,
-           e.full_name AS assigned_to_name,
+           COALESCE(e.full_name, 'Unassigned') AS assigned_to_name,
            asn.employee_id AS assigned_employee_id
     FROM assets a
     LEFT JOIN categories c ON a.category_id = c.id
     LEFT JOIN assignments asn ON asn.asset_id = a.id
-        AND asn.returned_date IS NULL
+        AND (asn.returned_date IS NULL OR asn.returned_date = '')
     LEFT JOIN employees e ON e.id = asn.employee_id
     WHERE a.id = :id
 )";

@@ -2,6 +2,7 @@
   /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/moc_predefs.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
@@ -16,6 +17,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearraylist.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qchar.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcompare_impl.h \
@@ -28,6 +30,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcontiguouscache.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdarwinhelpers.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qexceptionhandling.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qflags.h \
@@ -44,6 +47,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
@@ -64,6 +68,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
@@ -131,10 +136,28 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \

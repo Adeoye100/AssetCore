@@ -1,4 +1,5 @@
 #include "ReportsPage.h"
+#include "../dashboard/KpiCard.h"
 
 #include <QVBoxLayout>
 #include <QHBoxLayout>
@@ -317,21 +318,18 @@ void ReportsPage::populateKpis()
 
     QSqlQuery q;
 
-    int total = 0, assigned = 0;
+    int activeAssets = 0;
     double totalValue = 0.0, maintenanceCost = 0.0;
 
-    if (q.exec("SELECT COUNT(*), COALESCE(SUM(purchase_price),0) FROM assets") && q.next()) {
-        total = q.value(0).toInt();
-        totalValue = q.value(1).toDouble();
+    if (q.exec("SELECT COALESCE(SUM(purchase_price),0) FROM assets") && q.next()) {
+        totalValue = q.value(0).toDouble();
     }
 
-    if (q.exec("SELECT COUNT(*) FROM assets WHERE status='assigned'") && q.next())
-        assigned = q.value(0).toInt();
+    if (q.exec("SELECT COUNT(*) FROM assets WHERE status='active'") && q.next())
+        activeAssets = q.value(0).toInt();
 
     if (q.exec("SELECT COALESCE(SUM(cost),0) FROM maintenance_logs") && q.next())
         maintenanceCost = q.value(0).toDouble();
-
-    const int utilization = total > 0 ? (assigned * 100) / total : 0;
 
     auto formatMoney = [](double v) -> QString {
         if (v >= 1000000) return QString("$%1M").arg(v / 1000000.0, 0, 'f', 1);
@@ -339,14 +337,24 @@ void ReportsPage::populateKpis()
         return QString("$%1").arg(v, 0, 'f', 0);
     };
 
-    createKpiCard(tr("Total Assets"), QString::number(total),
-                  tr("Across all categories"), ColorTextMuted, ColorAccent);
-    createKpiCard(tr("Total Value"), formatMoney(totalValue),
-                  tr("Current book value"), ColorTextMuted, ColorAssigned);
-    createKpiCard(tr("Assigned Assets"), QString::number(assigned),
-                  tr("%1% utilization rate").arg(utilization), ColorTextMuted, ColorAccent);
-    createKpiCard(tr("Maintenance Cost"), formatMoney(maintenanceCost),
-                  tr("Year to date"), ColorTextMuted, ColorMaintenance);
+    // Card 1: TOTAL ASSET VALUE
+    auto* card1 = new KpiCard(tr("TOTAL ASSET VALUE"), 0, tr("Current book value"), ColorAssigned, this);
+    card1->setValueText(formatMoney(totalValue)); // Set text since it's money
+    m_kpiLayout->addWidget(card1);
+
+    // Card 2: ACTIVE ASSETS
+    auto* card2 = new KpiCard(tr("ACTIVE ASSETS"), activeAssets, tr("Ready for use"), ColorAccent, this);
+    m_kpiLayout->addWidget(card2);
+
+    // Card 3: MAINTENANCE COST
+    auto* card3 = new KpiCard(tr("MAINTENANCE COST"), 0, tr("Year to date"), ColorMaintenance, this);
+    card3->setValueText(formatMoney(maintenanceCost));
+    m_kpiLayout->addWidget(card3);
+
+    // Card 4: DEPRECIATION (YTD)
+    auto* card4 = new KpiCard(tr("DEPRECIATION (YTD)"), 0, tr("Estimated"), ColorRetired, this);
+    card4->setValueText(formatMoney(totalValue * 0.05)); // Placeholder: 5% depreciation
+    m_kpiLayout->addWidget(card4);
 }
 
 // ---------------------------------------------------------------------------

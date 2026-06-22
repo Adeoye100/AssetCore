@@ -287,6 +287,8 @@ void SettingsPage::loadSettings()
     m_notifyMaintenance->setChecked(s.notifyMaintenance());
     m_notifyAssignment->setChecked( s.notifyAssignment());
     m_notifyReports->setChecked(    s.notifyReports());
+
+    applyTheme(s.theme().isEmpty() ? "dark" : s.theme());
 }
 
 void SettingsPage::applyTheme(const QString& theme)

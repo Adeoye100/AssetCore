@@ -2,6 +2,7 @@
   /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/moc_predefs.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20memory.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/q20type_traits.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qalgorithms.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qanystringview.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qarraydata.h \
@@ -40,10 +41,12 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhash.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qhashfunctions.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterable.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiterator.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qline.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlogging.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmalloc.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qmap.h \
@@ -64,6 +67,7 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qprocessordetection.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopedpointer.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qscopeguard.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qset.h \
@@ -131,9 +135,35 @@
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtguiglobal.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQueryModel \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquerymodel.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
   /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \

@@ -43,7 +43,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "AssetCore::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-AssetCore-Debug-cb4d3eacdca99ee4f231.json",
+					"jsonFile" : "target-AssetCore-Debug-024a478496d48e556c99.json",
 					"name" : "AssetCore",
 					"projectIndex" : 0
 				},
@@ -73,6 +73,6 @@
 	"version" : 
 	{
 		"major" : 2,
-		"minor" : 8
+		"minor" : 7
 	}
 }

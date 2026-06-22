@@ -4,8 +4,10 @@
 #include <QStandardPaths>
 #include <QDebug>
 #include <QFont>
+#include <QFile>
 #include "core/database.h"
 #include "core/seed_database.h"
+#include "core/AppSettings.h"
 #include "ui/MainWindow.h"
 
 int main(int argc, char* argv[])
@@ -60,6 +62,15 @@ int main(int argc, char* argv[])
     // Seed demo data only if tables are empty -- called once
     seedDemoData();
 #endif
+
+    // Load and apply saved theme
+    QString theme = AppSettings::instance().theme();
+    if (theme.isEmpty()) theme = "dark";
+    QFile f(theme == "dark" ? ":/styles/dark.qss" : ":/styles/light.qss");
+    if (f.open(QFile::ReadOnly)) {
+        app.setStyleSheet(QString::fromUtf8(f.readAll()));
+        f.close();
+    }
 
     MainWindow window;
     window.show();

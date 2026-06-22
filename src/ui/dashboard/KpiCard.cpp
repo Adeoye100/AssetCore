@@ -1,57 +1,129 @@
 #include "KpiCard.h"
 #include <QPainter>
-#include <QFont>
-#include <QColor>
-#include <QRect>
+#include <QRadialGradient>
+#include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QEasingCurve>
 
-KpiCard::KpiCard(const QString& label, int value,
-                 const QIcon& icon, QWidget* parent)
-    : QWidget(parent), m_label(label), m_value(value), m_icon(icon)
+KpiCard::KpiCard(const QString& label, int value, const QString& subtitle,
+                 const QColor& accentColor, QWidget* parent)
+    : QFrame(parent), m_label(label), m_value(value), m_subtitle(subtitle), m_accentColor(accentColor)
 {
     setObjectName("KpiCard");
+    setMouseTracking(true);
+    setAttribute(Qt::WA_Hover, true);
+    setFixedSize(220, 120); // typical card size
+
+    auto* layout = new QVBoxLayout(this);
+    layout->setContentsMargins(16, 16, 16, 16);
+    layout->setSpacing(4);
+
+    // Top row: Label + Status Dot
+    auto* topRow = new QHBoxLayout();
+    auto* titleLabel = new QLabel(m_label.toUpper(), this);
+    titleLabel->setObjectName("KpiLabel");
+    
+    auto* dot = new QWidget(this);
+    dot->setFixedSize(8, 8);
+    dot->setStyleSheet(QString("background-color: %1; border-radius: 4px;").arg(m_accentColor.name()));
+
+    topRow->addWidget(titleLabel);
+    topRow->addStretch();
+    topRow->addWidget(dot);
+    layout->addLayout(topRow);
+
+    // Value
+    m_valueLabel = new QLabel(QString::number(m_value), this);
+    m_valueLabel->setObjectName("KpiValue");
+    // Color varies per card — we'll set it here or via QSS. 
+    // The task says "color varies per card", so I'll set it here using accentColor.
+    m_valueLabel->setStyleSheet(QString("color: %1;").arg(m_accentColor.name()));
+    layout->addWidget(m_valueLabel);
+
+    // Subtitle
+    m_subtitleLabel = new QLabel(m_subtitle, this);
+    m_subtitleLabel->setStyleSheet("font-size: 11px; color: #6B7068;");
+    layout->addWidget(m_subtitleLabel);
+
+    layout->addStretch();
+
+    // Animation
+    m_glowAnim = new QPropertyAnimation(this, "glowOpacity", this);
+    m_glowAnim->setDuration(200);
+    m_glowAnim->setEasingCurve(QEasingCurve::OutCubic);
 }
 
 void KpiCard::setValue(int value)
 {
     m_value = value;
-    update();  // triggers repaint
+    m_valueLabel->setText(QString::number(m_value));
+}
+
+void KpiCard::setValueText(const QString& text)
+{
+    m_valueLabel->setText(text);
+}
+
+void KpiCard::setSubtitle(const QString& text)
+{
+    m_subtitle = text;
+    m_subtitleLabel->setText(m_subtitle);
+}
+
+void KpiCard::enterEvent(QEnterEvent* event)
+{
+    m_hovered = true;
+    setContentsMargins(16, 14, 16, 18); // Lift content 2px
+    m_glowAnim->stop();
+    m_glowAnim->setDuration(200);
+    m_glowAnim->setStartValue(m_glowOpacity);
+    m_glowAnim->setEndValue(1.0f);
+    m_glowAnim->start();
+    QFrame::enterEvent(event);
+}
+
+void KpiCard::leaveEvent(QEvent* event)
+{
+    m_hovered = false;
+    setContentsMargins(16, 16, 16, 16); // Reset lift
+    m_glowAnim->stop();
+    m_glowAnim->setDuration(300);
+    m_glowAnim->setStartValue(m_glowOpacity);
+    m_glowAnim->setEndValue(0.0f);
+    m_glowAnim->start();
+    QFrame::leaveEvent(event);
 }
 
 void KpiCard::paintEvent(QPaintEvent*)
 {
     QPainter p(this);
     p.setRenderHint(QPainter::Antialiasing);
-    const QRect r = rect();
+    
+    QRect cardRect = rect();
+    if (m_hovered) {
+        cardRect.adjust(0, -2, 0, -2);
+    }
 
-    p.setBrush(QColor("#1E2620"));
+    // Base card background
+    p.setBrush(QColor("#2A2E2A"));
     p.setPen(Qt::NoPen);
-    p.drawRoundedRect(r.adjusted(0, 1, 0, 0), 6, 6);
+    p.drawRoundedRect(cardRect, 8, 8);
 
-    p.setPen(QPen(QColor(159, 232, 112, 77), 1));
-    p.drawLine(12, 0, r.width() - 12, 0);
+    // Gradient bloom
+    if (m_glowOpacity > 0.0f) {
+        QRadialGradient grad(cardRect.width() * 0.3, cardRect.y(), cardRect.width() * 0.9);
+        QColor glowColor = m_accentColor;
+        glowColor.setAlphaF(m_glowOpacity * 0.18f);
+        grad.setColorAt(0, glowColor);
+        grad.setColorAt(1, Qt::transparent);
+        p.setBrush(grad);
+        p.drawRoundedRect(cardRect, 8, 8);
+    }
 
-    p.setPen(QPen(QColor(159, 232, 112, 38), 1));
+    // Border
     p.setBrush(Qt::NoBrush);
-    p.drawRoundedRect(r.adjusted(0, 1, -1, -1), 6, 6);
-
-    const QPixmap px = m_icon.pixmap(20, 20);
-    p.setOpacity(0.7);
-    p.drawPixmap(r.width() - 36, 20, px);
-    p.setOpacity(1.0);
-
-    QFont numFont("EB Garamond");
-    numFont.setPointSize(28);
-    p.setFont(numFont);
-    p.setPen(QColor("#F5F5F5"));
-    p.drawText(QRect(20, 18, r.width() - 56, 50),
-               Qt::AlignLeft | Qt::AlignVCenter,
-               QString::number(m_value));
-
-    QFont labelFont("Helvetica Neue", 9);
-    labelFont.setLetterSpacing(QFont::AbsoluteSpacing, 1.2);
-    p.setFont(labelFont);
-    p.setPen(QColor("#A8AEA8"));
-    p.drawText(QRect(20, 65, r.width() - 40, 30),
-               Qt::AlignLeft | Qt::AlignVCenter,
-               m_label.toUpper());
+    p.setPen(QPen(m_hovered
+        ? m_accentColor.lighter(120)
+        : QColor("#3A3E3A"), 1));
+    p.drawRoundedRect(cardRect.adjusted(0,0,-1,-1), 8, 8);
 }

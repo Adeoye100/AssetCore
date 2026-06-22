@@ -1,6 +1,5 @@
 file(REMOVE_RECURSE
   "AssetCore_autogen"
-  "CMakeFiles/AssetCore.dir/link.d"
   "CMakeFiles/AssetCore_autogen.dir/AutogenUsed.txt"
   "CMakeFiles/AssetCore_autogen.dir/ParseCache.txt"
   "AssetCore"
@@ -67,6 +66,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/AssetCore.dir/src/ui/dashboard/KpiCard.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o"
   "CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o.d"
+  "CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o"
+  "CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o"
   "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o"

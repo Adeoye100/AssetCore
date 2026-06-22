@@ -7,6 +7,7 @@
 #include "maintenance/MaintenancePage.h"
 #include "reports/ReportsPage.h"
 #include "settings/SettingsPage.h"
+#include "dialogs/AboutDialog.h"
 #include "components/IconHelper.h"
 #include "../core/AppSettings.h"
 #include <QHBoxLayout>
@@ -143,8 +144,9 @@ void MainWindow::onProfileClicked()
         m_sidebar->setActiveIndex(5);
         onPageChanged(5);
     });
-    connect(aboutAct, &QAction::triggered, this, []() {
-        // placeholder — wire to QMessageBox in a later pass
+    connect(aboutAct, &QAction::triggered, this, [this]() {
+        AboutDialog dlg(this);
+        dlg.exec();
     });
     connect(quitAct, &QAction::triggered, qApp, &QApplication::quit);
 

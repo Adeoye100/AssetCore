@@ -14,6 +14,7 @@
 #include "D23IOS42W3/moc_ActivityFeed.cpp"
 #include "D23IOS42W3/moc_KpiCard.cpp"
 #include "D23IOS42W3/moc_dashboardpage.cpp"
+#include "IYECXEJARV/moc_AboutDialog.cpp"
 #include "YJYXXKCJV6/moc_MaintenanceLogDialog.cpp"
 #include "YJYXXKCJV6/moc_MaintenancePage.cpp"
 #include "6BCXH65E3B/moc_ReportsPage.cpp"

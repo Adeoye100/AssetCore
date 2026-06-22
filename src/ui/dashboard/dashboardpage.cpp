@@ -1,4 +1,5 @@
 #include "dashboardpage.h"
+#include "KpiCard.h"
 #include <QScrollArea>
 #include "../assets/assetformdialog.h"
 
@@ -367,40 +368,10 @@ void DashboardPage::setupUi()
 void DashboardPage::createKpiCard(const QString &label, int value, const QString &status,
                                   const QColor &textColor, const QString &trendText)
 {
-    QFrame *frame = new QFrame(this);
-    frame->setObjectName("KpiCard");
-    frame->setCursor(Qt::PointingHandCursor);
-    frame->setProperty("status", status);
-
-    QVBoxLayout *lay = new QVBoxLayout(frame);
-    lay->setSpacing(4);
-    lay->setAlignment(Qt::AlignTop);
-
-    QHBoxLayout *topRow = new QHBoxLayout;
-    QLabel *lbl = new QLabel(label, frame);
-    lbl->setObjectName("KpiLabel");
-    lbl->setStyleSheet(
-        "font-size: 11px; color: #9A9C9A; text-transform: uppercase; letter-spacing: 1px;");
-    QLabel *swatch = new QLabel(frame);
-    swatch->setFixedSize(8, 8);
-    swatch->setStyleSheet(QString("background-color:%1; border-radius:4px;")
-                              .arg(textColor.name()));
-    topRow->addWidget(lbl);
-    topRow->addStretch();
-    topRow->addWidget(swatch);
-    lay->addLayout(topRow);
-
-    QLabel *num = new QLabel(QString::number(value), frame);
-    num->setObjectName("KpiValue");
-    lay->addWidget(num);
-
-    QLabel *trend = new QLabel(trendText, frame);
-    trend->setStyleSheet("font-size: 11px; color: #9A9C9A;");
-    lay->addWidget(trend);
-
-    lay->addStretch();
-    kpiLayout->addWidget(frame);
-    frame->installEventFilter(this);
+    KpiCard *card = new KpiCard(label, value, trendText, textColor, this);
+    card->setProperty("status", status);
+    card->installEventFilter(this);
+    kpiLayout->addWidget(card);
 }
 
 // ---------------------------------------------------------------------------
@@ -461,13 +432,13 @@ void DashboardPage::populateKpiData()
 
     const int utilization = total > 0 ? (assigned * 100) / total : 0;
 
-    createKpiCard(tr("TOTAL ASSETS"), total, "total", ColorAccent,
+    createKpiCard(tr("TOTAL ASSETS"), total, "total", QColor("#9FE870"),
                   tr("Across %1 categories").arg(categoryCount));
-    createKpiCard(tr("ASSIGNED"), assigned, "assigned", ColorAccent,
+    createKpiCard(tr("ASSIGNED"), assigned, "assigned", QColor("#4A90D9"),
                   tr("%1% utilization rate").arg(utilization));
-    createKpiCard(tr("IN MAINTENANCE"), maintenance, "maintenance", ColorMaintenance,
+    createKpiCard(tr("IN MAINTENANCE"), maintenance, "maintenance", QColor("#E8A030"),
                   tr("Active maintenance items"));
-    createKpiCard(tr("AVAILABLE"), available, "active", ColorAccent,
+    createKpiCard(tr("AVAILABLE"), available, "active", QColor("#52C878"),
                   tr("Ready for assignment"));
 }
 
@@ -549,7 +520,7 @@ void DashboardPage::populateRecentTable()
         "       a.status "
         "FROM assets a "
         "LEFT JOIN assignments asg ON asg.asset_id = a.id "
-        "                          AND asg.returned_date IS NULL "
+        "                          AND (asg.returned_date IS NULL OR asg.returned_date = '') "
         "LEFT JOIN employees e ON e.id = asg.employee_id "
         "ORDER BY a.updated_at DESC LIMIT 5";
 

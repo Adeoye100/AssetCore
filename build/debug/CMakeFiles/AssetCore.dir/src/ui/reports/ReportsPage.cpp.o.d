@@ -462,6 +462,14 @@ CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieseries.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QPieSlice \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/qpieslice.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/reports/../dashboard/KpiCard.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QEnterEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \

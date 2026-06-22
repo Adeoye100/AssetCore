@@ -36,6 +36,7 @@ AssetCore: \
   CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o \
   CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o \
   CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o \
+  CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o \
   CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o \
   CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o \
   /home/ad/Qt/6.5.3/gcc_64/lib/libQt6Sql.so.6.5.3 \
@@ -250,6 +251,8 @@ CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o:
 CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o:
 
 CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o:
+
+CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o:
 
 CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o:
 

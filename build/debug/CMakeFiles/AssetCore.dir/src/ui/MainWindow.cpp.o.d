@@ -505,7 +505,16 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../../models/../services/AssetService.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQueryModel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquerymodel.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/../dashboard/KpiCard.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPropertyAnimation \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpropertyanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvariantanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractanimation.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeasingcurve.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QEnterEvent \
  /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QListWidget \
@@ -513,6 +522,9 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QCheckBox \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcheckbox.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/dialogs/AboutDialog.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/components/IconHelper.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPixmap \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \

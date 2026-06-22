@@ -100,11 +100,14 @@ qt_add_executable(AssetCore
     src/ui/assets/assetformdialog.h src/ui/assets/assetformdialog.cpp
     src/ui/assets/statusbadge.h src/ui/assets/statusbadge.cpp
     "src/ui/assignments/AssignDialog.cpp" "src/ui/assignments/AssignmentPage.cpp" "src/ui/maintenance/MaintenanceLogDialog.cpp" "src/ui/maintenance/MaintenancePage.cpp" "src/ui/reports/ReportsPage.cpp"
-    "src/ui/assignments/AssignDialog.cpp" "src/ui/assignments/AssignmentPage.cpp" "src/ui/maintenance/MaintenanceLogDialog.cpp" "src/ui/maintenance/MaintenancePage.cpp" "src/ui/reports/ReportsPage.cpp"
     "src/ui/settings/SettingsPage.cpp"
+    "src/ui/dialogs/AboutDialog.cpp"
     src/ui/assignments/AssignmentPage.h
     src/ui/assignments/AssignDialog.h
     src/ui/reports/ReportsPage.h
+    src/ui/maintenance/MaintenancePage.h
+    src/ui/maintenance/MaintenanceLogDialog.h
+    src/ui/dialogs/AboutDialog.h
     tests/test_AssetService.cpp
     tests/test_Database.cpp
 )

@@ -396,6 +396,8 @@ CMakeFiles/AssetCore.dir/src/main.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdebug.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QFile \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfile.h \
  /home/ad/Documents/CPP/QT/AMS/src/core/database.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
@@ -408,6 +410,11 @@ CMakeFiles/AssetCore.dir/src/main.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QString \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
  /home/ad/Documents/CPP/QT/AMS/src/core/seed_database.h \
+ /home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \

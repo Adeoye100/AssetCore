@@ -791,3 +791,82 @@ events:
         - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
         - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
 ...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:30 (_qt_internal_find_third_party_dependencies)"
+      - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:234 (find_package)"
+      - "CMakeLists.txt:15 (find_package)"
+    name: "XKB"
+    version_request:
+      version: "0.5.0"
+      version_complete: "0.5.0"
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "dependency_provider::qt_maintenance_tool_dependency"
+        mode: "provider"
+        reason: "not_found"
+      -
+        path: "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/3rdparty/kwin/FindXKB.cmake"
+        mode: "module"
+        reason: "not_found"
+    found: null
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/ad/Qt/6.5.3/gcc_64"
+      ENV{PATH}:
+        - "/home/ad/.local/bin"
+        - "/home/ad/.opencode/bin"
+        - "/home/ad/.local/share/pnpm"
+        - "/home/ad/.nvm/versions/node/v24.14.1/bin"
+        - "/home/ad/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/home/ad/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/ad/.platformio/penv/bin"
+      CMAKE_INSTALL_PREFIX: "/tmp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/ad/.local/share/JetBrains/Toolbox/apps/clion/bin/cmake/linux/x64"
+        - "/tmp"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_MODULE_PATH:
+        - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6"
+        - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/3rdparty/kwin"
+...
