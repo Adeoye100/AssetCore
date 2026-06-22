@@ -13,6 +13,9 @@ public:
     explicit TopBar(QWidget* parent = nullptr);
     void setPageTitle(const QString& title);
 
+public slots:
+    void updateBadgeInitials();
+
 signals:
     void searchTextChanged(const QString& text);
     void searchSuggestionChosen(const QString& term);

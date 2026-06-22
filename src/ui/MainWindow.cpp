@@ -7,6 +7,7 @@
 #include "maintenance/MaintenancePage.h"
 #include "reports/ReportsPage.h"
 #include "settings/SettingsPage.h"
+#include "components/IconHelper.h"
 #include "../core/AppSettings.h"
 #include <QHBoxLayout>
 #include <QVBoxLayout>
@@ -83,9 +84,16 @@ void MainWindow::onPageChanged(int index)
     static const QStringList titles = {
         "Dashboard","Assets","Assignments","Maintenance","Reports","Settings"
     };
+    
+    int prevIndex = m_stack->currentIndex();
     m_stack->setCurrentIndex(index);
     m_topBar->setPageTitle(titles.value(index, "AssetCore™"));
     AppSettings::instance().setLastPageIndex(index);
+
+    // Wire: call m_topBar->updateBadgeInitials() when leaving Settings (index 5)
+    if (prevIndex == 5 && index != 5) {
+        m_topBar->updateBadgeInitials();
+    }
     
     switch (index) {
         case 0: m_dashboardPage->refresh();   break;
@@ -106,15 +114,30 @@ void MainWindow::onSearchChanged(const QString& text)
 
 void MainWindow::onProfileClicked()
 {
-    // Build a compact dropdown menu anchored below the AD badge
+    // Build a styled dropdown menu anchored below the badge
     QMenu menu(this);
     menu.setObjectName("ProfileMenu");
 
-    QAction* settingsAct = menu.addAction("⚙  Settings");
+    // 1. User Info Header (non-clickable)
+    auto& s = AppSettings::instance();
+    QString fullName = s.profileFirstName() + " " + s.profileLastName();
+    if (fullName.trimmed().isEmpty()) fullName = "User Account";
+    
+    QAction* headerAct = menu.addAction(fullName.toUpper());
+    headerAct->setEnabled(false);
     menu.addSeparator();
-    QAction* aboutAct    = menu.addAction("ℹ  About AssetCore™");
+
+    // 2. Menu Items with SVG Icons
+    QAction* settingsAct = menu.addAction("Settings");
+    settingsAct->setIcon(AssetIcon::icon(":/icons/settings.svg", 16));
+
+    QAction* aboutAct = menu.addAction("About AssetCore™");
+    aboutAct->setIcon(AssetIcon::icon(":/icons/alert-triangle.svg", 16)); // or similar
+    
     menu.addSeparator();
-    QAction* quitAct     = menu.addAction("⏻  Quit");
+    
+    QAction* quitAct = menu.addAction("Quit");
+    quitAct->setIcon(AssetIcon::icon(":/icons/x.svg", 16));
 
     connect(settingsAct, &QAction::triggered, this, [this]() {
         m_sidebar->setActiveIndex(5);

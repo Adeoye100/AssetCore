@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "AssetCore_autogen"
+  "CMakeFiles/AssetCore.dir/link.d"
   "CMakeFiles/AssetCore_autogen.dir/AutogenUsed.txt"
   "CMakeFiles/AssetCore_autogen.dir/ParseCache.txt"
   "AssetCore"

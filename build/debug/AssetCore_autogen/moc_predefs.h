@@ -186,6 +186,7 @@
 #define __cpp_hex_float 201603L
 #define __GXX_ABI_VERSION 1018
 #define __FLT_MIN_EXP__ (-125)
+#define __PIE__ 2
 #define __GCC_HAVE_DWARF2_CFI_ASM 1
 #define __x86_64 1
 #define __cpp_lambdas 200907L
@@ -411,6 +412,7 @@
 #define __FLT32_DIG__ 6
 #define __UINT64_TYPE__ long unsigned int
 #define __UINT32_C(c) c ## U
+#define ARCHITECTURE_ID "x86_64"
 #define __cpp_alias_templates 200704L
 #define __FLT_DENORM_MIN__ 1.40129846432481707092372958328991613e-45F
 #define __FLT128_IS_IEC_60559__ 1
@@ -440,7 +442,6 @@
 #define __GNUC_MINOR__ 3
 #define __GLIBCXX_TYPE_INT_N_0 __int128
 #define __UINTMAX_MAX__ 0xffffffffffffffffUL
-#define __PIE__ 2
 #define __FLT32X_DENORM_MIN__ 4.94065645841246544176568792868221372e-324F32x
 #define __cpp_template_template_args 201611L
 #define __DBL_MAX_10_EXP__ 308

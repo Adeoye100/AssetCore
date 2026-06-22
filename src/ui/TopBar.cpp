@@ -18,14 +18,16 @@ TopBar::TopBar(QWidget* parent) : QWidget(parent)
     layout->setSpacing(16);
 
     m_pageTitle = new QLabel("Dashboard", this);
+    m_pageTitle->setObjectName("PageTitle");
     m_pageTitle->setStyleSheet("color:#F5F5F5; font-size:16px;");
 
     m_searchInput = new QLineEdit(this);
+    m_searchInput->setObjectName("SearchInput");
     m_searchInput->setPlaceholderText("Search assets...");
     m_searchInput->setFixedWidth(280);
     m_searchInput->setFixedHeight(34);
 
-    m_userBadge = new QLabel("AD", this);
+    m_userBadge = new QLabel("", this);
     m_userBadge->setFixedSize(32, 32);
     m_userBadge->setAlignment(Qt::AlignCenter);
     m_userBadge->setStyleSheet(
@@ -33,6 +35,8 @@ TopBar::TopBar(QWidget* parent) : QWidget(parent)
         "border-radius:16px; font-weight:bold; font-size:12px;");
     m_userBadge->setCursor(Qt::PointingHandCursor);
     m_userBadge->installEventFilter(this);
+
+    updateBadgeInitials();
 
     layout->addWidget(m_pageTitle);
     layout->addStretch();
@@ -70,6 +74,20 @@ TopBar::TopBar(QWidget* parent) : QWidget(parent)
 void TopBar::setPageTitle(const QString& title)
 {
     m_pageTitle->setText(title);
+}
+
+void TopBar::updateBadgeInitials()
+{
+    auto& s = AppSettings::instance();
+    QString first = s.profileFirstName().trimmed();
+    QString last  = s.profileLastName().trimmed();
+
+    QString initials;
+    if (!first.isEmpty()) initials += first.at(0).toUpper();
+    if (!last.isEmpty())  initials += last.at(0).toUpper();
+
+    if (initials.isEmpty()) initials = "AD";
+    m_userBadge->setText(initials.left(2));
 }
 
 bool TopBar::eventFilter(QObject* obj, QEvent* event)

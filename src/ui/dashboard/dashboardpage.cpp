@@ -199,20 +199,14 @@ void DashboardPage::onAddAsset()
 void DashboardPage::setupUi()
 {
     titleLabel = new QLabel(tr("Dashboard Overview"), this);
-    titleLabel->setObjectName("titleLabel");
-    titleLabel->setStyleSheet(QString(
-                                  "font-family: 'EB Garamond', serif; font-size: 22px; color: %1;")
-                                  .arg(ColorTextPrimary.name()));
+    titleLabel->setObjectName("PageTitle");
 
     QHBoxLayout *titleBar = new QHBoxLayout;
     titleBar->addWidget(titleLabel);
     titleBar->addStretch();
 
     welcomeLabel = new QLabel(tr("WELCOME BACK, OPERATIONS"), this);
-    welcomeLabel->setObjectName("welcomeLabel");
-    welcomeLabel->setStyleSheet(
-        "font-size: 11px; text-transform: uppercase; "
-        "letter-spacing: 1px; color: #9FE870;");
+    welcomeLabel->setObjectName("SectionTitle");
     welcomeSubtitle = new QLabel(tr("Here is the current status of global company assets."), this);
     welcomeSubtitle->setStyleSheet("font-size: 13px; color: #9A9C9A;");
 
@@ -261,8 +255,7 @@ void DashboardPage::setupUi()
     chartRow->setSpacing(12);
 
     QFrame *chartCard = new QFrame(this);
-    chartCard->setStyleSheet(
-        "background-color:#3D3F3D; border:1px solid #4A4C4A; border-radius:8px;");
+    chartCard->setObjectName("ChartCard");
     QVBoxLayout *chartCardLayout = new QVBoxLayout(chartCard);
     chartCardLayout->setContentsMargins(16, 16, 16, 16);
     QLabel *chartTitle = new QLabel(tr("ASSET VALUE DISTRIBUTION"), chartCard);
@@ -274,8 +267,7 @@ void DashboardPage::setupUi()
     chartCardLayout->addWidget(chartWidget);
 
     QFrame *donutCard = new QFrame(this);
-    donutCard->setStyleSheet(
-        "background-color:#3D3F3D; border:1px solid #4A4C4A; border-radius:8px;");
+    donutCard->setObjectName("DonutCard");
     donutCard->setMinimumWidth(280);
     QVBoxLayout *donutCardLayout = new QVBoxLayout(donutCard);
     donutCardLayout->setContentsMargins(16, 16, 16, 16);
@@ -309,8 +301,7 @@ void DashboardPage::setupUi()
 
     // ---------- Recent Assets Card ----------
     QFrame *recentCard = new QFrame(this);
-    recentCard->setStyleSheet(
-        "background-color:#3D3F3D; border:1px solid #4A4C4A; border-radius:8px;");
+    recentCard->setObjectName("RecentCard");
     QVBoxLayout *recentCardLayout = new QVBoxLayout(recentCard);
     recentCardLayout->setContentsMargins(16, 16, 16, 16);
 
@@ -377,11 +368,7 @@ void DashboardPage::createKpiCard(const QString &label, int value, const QString
                                   const QColor &textColor, const QString &trendText)
 {
     QFrame *frame = new QFrame(this);
-    frame->setObjectName("kpiFrame");
-    frame->setStyleSheet(
-        "QFrame#kpiFrame { background-color:#3D3F3D; border:1px solid #4A4C4A; "
-        "border-radius:8px; padding:20px; } "
-        "QFrame#kpiFrame:hover { background-color:#454745; border-color:#5A8A40; }");
+    frame->setObjectName("KpiCard");
     frame->setCursor(Qt::PointingHandCursor);
     frame->setProperty("status", status);
 
@@ -391,6 +378,7 @@ void DashboardPage::createKpiCard(const QString &label, int value, const QString
 
     QHBoxLayout *topRow = new QHBoxLayout;
     QLabel *lbl = new QLabel(label, frame);
+    lbl->setObjectName("KpiLabel");
     lbl->setStyleSheet(
         "font-size: 11px; color: #9A9C9A; text-transform: uppercase; letter-spacing: 1px;");
     QLabel *swatch = new QLabel(frame);
@@ -403,9 +391,7 @@ void DashboardPage::createKpiCard(const QString &label, int value, const QString
     lay->addLayout(topRow);
 
     QLabel *num = new QLabel(QString::number(value), frame);
-    num->setStyleSheet(QString(
-                           "font-family:'EB Garamond', serif; font-size:28px; font-weight:bold; color:%1;")
-                           .arg(textColor.name()));
+    num->setObjectName("KpiValue");
     lay->addWidget(num);
 
     QLabel *trend = new QLabel(trendText, frame);

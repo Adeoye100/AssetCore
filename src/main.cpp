@@ -15,13 +15,15 @@ int main(int argc, char* argv[])
     app.setApplicationVersion("1.0.0");
     app.setOrganizationName("YourCompany");
 
-    // Fonts -- fail silently if not bundled yet
-    QFontDatabase::addApplicationFont(":/fonts/ITCGaramondStd-BkCondIta.ttf");
-    QFontDatabase::addApplicationFont(":/fonts/ITCGaramondStd-LtNarrow.ttf");
+    // Fonts
+    QFontDatabase::addApplicationFont(":/fonts/EBGaramond-Regular.ttf");
 
-    // Set application-wide font
-    QFont appFont("ITCGaramondStd");
-    appFont.setPointSize(14);
+    // Set application-wide UI font (Helvetica Neue fallback)
+    QFont appFont("Helvetica Neue");
+    if (!QFontInfo(appFont).exactMatch()) {
+        appFont.setFamily("sans-serif");
+    }
+    appFont.setPointSize(13);
     app.setFont(appFont);
 
     // DB path strategy:

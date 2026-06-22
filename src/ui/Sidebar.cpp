@@ -59,15 +59,14 @@ void Sidebar::setupUi()
     m_layout->setContentsMargins(12, 0, 12, 24);
     m_layout->setSpacing(4);
     m_logo = new QLabel("AssetCore™", this);
-    QFont f; f.setPointSize(18);
-    m_logo->setFont(f);
-    m_logo->setStyleSheet("color:#9FE870;padding:24px 8px 20px 8px;");
+    m_logo->setObjectName("SidebarTitle");
     m_layout->addWidget(m_logo);
     addNavItem(":/icons/layout-dashboard.svg", "Dashboard",   0);
     addNavItem(":/icons/package.svg", "Assets",      1);
     addNavItem(":/icons/user-check.svg", "Assignments", 2);
     addNavItem(":/icons/wrench.svg", "Maintenance", 3);
     addNavItem(":/icons/bar-chart.svg", "Reports",     4);
+    addNavItem(":/icons/settings.svg", "Settings",    5);
     m_layout->addStretch();
     if (!m_items.isEmpty()) m_items.first()->setActive(true);
 }

@@ -45,6 +45,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.cpp" "CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp" "CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp" "CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o.d"
+  "" "AssetCore" "gcc" "CMakeFiles/AssetCore.dir/link.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

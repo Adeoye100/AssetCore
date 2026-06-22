@@ -406,6 +406,11 @@ CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/settings/../components/IconHelper.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPixmap \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \

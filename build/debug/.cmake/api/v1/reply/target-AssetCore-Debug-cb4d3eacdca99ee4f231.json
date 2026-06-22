@@ -31,13 +31,13 @@
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsVersionlessTargets.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsConfig.cmake",
 			"build/debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
-			"/home/ad/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
+			"/home/ad/.local/share/JetBrains/Toolbox/apps/clion/bin/cmake/linux/x64/share/cmake-4.1/Modules/CMakeFindDependencyMacro.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsDependencies.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Charts/Qt6ChartsConfig.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLVersionlessTargets.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6OpenGL/Qt6OpenGLConfig.cmake",
-			"/home/ad/Qt/Tools/CMake/share/cmake-3.30/Modules/FindOpenGL.cmake",
+			"/home/ad/.local/share/JetBrains/Toolbox/apps/clion/bin/cmake/linux/x64/share/cmake-4.1/Modules/FindOpenGL.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6/FindWrapOpenGL.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake",
 			"/home/ad/Qt/6.5.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake"
@@ -118,7 +118,7 @@
 			{
 				"command" : 7,
 				"file" : 5,
-				"line" : 76,
+				"line" : 78,
 				"parent" : 12
 			},
 			{
@@ -156,7 +156,7 @@
 			{
 				"command" : 7,
 				"file" : 5,
-				"line" : 76,
+				"line" : 78,
 				"parent" : 19
 			},
 			{
@@ -226,7 +226,7 @@
 			{
 				"command" : 7,
 				"file" : 5,
-				"line" : 76,
+				"line" : 78,
 				"parent" : 32
 			},
 			{
@@ -452,10 +452,6 @@
 		[
 			{
 				"fragment" : "-g",
-				"role" : "flags"
-			},
-			{
-				"fragment" : "",
 				"role" : "flags"
 			},
 			{

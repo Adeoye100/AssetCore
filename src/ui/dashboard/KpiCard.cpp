@@ -8,6 +8,7 @@ KpiCard::KpiCard(const QString& label, int value,
                  const QIcon& icon, QWidget* parent)
     : QWidget(parent), m_label(label), m_value(value), m_icon(icon)
 {
+    setObjectName("KpiCard");
 }
 
 void KpiCard::setValue(int value)

@@ -139,9 +139,7 @@ void ReportsPage::setupUi()
 
     // ---------- Title ----------
     auto* titleLabel = new QLabel(tr("Analytics & Reports"), this);
-    titleLabel->setStyleSheet(QString(
-                                  "font-family:'EB Garamond',serif; font-size:22px; font-weight:bold; color:%1;")
-                                  .arg(ColorTextPrimary.name()));
+    titleLabel->setObjectName("PageTitle");
     mainLayout->addWidget(titleLabel);
 
     // ---------- Filter / action row ----------
@@ -209,8 +207,7 @@ void ReportsPage::setupUi()
     chartRow->setSpacing(12);
 
     auto* barCard = new QFrame(this);
-    barCard->setStyleSheet(
-        "background:#2A2C2A; border:1px solid #3A3C3A; border-radius:8px;");
+    barCard->setObjectName("ChartCard");
     auto* barCardLayout = new QVBoxLayout(barCard);
     barCardLayout->setContentsMargins(18, 16, 18, 16);
     auto* barTitle = new QLabel(tr("ASSET DISTRIBUTION BY CATEGORY"), barCard);
@@ -222,8 +219,7 @@ void ReportsPage::setupUi()
     barCardLayout->addWidget(m_categoryChart);
 
     auto* donutCard = new QFrame(this);
-    donutCard->setStyleSheet(
-        "background:#2A2C2A; border:1px solid #3A3C3A; border-radius:8px;");
+    donutCard->setObjectName("DonutCard");
     donutCard->setMinimumWidth(300);
     auto* donutCardLayout = new QVBoxLayout(donutCard);
     donutCardLayout->setContentsMargins(18, 16, 18, 16);
@@ -258,8 +254,7 @@ void ReportsPage::setupUi()
 
     // ---------- Trend chart placeholder (stubbed for this session) ----------
     auto* trendCard = new QFrame(this);
-    trendCard->setStyleSheet(
-        "background:#2A2C2A; border:1px solid #3A3C3A; border-radius:8px;");
+    trendCard->setObjectName("TrendCard");
     trendCard->setMinimumHeight(100);
     auto* trendLayout = new QVBoxLayout(trendCard);
     trendLayout->setContentsMargins(18, 16, 18, 16);
@@ -273,8 +268,6 @@ void ReportsPage::setupUi()
     comingSoon->setAlignment(Qt::AlignCenter);
     trendLayout->addWidget(comingSoon, 1);
     mainLayout->addWidget(trendCard);
-
-    setStyleSheet("ReportsPage { background-color:#1E201E; }");
 }
 
 // ---------------------------------------------------------------------------
@@ -283,17 +276,14 @@ QFrame* ReportsPage::createKpiCard(const QString& label, const QString& value,
                                    const QColor& accentColor)
 {
     auto* frame = new QFrame(this);
-    frame->setStyleSheet(QString(
-        "QFrame { background:#3D3F3D; border:1px solid #4A4C4A; border-radius:8px; }"));
-
+    frame->setObjectName("KpiCard");
     auto* lay = new QVBoxLayout(frame);
     lay->setContentsMargins(18, 16, 18, 16);
     lay->setSpacing(6);
 
     auto* topRow = new QHBoxLayout();
     auto* lbl = new QLabel(label.toUpper(), frame);
-    lbl->setStyleSheet(
-        "font-size:11px; color:#9A9C9A; letter-spacing:0.5px; background:transparent;");
+    lbl->setObjectName("KpiLabel");
     auto* swatch = new QLabel(frame);
     swatch->setFixedSize(8, 8);
     swatch->setStyleSheet(QString("background-color:%1; border-radius:4px;")
@@ -304,9 +294,7 @@ QFrame* ReportsPage::createKpiCard(const QString& label, const QString& value,
     lay->addLayout(topRow);
 
     auto* val = new QLabel(value, frame);
-    val->setStyleSheet(QString(
-                           "font-family:'EB Garamond',serif; font-size:26px; font-weight:600;"
-                           "color:%1; background:transparent;").arg(accentColor.name()));
+    val->setObjectName("KpiValue");
     lay->addWidget(val);
 
     auto* trend = new QLabel(trendText, frame);
