@@ -74,7 +74,7 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 112,
+				"line" : 113,
 				"parent" : 0
 			},
 			{
@@ -270,7 +270,7 @@
 			{
 				"command" : 12,
 				"file" : 1,
-				"line" : 122,
+				"line" : 123,
 				"parent" : 0
 			}
 		]
@@ -429,8 +429,9 @@
 				58,
 				59,
 				60,
-				64,
-				65
+				61,
+				65,
+				66
 			]
 		}
 	],
@@ -560,8 +561,9 @@
 				58,
 				59,
 				60,
-				64,
-				65
+				61,
+				65,
+				66
 			]
 		},
 		{
@@ -595,10 +597,10 @@
 				50,
 				52,
 				54,
-				61,
 				62,
 				63,
-				66
+				64,
+				67
 			]
 		},
 		{
@@ -612,14 +614,14 @@
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				67
+				68
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				68
+				69
 			]
 		}
 	],
@@ -962,6 +964,12 @@
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
 			"path" : "src/ui/reports/ReportsPage.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "src/ui/settings/SettingsPage.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{

@@ -223,13 +223,13 @@ void DashboardPage::setupUi()
     welcomeLayout->addWidget(welcomeLabel);
     welcomeLayout->addWidget(welcomeSubtitle);
 
-    generateReportBtn = new QPushButton(tr("GENERATE REPORT"), this);
-    generateReportBtn->setObjectName("generateReportBtn");
-    generateReportBtn->setCursor(Qt::PointingHandCursor);
-    generateReportBtn->setStyleSheet(
-        "border: 1px solid #5A8A40; background: transparent; color: #5A8A40; "
-        "padding: 6px 12px; border-radius: 4px;");
-    connect(generateReportBtn, &QPushButton::clicked, this, &DashboardPage::onGenerateReport);
+    // generateReportBtn = new QPushButton(tr("GENERATE REPORT"), this);
+    // generateReportBtn->setObjectName("generateReportBtn");
+    // generateReportBtn->setCursor(Qt::PointingHandCursor);
+    // generateReportBtn->setStyleSheet(
+    //     "border: 1px solid #5A8A40; background: transparent; color: #5A8A40; "
+    //     "padding: 6px 12px; border-radius: 4px;");
+    // connect(generateReportBtn, &QPushButton::clicked, this, &DashboardPage::onGenerateReport);
 
     addAssetBtn = new QPushButton(tr("+ ADD NEW ASSET"), this);
     addAssetBtn->setObjectName("addAssetBtn");
@@ -241,7 +241,9 @@ void DashboardPage::setupUi()
 
     QHBoxLayout *buttonsLayout = new QHBoxLayout;
     buttonsLayout->setSpacing(8);
-    buttonsLayout->addWidget(generateReportBtn);
+    // generateReportBtn is currently disabled — only add if non-null
+    if (generateReportBtn)
+        buttonsLayout->addWidget(generateReportBtn);
     buttonsLayout->addWidget(addAssetBtn);
 
     QHBoxLayout *welcomeRow = new QHBoxLayout;

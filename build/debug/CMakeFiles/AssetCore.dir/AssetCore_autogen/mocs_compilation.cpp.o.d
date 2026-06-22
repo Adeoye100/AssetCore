@@ -398,6 +398,23 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YPKJ5OE7LN/../../../../src/ui/Sidebar.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QWidget \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QListWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
@@ -410,27 +427,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextcursor.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextformat.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
@@ -445,17 +441,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
@@ -463,7 +448,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qspinbox.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTextEdit \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtextedit.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
@@ -473,8 +457,6 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/B5Z46MD4B7/../../../../src/ui/assets/assetlistpage.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableView \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignDialog.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignDialog.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/moc_AssignmentPage.cpp \
@@ -506,6 +488,26 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/moc_dashboardpage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/D23IOS42W3/../../../../src/ui/dashboard/dashboardpage.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
@@ -515,6 +517,7 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidgetItem \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QChartView \
@@ -561,4 +564,8 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/moc_MaintenancePage.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/YJYXXKCJV6/../../../../src/ui/maintenance/MaintenancePage.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/6BCXH65E3B/moc_ReportsPage.cpp \
- /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/6BCXH65E3B/../../../../src/ui/reports/ReportsPage.h
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/6BCXH65E3B/../../../../src/ui/reports/ReportsPage.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/V365BLQOYJ/moc_SettingsPage.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/V365BLQOYJ/../../../../src/ui/settings/SettingsPage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QCheckBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcheckbox.h

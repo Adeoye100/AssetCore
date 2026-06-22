@@ -380,45 +380,9 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpen.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextoption.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/Sidebar.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
- /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidget \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtablewidget.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QListWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
@@ -434,6 +398,22 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtablewidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtableview.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QTableWidgetItem \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
@@ -446,6 +426,28 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPainter \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpainter.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPaintEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QVector \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qvector.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QPair \
@@ -503,12 +505,30 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QDateTime \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qdatetime.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcalendar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/../../models/../services/AssetService.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QCheckBox \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcheckbox.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/../core/AppSettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMenu \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmenu.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QAction \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qaction.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QApplication \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qapplication.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeventloop.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication_platform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputmethod.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication_platform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QCursor \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h

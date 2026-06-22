@@ -614,6 +614,12 @@
 			"MU",
 			"6BCXH65E3B/moc_ReportsPage.cpp",
 			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.h",
+			"MU",
+			"V365BLQOYJ/moc_SettingsPage.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -823,6 +829,11 @@
 		],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.cpp",
 			"MU",
 			null
 		],

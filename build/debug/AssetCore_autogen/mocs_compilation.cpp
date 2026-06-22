@@ -17,3 +17,4 @@
 #include "YJYXXKCJV6/moc_MaintenanceLogDialog.cpp"
 #include "YJYXXKCJV6/moc_MaintenancePage.cpp"
 #include "6BCXH65E3B/moc_ReportsPage.cpp"
+#include "V365BLQOYJ/moc_SettingsPage.cpp"

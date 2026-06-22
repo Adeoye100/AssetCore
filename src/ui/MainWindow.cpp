@@ -6,10 +6,15 @@
 #include "assignments/AssignmentPage.h"
 #include "maintenance/MaintenancePage.h"
 #include "reports/ReportsPage.h"
+#include "settings/SettingsPage.h"
 #include "../core/AppSettings.h"
 #include <QHBoxLayout>
 #include <QVBoxLayout>
 #include <QStackedWidget>
+#include <QMenu>
+#include <QAction>
+#include <QApplication>
+#include <QCursor>
 
 MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent)
 {
@@ -37,12 +42,14 @@ MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent)
     m_assignmentPage  = new AssignmentPage(this);
     m_maintenancePage = new MaintenancePage(this);
     m_reportsPage     = new ReportsPage(this);
+    m_settingsPage    = new SettingsPage(this);
 
-    m_stack->addWidget(m_dashboardPage);
-    m_stack->addWidget(m_assetListPage);
-    m_stack->addWidget(m_assignmentPage);
-    m_stack->addWidget(m_maintenancePage);
-    m_stack->addWidget(m_reportsPage);
+    m_stack->addWidget(m_dashboardPage);   // index 0
+    m_stack->addWidget(m_assetListPage);   // index 1
+    m_stack->addWidget(m_assignmentPage);  // index 2
+    m_stack->addWidget(m_maintenancePage); // index 3
+    m_stack->addWidget(m_reportsPage);     // index 4
+    m_stack->addWidget(m_settingsPage);    // index 5
 
     rightCol->addWidget(m_topBar);
     rightCol->addWidget(m_stack, 1);
@@ -68,12 +75,13 @@ void MainWindow::setupConnections()
         m_assetListPage->filterByText(term);
     });
     connect(m_dashboardPage, &DashboardPage::kpiClicked, this, &MainWindow::onKpiClicked);
+    connect(m_topBar, &TopBar::profileClicked, this, &MainWindow::onProfileClicked);
 }
 
 void MainWindow::onPageChanged(int index)
 {
     static const QStringList titles = {
-        "Dashboard","Assets","Assignments","Maintenance","Reports"
+        "Dashboard","Assets","Assignments","Maintenance","Reports","Settings"
     };
     m_stack->setCurrentIndex(index);
     m_topBar->setPageTitle(titles.value(index, "AssetCore™"));
@@ -85,6 +93,7 @@ void MainWindow::onPageChanged(int index)
         case 2: m_assignmentPage->refresh();  break;
         case 3: m_maintenancePage->refresh(); break;
         case 4: m_reportsPage->refresh();     break;
+        case 5: /* SettingsPage is self-contained, no refresh needed */ break;
         default: break;
     }
 }
@@ -93,6 +102,33 @@ void MainWindow::onSearchChanged(const QString& text)
 {
     if (m_stack->currentIndex() == 1)
         m_assetListPage->filterByText(text);
+}
+
+void MainWindow::onProfileClicked()
+{
+    // Build a compact dropdown menu anchored below the AD badge
+    QMenu menu(this);
+    menu.setObjectName("ProfileMenu");
+
+    QAction* settingsAct = menu.addAction("⚙  Settings");
+    menu.addSeparator();
+    QAction* aboutAct    = menu.addAction("ℹ  About AssetCore™");
+    menu.addSeparator();
+    QAction* quitAct     = menu.addAction("⏻  Quit");
+
+    connect(settingsAct, &QAction::triggered, this, [this]() {
+        m_sidebar->setActiveIndex(5);
+        onPageChanged(5);
+    });
+    connect(aboutAct, &QAction::triggered, this, []() {
+        // placeholder — wire to QMessageBox in a later pass
+    });
+    connect(quitAct, &QAction::triggered, qApp, &QApplication::quit);
+
+    // Position menu at bottom-right of the topbar (below the badge)
+    const QPoint pos = m_topBar->mapToGlobal(
+        QPoint(m_topBar->width() - 160, m_topBar->height()));
+    menu.exec(pos);
 }
 
 void MainWindow::onKpiClicked(const QString& filterId)

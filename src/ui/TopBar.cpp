@@ -4,6 +4,9 @@
 #include "../core/AppSettings.h"
 #include <QHBoxLayout>
 #include <QTimer>
+#include <QEvent>
+#include <QMouseEvent>
+#include <QCursor>
 
 TopBar::TopBar(QWidget* parent) : QWidget(parent)
 {
@@ -28,6 +31,8 @@ TopBar::TopBar(QWidget* parent) : QWidget(parent)
     m_userBadge->setStyleSheet(
         "background-color:#9FE870; color:#0D1A08;"
         "border-radius:16px; font-weight:bold; font-size:12px;");
+    m_userBadge->setCursor(Qt::PointingHandCursor);
+    m_userBadge->installEventFilter(this);
 
     layout->addWidget(m_pageTitle);
     layout->addStretch();
@@ -65,6 +70,17 @@ TopBar::TopBar(QWidget* parent) : QWidget(parent)
 void TopBar::setPageTitle(const QString& title)
 {
     m_pageTitle->setText(title);
+}
+
+bool TopBar::eventFilter(QObject* obj, QEvent* event)
+{
+    if (obj == m_userBadge && event->type() == QEvent::MouseButtonPress) {
+        auto* me = static_cast<QMouseEvent*>(event);
+        if (me->button() == Qt::LeftButton)
+            emit profileClicked();
+        return true;
+    }
+    return QWidget::eventFilter(obj, event);
 }
 
 void TopBar::onTextEdited(const QString&)

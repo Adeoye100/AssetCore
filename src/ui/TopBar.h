@@ -16,6 +16,10 @@ public:
 signals:
     void searchTextChanged(const QString& text);
     void searchSuggestionChosen(const QString& term);
+    void profileClicked();                        // emitted when AD badge is clicked
+
+protected:
+    bool eventFilter(QObject* obj, QEvent* event) override;
 
 private slots:
     void onTextEdited(const QString& text);

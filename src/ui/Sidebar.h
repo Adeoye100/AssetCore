@@ -9,7 +9,7 @@ class NavItem : public QWidget
 {
     Q_OBJECT
 public:
-    explicit NavItem(const QString& icon,
+    explicit NavItem(const QString& iconPath,
                      const QString& label,
                      int index,
                      QWidget* parent = nullptr);

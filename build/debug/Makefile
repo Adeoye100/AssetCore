@@ -947,6 +947,30 @@ src/ui/reports/ReportsPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.s
 .PHONY : src/ui/reports/ReportsPage.cpp.s
 
+src/ui/settings/SettingsPage.o: src/ui/settings/SettingsPage.cpp.o
+.PHONY : src/ui/settings/SettingsPage.o
+
+# target to build an object file
+src/ui/settings/SettingsPage.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o
+.PHONY : src/ui/settings/SettingsPage.cpp.o
+
+src/ui/settings/SettingsPage.i: src/ui/settings/SettingsPage.cpp.i
+.PHONY : src/ui/settings/SettingsPage.i
+
+# target to preprocess a source file
+src/ui/settings/SettingsPage.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.i
+.PHONY : src/ui/settings/SettingsPage.cpp.i
+
+src/ui/settings/SettingsPage.s: src/ui/settings/SettingsPage.cpp.s
+.PHONY : src/ui/settings/SettingsPage.s
+
+# target to generate assembly for a file
+src/ui/settings/SettingsPage.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.s
+.PHONY : src/ui/settings/SettingsPage.cpp.s
+
 tests/test_AssetService.o: tests/test_AssetService.cpp.o
 .PHONY : tests/test_AssetService.o
 
@@ -1105,6 +1129,9 @@ help:
 	@echo "... src/ui/reports/ReportsPage.o"
 	@echo "... src/ui/reports/ReportsPage.i"
 	@echo "... src/ui/reports/ReportsPage.s"
+	@echo "... src/ui/settings/SettingsPage.o"
+	@echo "... src/ui/settings/SettingsPage.i"
+	@echo "... src/ui/settings/SettingsPage.s"
 	@echo "... tests/test_AssetService.o"
 	@echo "... tests/test_AssetService.i"
 	@echo "... tests/test_AssetService.s"

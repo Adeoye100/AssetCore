@@ -90,3 +90,35 @@ void AppSettings::addRecentSearch(const QString& term)
     m_settings.setValue("search/recent", list);
     m_settings.sync();
 }
+
+// ── Profile ──────────────────────────────────────────────────
+QString AppSettings::profileFirstName() const
+{ return m_settings.value("profile/firstName", "").toString(); }
+void AppSettings::setProfileFirstName(const QString& v)
+{ m_settings.setValue("profile/firstName", v); m_settings.sync(); }
+
+QString AppSettings::profileLastName() const
+{ return m_settings.value("profile/lastName", "").toString(); }
+void AppSettings::setProfileLastName(const QString& v)
+{ m_settings.setValue("profile/lastName", v); m_settings.sync(); }
+
+QString AppSettings::profileEmail() const
+{ return m_settings.value("profile/email", "").toString(); }
+void AppSettings::setProfileEmail(const QString& v)
+{ m_settings.setValue("profile/email", v); m_settings.sync(); }
+
+// ── Notifications ─────────────────────────────────────────────
+bool AppSettings::notifyMaintenance() const
+{ return m_settings.value("notify/maintenance", true).toBool(); }
+void AppSettings::setNotifyMaintenance(bool v)
+{ m_settings.setValue("notify/maintenance", v); m_settings.sync(); }
+
+bool AppSettings::notifyAssignment() const
+{ return m_settings.value("notify/assignment", true).toBool(); }
+void AppSettings::setNotifyAssignment(bool v)
+{ m_settings.setValue("notify/assignment", v); m_settings.sync(); }
+
+bool AppSettings::notifyReports() const
+{ return m_settings.value("notify/reports", false).toBool(); }
+void AppSettings::setNotifyReports(bool v)
+{ m_settings.setValue("notify/reports", v); m_settings.sync(); }

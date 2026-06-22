@@ -406,4 +406,29 @@ CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QCursor \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h

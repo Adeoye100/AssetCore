@@ -101,6 +101,7 @@ qt_add_executable(AssetCore
     src/ui/assets/statusbadge.h src/ui/assets/statusbadge.cpp
     "src/ui/assignments/AssignDialog.cpp" "src/ui/assignments/AssignmentPage.cpp" "src/ui/maintenance/MaintenanceLogDialog.cpp" "src/ui/maintenance/MaintenancePage.cpp" "src/ui/reports/ReportsPage.cpp"
     "src/ui/assignments/AssignDialog.cpp" "src/ui/assignments/AssignmentPage.cpp" "src/ui/maintenance/MaintenanceLogDialog.cpp" "src/ui/maintenance/MaintenancePage.cpp" "src/ui/reports/ReportsPage.cpp"
+    "src/ui/settings/SettingsPage.cpp"
     src/ui/assignments/AssignmentPage.h
     src/ui/assignments/AssignDialog.h
     src/ui/reports/ReportsPage.h

@@ -42,6 +42,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.cpp" "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp" "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp" "CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o.d"
+  "/home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.cpp" "CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp" "CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o.d"
   "/home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp" "CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o" "gcc" "CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o.d"
   )

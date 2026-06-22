@@ -359,12 +359,29 @@ CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qsizepolicy.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qbitmap.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QListWidget \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qitemselectionmodel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyleoption.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlocale.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvalidator.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qregularexpression.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstyle.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabbar.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
@@ -375,27 +392,6 @@ CMakeFiles/AssetCore.dir/src/ui/Sidebar.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QMouseEvent \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qevent.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreevent.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qpointer.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qeventpoint.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvector2d.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qvectornd.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpointingdevice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputdevice.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qscreen.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QObject \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qobject.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QRect \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qrect.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSize \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsize.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSizeF \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QTransform \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QFont \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qfont.h

@@ -70,6 +70,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.h \
 	/home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp \
 	/home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtCharts/QAbstractAxis \
@@ -286,6 +288,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QCheckBox \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QComboBox \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDateEdit \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
@@ -296,6 +299,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLineEdit \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QListWidget \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMainWindow \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QScrollArea \
@@ -313,6 +317,7 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractslider.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcheckbox.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qcombobox.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
@@ -327,6 +332,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlineedit.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistview.h \
+	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlistwidget.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmainwindow.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
 	/home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qrubberband.h \

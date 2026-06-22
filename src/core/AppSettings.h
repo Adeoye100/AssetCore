@@ -39,6 +39,22 @@ public:
     QStringList recentSearches() const;
     void        addRecentSearch(const QString& term);
 
+    // Profile
+    QString profileFirstName() const;
+    void    setProfileFirstName(const QString& v);
+    QString profileLastName() const;
+    void    setProfileLastName(const QString& v);
+    QString profileEmail() const;
+    void    setProfileEmail(const QString& v);
+
+    // Notifications
+    bool notifyMaintenance() const;
+    void setNotifyMaintenance(bool v);
+    bool notifyAssignment() const;
+    void setNotifyAssignment(bool v);
+    bool notifyReports() const;
+    void setNotifyReports(bool v);
+
 private:
     AppSettings();
     QSettings m_settings;

@@ -72,6 +72,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o.d"
   "CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o"
   "CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o.d"
+  "CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o"
+  "CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o.d"
   "CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o"
   "CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o.d"
   "CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o"
