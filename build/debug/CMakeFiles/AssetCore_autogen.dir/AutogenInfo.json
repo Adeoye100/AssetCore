@@ -464,6 +464,12 @@
 			null
 		],
 		[
+			"/home/ad/Documents/CPP/QT/AMS/src/core/Session.h",
+			"MU",
+			"PRMOGMWJPH/moc_Session.cpp",
+			null
+		],
+		[
 			"/home/ad/Documents/CPP/QT/AMS/src/core/Types.h",
 			"MU",
 			"PRMOGMWJPH/moc_Types.cpp",
@@ -509,6 +515,12 @@
 			"/home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.h",
 			"MU",
 			"GQ6NBGVJMG/moc_AssignmentService.cpp",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/services/AuthService.h",
+			"MU",
+			"GQ6NBGVJMG/moc_AuthService.cpp",
 			null
 		],
 		[
@@ -587,6 +599,12 @@
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h",
 			"MU",
 			"EVB4XBIWDH/moc_AssignmentPage.cpp",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.h",
+			"MU",
+			"SUTNPL2SKA/moc_LoginWindow.cpp",
 			null
 		],
 		[
@@ -670,7 +688,6 @@
 		"QT_CHARTS_LIB",
 		"QT_CORE_LIB",
 		"QT_GUI_LIB",
-		"QT_NO_DEBUG",
 		"QT_OPENGLWIDGETS_LIB",
 		"QT_OPENGL_LIB",
 		"QT_PRINTSUPPORT_LIB",
@@ -738,6 +755,7 @@
 	"SOURCES" : 
 	[
 		[ "/home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp", "MU", null ],
+		[ "/home/ad/Documents/CPP/QT/AMS/src/core/Session.cpp", "MU", null ],
 		[ "/home/ad/Documents/CPP/QT/AMS/src/core/database.cpp", "MU", null ],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/core/seed_database.cpp",
@@ -767,6 +785,11 @@
 		],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/services/AuthService.cpp",
 			"MU",
 			null
 		],
@@ -820,6 +843,11 @@
 		],
 		[
 			"/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.cpp",
 			"MU",
 			null
 		],

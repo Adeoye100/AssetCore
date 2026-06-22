@@ -430,4 +430,9 @@ CMakeFiles/AssetCore.dir/src/main.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qtabwidget.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QStackedWidget \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qstackedwidget.h \
- /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qframe.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \
+ /home/ad/Documents/CPP/QT/AMS/src/services/AuthService.h \
+ /home/ad/Documents/CPP/QT/AMS/src/services/../core/Session.h

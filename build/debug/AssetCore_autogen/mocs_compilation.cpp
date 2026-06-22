@@ -8,6 +8,7 @@
 #include "B5Z46MD4B7/moc_assetlistpage.cpp"
 #include "EVB4XBIWDH/moc_AssignDialog.cpp"
 #include "EVB4XBIWDH/moc_AssignmentPage.cpp"
+#include "SUTNPL2SKA/moc_LoginWindow.cpp"
 #include "DFYB2GAN4A/moc_SearchDropdown.cpp"
 #include "DFYB2GAN4A/moc_filtercombo.cpp"
 #include "DFYB2GAN4A/moc_toastwidget.cpp"

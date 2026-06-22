@@ -88,6 +88,17 @@ bool Database::initSchema()
             return false;
         }
     }
+    
+    // Migration: add auth columns to employees if not present
+    const QStringList migrations = {
+        "ALTER TABLE employees ADD COLUMN password_hash TEXT",
+        "ALTER TABLE employees ADD COLUMN role TEXT DEFAULT 'viewer'"
+    };
+    for (const QString& m : migrations) {
+        QSqlQuery mq(m_db);
+        mq.exec(m); // safe to ignore: fails silently when column already exists
+    }
+
     qDebug() << "Schema initialised.";
     return true;
 }

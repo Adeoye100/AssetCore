@@ -73,7 +73,7 @@ AssetCore_autogen/timestamp: /home/ad/Qt/6.5.3/gcc_64/./libexec/moc
 AssetCore_autogen/timestamp: /home/ad/Qt/6.5.3/gcc_64/./libexec/uic
 AssetCore_autogen/timestamp: CMakeFiles/AssetCore.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target AssetCore"
-	/home/ad/Qt/Tools/CMake/bin/cmake -E cmake_autogen /home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen.dir/AutogenInfo.json ""
+	/home/ad/Qt/Tools/CMake/bin/cmake -E cmake_autogen /home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen.dir/AutogenInfo.json Debug
 	/home/ad/Qt/Tools/CMake/bin/cmake -E touch /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/timestamp
 
 AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp: /home/ad/Documents/CPP/QT/AMS/resources/resources.qrc
@@ -114,7 +114,7 @@ AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp: /home/ad/Documents/CPP/QT/AMS/re
 AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp: /home/ad/Qt/6.5.3/gcc_64/./libexec/rcc
 AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp: /home/ad/Qt/6.5.3/gcc_64/./libexec/rcc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for resources/resources.qrc"
-	/home/ad/Qt/Tools/CMake/bin/cmake -E cmake_autorcc /home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen.dir/AutoRcc_resources_3YJK5W5UP7_Info.json 
+	/home/ad/Qt/Tools/CMake/bin/cmake -E cmake_autorcc /home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles/AssetCore_autogen.dir/AutoRcc_resources_3YJK5W5UP7_Info.json Debug
 
 CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: AssetCore_autogen/mocs_compilation.cpp
@@ -270,10 +270,52 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ad/Documents/CPP/QT/AMS/src/ui/MainWindow.cpp -o CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.s
 
+CMakeFiles/AssetCore.dir/src/core/Session.cpp.o: CMakeFiles/AssetCore.dir/flags.make
+CMakeFiles/AssetCore.dir/src/core/Session.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/core/Session.cpp
+CMakeFiles/AssetCore.dir/src/core/Session.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/AssetCore.dir/src/core/Session.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/core/Session.cpp.o -MF CMakeFiles/AssetCore.dir/src/core/Session.cpp.o.d -o CMakeFiles/AssetCore.dir/src/core/Session.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/core/Session.cpp
+
+CMakeFiles/AssetCore.dir/src/core/Session.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/AssetCore.dir/src/core/Session.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ad/Documents/CPP/QT/AMS/src/core/Session.cpp > CMakeFiles/AssetCore.dir/src/core/Session.cpp.i
+
+CMakeFiles/AssetCore.dir/src/core/Session.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/AssetCore.dir/src/core/Session.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ad/Documents/CPP/QT/AMS/src/core/Session.cpp -o CMakeFiles/AssetCore.dir/src/core/Session.cpp.s
+
+CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o: CMakeFiles/AssetCore.dir/flags.make
+CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/services/AuthService.cpp
+CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o -MF CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o.d -o CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/services/AuthService.cpp
+
+CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ad/Documents/CPP/QT/AMS/src/services/AuthService.cpp > CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.i
+
+CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ad/Documents/CPP/QT/AMS/src/services/AuthService.cpp -o CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.s
+
+CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o: CMakeFiles/AssetCore.dir/flags.make
+CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.cpp
+CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.cpp
+
+CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.cpp > CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.i
+
+CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.cpp -o CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.s
+
 CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp
 CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/dashboardpage.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.i: cmake_force
@@ -287,7 +329,7 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp
 CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/dashboard/ActivityFeed.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.i: cmake_force
@@ -301,7 +343,7 @@ CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.cpp
 CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetlistpage.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.i: cmake_force
@@ -315,7 +357,7 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.cpp
 CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/components/toastwidget.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.i: cmake_force
@@ -329,7 +371,7 @@ CMakeFiles/AssetCore.dir/src/ui/components/toastwidget.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.cpp
 CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.i: cmake_force
@@ -343,7 +385,7 @@ CMakeFiles/AssetCore.dir/src/ui/components/SearchDropdown.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.cpp
 CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/components/searchbar.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.i: cmake_force
@@ -357,7 +399,7 @@ CMakeFiles/AssetCore.dir/src/ui/components/searchbar.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.cpp
 CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.i: cmake_force
@@ -371,7 +413,7 @@ CMakeFiles/AssetCore.dir/src/ui/components/filtercombo.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp
 CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o -MF CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o.d -o CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp
 
 CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.i: cmake_force
@@ -385,7 +427,7 @@ CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp
 CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o -MF CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o.d -o CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp
 
 CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.i: cmake_force
@@ -399,7 +441,7 @@ CMakeFiles/AssetCore.dir/src/services/CategoryService.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp
 CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o -MF CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o.d -o CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp
 
 CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.i: cmake_force
@@ -413,7 +455,7 @@ CMakeFiles/AssetCore.dir/src/services/EmployeeService.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.cpp
 CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o -MF CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o.d -o CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.cpp
 
 CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.i: cmake_force
@@ -427,7 +469,7 @@ CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.cpp
 CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o -MF CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o.d -o CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/services/maintenanceservice.cpp
 
 CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.i: cmake_force
@@ -441,7 +483,7 @@ CMakeFiles/AssetCore.dir/src/services/maintenanceservice.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/services/reportservice.cpp
 CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o -MF CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o.d -o CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/services/reportservice.cpp
 
 CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.i: cmake_force
@@ -455,7 +497,7 @@ CMakeFiles/AssetCore.dir/src/services/reportservice.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp
 CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/TopBar.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.i: cmake_force
@@ -469,7 +511,7 @@ CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.cpp
 CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetdetailpage.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.i: cmake_force
@@ -483,7 +525,7 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetdetailpage.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp
 CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.i: cmake_force
@@ -497,7 +539,7 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/assets/statusbadge.cpp
 CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/assets/statusbadge.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.i: cmake_force
@@ -511,7 +553,7 @@ CMakeFiles/AssetCore.dir/src/ui/assets/statusbadge.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.cpp
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.i: cmake_force
@@ -525,7 +567,7 @@ CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.i: cmake_force
@@ -539,7 +581,7 @@ CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.cpp
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenanceLogDialog.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.i: cmake_force
@@ -553,7 +595,7 @@ CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenanceLogDialog.cpp.s: cmake_fo
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/maintenance/MaintenancePage.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.i: cmake_force
@@ -567,7 +609,7 @@ CMakeFiles/AssetCore.dir/src/ui/maintenance/MaintenancePage.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp
 CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/reports/ReportsPage.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.i: cmake_force
@@ -581,7 +623,7 @@ CMakeFiles/AssetCore.dir/src/ui/reports/ReportsPage.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.cpp
 CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/settings/SettingsPage.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.i: cmake_force
@@ -595,7 +637,7 @@ CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o: /home/ad/Documents/CPP/QT/AMS/src/ui/dialogs/AboutDialog.cpp
 CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o -MF CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o.d -o CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.o -c /home/ad/Documents/CPP/QT/AMS/src/ui/dialogs/AboutDialog.cpp
 
 CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.i: cmake_force
@@ -609,7 +651,7 @@ CMakeFiles/AssetCore.dir/src/ui/dialogs/AboutDialog.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o: /home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp
 CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o -MF CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o.d -o CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.o -c /home/ad/Documents/CPP/QT/AMS/tests/test_AssetService.cpp
 
 CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.i: cmake_force
@@ -623,7 +665,7 @@ CMakeFiles/AssetCore.dir/tests/test_AssetService.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o: /home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp
 CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o -MF CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o.d -o CMakeFiles/AssetCore.dir/tests/test_Database.cpp.o -c /home/ad/Documents/CPP/QT/AMS/tests/test_Database.cpp
 
 CMakeFiles/AssetCore.dir/tests/test_Database.cpp.i: cmake_force
@@ -637,7 +679,7 @@ CMakeFiles/AssetCore.dir/tests/test_Database.cpp.s: cmake_force
 CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o: CMakeFiles/AssetCore.dir/flags.make
 CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o: AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp
 CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o: CMakeFiles/AssetCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o -MF CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o.d -o CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.o -c /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp
 
 CMakeFiles/AssetCore.dir/AssetCore_autogen/3YJK5W5UP7/qrc_resources.cpp.i: cmake_force
@@ -661,6 +703,9 @@ AssetCore_OBJECTS = \
 "CMakeFiles/AssetCore.dir/src/models/assignmentmodel.cpp.o" \
 "CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o" \
 "CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o" \
+"CMakeFiles/AssetCore.dir/src/core/Session.cpp.o" \
+"CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o" \
+"CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o" \
 "CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o" \
 "CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o" \
 "CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o" \
@@ -703,6 +748,9 @@ AssetCore: CMakeFiles/AssetCore.dir/src/models/assettablemodel.cpp.o
 AssetCore: CMakeFiles/AssetCore.dir/src/models/assignmentmodel.cpp.o
 AssetCore: CMakeFiles/AssetCore.dir/src/models/maintenancemodel.cpp.o
 AssetCore: CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o
+AssetCore: CMakeFiles/AssetCore.dir/src/core/Session.cpp.o
+AssetCore: CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o
+AssetCore: CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o
 AssetCore: CMakeFiles/AssetCore.dir/src/ui/dashboard/dashboardpage.cpp.o
 AssetCore: CMakeFiles/AssetCore.dir/src/ui/dashboard/ActivityFeed.cpp.o
 AssetCore: CMakeFiles/AssetCore.dir/src/ui/assets/assetlistpage.cpp.o
@@ -742,7 +790,7 @@ AssetCore: /home/ad/Qt/6.5.3/gcc_64/lib/libQt6Core.so.6.5.3
 AssetCore: /usr/lib/x86_64-linux-gnu/libGLX.so
 AssetCore: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 AssetCore: CMakeFiles/AssetCore.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Linking CXX executable AssetCore"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ad/Documents/CPP/QT/AMS/build/debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Linking CXX executable AssetCore"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/AssetCore.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

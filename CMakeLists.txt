@@ -35,6 +35,10 @@ set(SOURCES
     src/models/maintenancemodel.cpp
 
     src/ui/MainWindow.cpp
+    src/core/Session.cpp
+    src/services/AuthService.cpp
+    src/ui/auth/LoginWindow.cpp
+
 
 
     src/ui/dashboard/dashboardpage.cpp

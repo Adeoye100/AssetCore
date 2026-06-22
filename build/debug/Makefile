@@ -227,6 +227,30 @@ src/core/AppSettings.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/AppSettings.cpp.s
 .PHONY : src/core/AppSettings.cpp.s
 
+src/core/Session.o: src/core/Session.cpp.o
+.PHONY : src/core/Session.o
+
+# target to build an object file
+src/core/Session.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/Session.cpp.o
+.PHONY : src/core/Session.cpp.o
+
+src/core/Session.i: src/core/Session.cpp.i
+.PHONY : src/core/Session.i
+
+# target to preprocess a source file
+src/core/Session.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/Session.cpp.i
+.PHONY : src/core/Session.cpp.i
+
+src/core/Session.s: src/core/Session.cpp.s
+.PHONY : src/core/Session.s
+
+# target to generate assembly for a file
+src/core/Session.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/core/Session.cpp.s
+.PHONY : src/core/Session.cpp.s
+
 src/core/database.o: src/core/database.cpp.o
 .PHONY : src/core/database.o
 
@@ -418,6 +442,30 @@ src/services/AssignmentService.s: src/services/AssignmentService.cpp.s
 src/services/AssignmentService.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/services/AssignmentService.cpp.s
 .PHONY : src/services/AssignmentService.cpp.s
+
+src/services/AuthService.o: src/services/AuthService.cpp.o
+.PHONY : src/services/AuthService.o
+
+# target to build an object file
+src/services/AuthService.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.o
+.PHONY : src/services/AuthService.cpp.o
+
+src/services/AuthService.i: src/services/AuthService.cpp.i
+.PHONY : src/services/AuthService.i
+
+# target to preprocess a source file
+src/services/AuthService.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.i
+.PHONY : src/services/AuthService.cpp.i
+
+src/services/AuthService.s: src/services/AuthService.cpp.s
+.PHONY : src/services/AuthService.s
+
+# target to generate assembly for a file
+src/services/AuthService.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/services/AuthService.cpp.s
+.PHONY : src/services/AuthService.cpp.s
 
 src/services/CategoryService.o: src/services/CategoryService.cpp.o
 .PHONY : src/services/CategoryService.o
@@ -730,6 +778,30 @@ src/ui/assignments/AssignmentPage.s: src/ui/assignments/AssignmentPage.cpp.s
 src/ui/assignments/AssignmentPage.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/assignments/AssignmentPage.cpp.s
 .PHONY : src/ui/assignments/AssignmentPage.cpp.s
+
+src/ui/auth/LoginWindow.o: src/ui/auth/LoginWindow.cpp.o
+.PHONY : src/ui/auth/LoginWindow.o
+
+# target to build an object file
+src/ui/auth/LoginWindow.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.o
+.PHONY : src/ui/auth/LoginWindow.cpp.o
+
+src/ui/auth/LoginWindow.i: src/ui/auth/LoginWindow.cpp.i
+.PHONY : src/ui/auth/LoginWindow.i
+
+# target to preprocess a source file
+src/ui/auth/LoginWindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.i
+.PHONY : src/ui/auth/LoginWindow.cpp.i
+
+src/ui/auth/LoginWindow.s: src/ui/auth/LoginWindow.cpp.s
+.PHONY : src/ui/auth/LoginWindow.s
+
+# target to generate assembly for a file
+src/ui/auth/LoginWindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AssetCore.dir/build.make CMakeFiles/AssetCore.dir/src/ui/auth/LoginWindow.cpp.s
+.PHONY : src/ui/auth/LoginWindow.cpp.s
 
 src/ui/components/SearchDropdown.o: src/ui/components/SearchDropdown.cpp.o
 .PHONY : src/ui/components/SearchDropdown.o
@@ -1087,6 +1159,9 @@ help:
 	@echo "... src/core/AppSettings.o"
 	@echo "... src/core/AppSettings.i"
 	@echo "... src/core/AppSettings.s"
+	@echo "... src/core/Session.o"
+	@echo "... src/core/Session.i"
+	@echo "... src/core/Session.s"
 	@echo "... src/core/database.o"
 	@echo "... src/core/database.i"
 	@echo "... src/core/database.s"
@@ -1111,6 +1186,9 @@ help:
 	@echo "... src/services/AssignmentService.o"
 	@echo "... src/services/AssignmentService.i"
 	@echo "... src/services/AssignmentService.s"
+	@echo "... src/services/AuthService.o"
+	@echo "... src/services/AuthService.i"
+	@echo "... src/services/AuthService.s"
 	@echo "... src/services/CategoryService.o"
 	@echo "... src/services/CategoryService.i"
 	@echo "... src/services/CategoryService.s"
@@ -1150,6 +1228,9 @@ help:
 	@echo "... src/ui/assignments/AssignmentPage.o"
 	@echo "... src/ui/assignments/AssignmentPage.i"
 	@echo "... src/ui/assignments/AssignmentPage.s"
+	@echo "... src/ui/auth/LoginWindow.o"
+	@echo "... src/ui/auth/LoginWindow.i"
+	@echo "... src/ui/auth/LoginWindow.s"
 	@echo "... src/ui/components/SearchDropdown.o"
 	@echo "... src/ui/components/SearchDropdown.i"
 	@echo "... src/ui/components/SearchDropdown.s"

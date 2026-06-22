@@ -6,6 +6,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/resources/resources.qrc \
 	/home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/core/AppSettings.h \
+	/home/ad/Documents/CPP/QT/AMS/src/core/Session.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/core/Session.h \
 	/home/ad/Documents/CPP/QT/AMS/src/core/Types.h \
 	/home/ad/Documents/CPP/QT/AMS/src/core/database.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/core/database.h \
@@ -22,6 +24,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/services/AssetService.h \
 	/home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/services/AssignmentService.h \
+	/home/ad/Documents/CPP/QT/AMS/src/services/AuthService.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/services/AuthService.h \
 	/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/services/CategoryService.h \
 	/home/ad/Documents/CPP/QT/AMS/src/services/EmployeeService.cpp \
@@ -48,6 +52,8 @@ AssetCore_autogen/timestamp: \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignDialog.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/assignments/AssignmentPage.h \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.cpp \
+	/home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.cpp \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/SearchDropdown.h \
 	/home/ad/Documents/CPP/QT/AMS/src/ui/components/filtercombo.cpp \

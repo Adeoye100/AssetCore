@@ -481,6 +481,8 @@ CMakeFiles/AssetCore.dir/AssetCore_autogen/mocs_compilation.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/EVB4XBIWDH/../../../../src/ui/assignments/AssignmentPage.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQueryModel \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquerymodel.h \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/SUTNPL2SKA/moc_LoginWindow.cpp \
+ /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/SUTNPL2SKA/../../../../src/ui/auth/LoginWindow.h \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/moc_SearchDropdown.cpp \
  /home/ad/Documents/CPP/QT/AMS/build/debug/AssetCore_autogen/DFYB2GAN4A/../../../../src/ui/components/SearchDropdown.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFrame \

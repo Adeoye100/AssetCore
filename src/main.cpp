@@ -9,6 +9,8 @@
 #include "core/seed_database.h"
 #include "core/AppSettings.h"
 #include "ui/MainWindow.h"
+#include "ui/auth/LoginWindow.h"
+#include "services/AuthService.h"
 
 int main(int argc, char* argv[])
 {
@@ -74,6 +76,12 @@ int main(int argc, char* argv[])
         app.setStyleSheet(QString::fromUtf8(f.readAll()));
         f.close();
     }
+
+    AuthService::ensureDefaultAdmin();
+
+    LoginWindow login;
+    if (login.exec() != QDialog::Accepted)
+        return 0;
 
     MainWindow window;
     window.show();
