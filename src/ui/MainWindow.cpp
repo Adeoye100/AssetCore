@@ -10,6 +10,9 @@
 #include "dialogs/AboutDialog.h"
 #include "components/IconHelper.h"
 #include "../core/AppSettings.h"
+#include "auth/LoginWindow.h"
+#include "../services/AuthService.h"
+#include "../core/Session.h"
 #include <QHBoxLayout>
 #include <QVBoxLayout>
 #include <QStackedWidget>
@@ -115,44 +118,54 @@ void MainWindow::onSearchChanged(const QString& text)
 
 void MainWindow::onProfileClicked()
 {
-    // Build a styled dropdown menu anchored below the badge
     QMenu menu(this);
     menu.setObjectName("ProfileMenu");
 
-    // 1. User Info Header (non-clickable)
-    auto& s = AppSettings::instance();
-    QString fullName = s.profileFirstName() + " " + s.profileLastName();
-    if (fullName.trimmed().isEmpty()) fullName = "User Account";
-    
-    QAction* headerAct = menu.addAction(fullName.toUpper());
-    headerAct->setEnabled(false);
+    // Identity header — reads live Session, not stale QSettings
+    const auto& user = Session::instance().current();
+    const QString name = user.isValid() ? user.fullName.toUpper()
+                        : "USER ACCOUNT";
+    QAction* nameAct = menu.addAction(name.trimmed().isEmpty() ? "USER ACCOUNT" : name.trimmed());
+    nameAct->setEnabled(false);
+    if (user.isValid() && !user.role.isEmpty()) {
+        QAction* roleAct = menu.addAction(user.role.toUpper());
+        roleAct->setEnabled(false);
+    }
     menu.addSeparator();
 
-    // 2. Menu Items with SVG Icons
     QAction* settingsAct = menu.addAction("Settings");
     settingsAct->setIcon(AssetIcon::icon(":/icons/settings.svg", 16));
-
-    QAction* aboutAct = menu.addAction("About AssetCore™");
-    aboutAct->setIcon(AssetIcon::icon(":/icons/alert-triangle.svg", 16)); // or similar
-    
+    QAction* aboutAct = menu.addAction("About AssetCore");
+    aboutAct->setIcon(AssetIcon::icon(":/icons/alert-triangle.svg", 16));
     menu.addSeparator();
-    
-    QAction* quitAct = menu.addAction("Quit");
-    quitAct->setIcon(AssetIcon::icon(":/icons/x.svg", 16));
+    QAction* signOutAct = menu.addAction("Sign Out");
+    signOutAct->setIcon(AssetIcon::icon(":/icons/x.svg", 16));
 
     connect(settingsAct, &QAction::triggered, this, [this]() {
         m_sidebar->setActiveIndex(5);
         onPageChanged(5);
     });
     connect(aboutAct, &QAction::triggered, this, [this]() {
-        AboutDialog dlg(this);
-        dlg.exec();
+        AboutDialog dlg(this); dlg.exec();
     });
-    connect(quitAct, &QAction::triggered, qApp, &QApplication::quit);
+    connect(signOutAct, &QAction::triggered, this, [this]() {
+        AuthService::logout();   // clears Session singleton
+        hide();
+        LoginWindow login;
+        if (login.exec() == QDialog::Accepted) {
+            // New user may have different initials — refresh badge
+            m_topBar->updateBadgeInitials();
+            m_dashboardPage->refresh();
+            m_stack->setCurrentIndex(0);
+            m_sidebar->setActiveIndex(0);
+            show();
+        } else {
+            QApplication::quit();
+        }
+    });
 
-    // Position menu at bottom-right of the topbar (below the badge)
     const QPoint pos = m_topBar->mapToGlobal(
-        QPoint(m_topBar->width() - 160, m_topBar->height()));
+        QPoint(m_topBar->width() - 210, m_topBar->height()));
     menu.exec(pos);
 }
 

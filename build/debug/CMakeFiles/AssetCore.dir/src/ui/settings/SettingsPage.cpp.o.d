@@ -406,6 +406,16 @@ CMakeFiles/AssetCore.dir/src/ui/settings/SettingsPage.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstring.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/settings/../../core/Session.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/settings/../../services/AuthService.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsql-config.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlexports.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/settings/../components/IconHelper.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPixmap \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \

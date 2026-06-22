@@ -26,6 +26,7 @@ public:
 private slots:
     void onSectionChanged(int row);
     void onSaveProfile();
+    void onChangePassword();
 
 private:
     // ── Layout ──────────────────────────────────────────────
@@ -37,6 +38,12 @@ private:
     QLineEdit*  m_lastName;
     QLineEdit*  m_email;
     QPushButton* m_saveBtn;
+
+    // ── Password change ──────────────────────────
+    QLineEdit*   m_currentPwd  = nullptr;
+    QLineEdit*   m_newPwd      = nullptr;
+    QLineEdit*   m_confirmPwd  = nullptr;
+    QLabel*      m_pwdStatus   = nullptr;
 
     // ── Notifications panel ──────────────────────────────────
     QCheckBox*  m_notifyMaintenance;

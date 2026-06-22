@@ -398,6 +398,7 @@ CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: \
  /home/ad/Documents/CPP/QT/AMS/src/ui/../core/AppSettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QSettings \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/../core/Session.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \

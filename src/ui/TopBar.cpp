@@ -2,6 +2,7 @@
 #include "components/SearchDropdown.h"
 #include "../services/AssetService.h"
 #include "../core/AppSettings.h"
+#include "../core/Session.h"
 #include <QHBoxLayout>
 #include <QTimer>
 #include <QEvent>
@@ -78,14 +79,19 @@ void TopBar::setPageTitle(const QString& title)
 
 void TopBar::updateBadgeInitials()
 {
-    auto& s = AppSettings::instance();
-    QString first = s.profileFirstName().trimmed();
-    QString last  = s.profileLastName().trimmed();
-
     QString initials;
-    if (!first.isEmpty()) initials += first.at(0).toUpper();
-    if (!last.isEmpty())  initials += last.at(0).toUpper();
-
+    // Live session is the source of truth — AppSettings is the fallback
+    // for runs where no login gate exists (e.g. debug without auth).
+    const auto& user = Session::instance().current();
+    if (user.isValid()) {
+        initials = user.initials();
+    } else {
+        auto& s = AppSettings::instance();
+        const QString first = s.profileFirstName().trimmed();
+        const QString last  = s.profileLastName().trimmed();
+        if (!first.isEmpty()) initials += first.at(0).toUpper();
+        if (!last.isEmpty())  initials += last.at(0).toUpper();
+    }
     if (initials.isEmpty()) initials = "AD";
     m_userBadge->setText(initials.left(2));
 }

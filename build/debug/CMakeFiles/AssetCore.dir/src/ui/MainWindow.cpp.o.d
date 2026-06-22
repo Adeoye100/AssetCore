@@ -535,6 +535,9 @@ CMakeFiles/AssetCore.dir/src/ui/MainWindow.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qsettings.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QStringList \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/auth/LoginWindow.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/../services/AuthService.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/../services/../core/Session.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QMenu \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qmenu.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QAction \
