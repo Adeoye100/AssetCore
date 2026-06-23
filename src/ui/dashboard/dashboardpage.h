@@ -68,7 +68,7 @@ private:
     // UI components
     QLabel *titleLabel;
     QLineEdit *searchLineEdit;
-    QPushButton *generateReportBtn;
+    QPushButton *generateReportBtn = nullptr;
     QPushButton *addAssetBtn;
     QLabel *welcomeLabel;
     QLabel *welcomeSubtitle;

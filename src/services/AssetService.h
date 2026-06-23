@@ -35,7 +35,10 @@ public:
     struct Suggestion { QString text; QString category; };
     QList<Suggestion> searchSuggestions(const QString& term, int limit = 8);
 
+    QString lastError() const { return m_lastError; }
+
 private:
+    mutable QString m_lastError;
     static const QString SQL_GET_ALL;
     static const QString SQL_GET_BY_ID;
     static const QString SQL_INSERT;

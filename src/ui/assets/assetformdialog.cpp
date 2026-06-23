@@ -1,4 +1,6 @@
 #include <utility>
+#include <QSqlQuery>
+#include <QSqlDatabase>
 #include "assetformdialog.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
@@ -27,6 +29,17 @@ AssetFormDialog::AssetFormDialog(QWidget* parent)
     setMinimumHeight(600);
     setupUi();
     populateCombos();
+    // Auto-generate the next available asset tag — prevents UNIQUE collisions
+    {
+        QSqlQuery q(QSqlDatabase::database());
+        q.prepare(
+            "SELECT 'AST-' || printf('%03d', "
+            "  COALESCE(MAX(CAST(SUBSTR(asset_tag, 5) AS INTEGER)), 0) + 1) "
+            "FROM assets"
+        );
+        if (q.exec() && q.next())
+            m_assetTag->setText(q.value(0).toString());
+    }
 }
 
 AssetFormDialog::AssetFormDialog(int assetId, QWidget* parent)
@@ -384,9 +397,10 @@ void AssetFormDialog::onSave()
     if (ok) {
         accept();
     } else {
-        QMessageBox::critical(this, "Error",
-                              "Failed to save asset.\n\n"
-                              "Check Application Output for the exact database error.");
+        const QString reason = m_assetService.lastError().isEmpty()
+            ? "Failed to save asset. Please try again."
+            : m_assetService.lastError();
+        QMessageBox::warning(this, "Could Not Save Asset", reason);
     }
 }
 

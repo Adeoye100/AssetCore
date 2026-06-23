@@ -103,7 +103,17 @@ int AssetService::create(const Asset& a) {
     qDebug() << "DEBUG create() SQL:" << q.lastQuery();
     qDebug() << "DEBUG create() bound values:" << q.boundValues();
     if (!q.exec()) {
-        qWarning() << "AssetService::create failed:" << q.lastError().text();
+        const QString dbErr = q.lastError().text();
+        qWarning() << "AssetService::create failed:" << dbErr;
+        // Surface a human-readable reason instead of raw Qt error text
+        if (dbErr.contains("UNIQUE constraint failed: assets.asset_tag"))
+            m_lastError = "An asset with this tag already exists. "
+                          "Please change the Asset Tag and try again.";
+        else if (dbErr.contains("NOT NULL constraint"))
+            m_lastError = "A required field is missing. "
+                          "Please fill in all starred (*) fields.";
+        else
+            m_lastError = "Failed to save asset. Please try again.";
         return -1;
     }
     return q.lastInsertId().toInt();
