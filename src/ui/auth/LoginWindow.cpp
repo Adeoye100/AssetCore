@@ -65,7 +65,7 @@ void LoginWindow::setupUi()
     auto* logoMark = new QLabel("AssetCore™", arch);
     logoMark->setStyleSheet(
         "color:#9FE870; font-size:22px; font-weight:bold; letter-spacing:5px;");
-    auto* logoSub = new QLabel("COMPANY ASSET MANAGEMENT", arch);
+    auto* logoSub = new QLabel("COMPANY ASSET MANAGEMENT SOFTWARE", arch);
     logoSub->setStyleSheet("color:#9FE870; font-size:8px; letter-spacing:3px;");
 
     leftLay->addWidget(logoMark);
@@ -110,7 +110,7 @@ void LoginWindow::setupUi()
     cLogo->setStyleSheet(
         "color:#9FE870; font-size:16px; font-weight:bold; "
         "letter-spacing:4px; border:none;");
-    auto* cSub = new QLabel("COMPANY ASSET MANAGEMENT", card);
+    auto* cSub = new QLabel("COMPANY ASSET MANAGEMENT SOFTWARE", card);
     cSub->setStyleSheet("color:#5A5C5A; font-size:8px; letter-spacing:2px; border:none;");
 
     auto* title = new QLabel("Secure Sign In", card);
