@@ -280,6 +280,10 @@ void DashboardPage::setupUi()
 
     auto *chart = new QChart();
     chart->setBackgroundVisible(false);
+    chart->setBackgroundBrush(Qt::NoBrush);
+    chart->setPlotAreaBackgroundVisible(false);
+    chart->legend()->setFont(QFont("Poppins", 9));
+    chart->legend()->setColor(QColor(0xF5, 0xF5, 0xF5));
     chart->setMargins(QMargins(0, 0, 0, 0));
     chart->legend()->setVisible(true);
     chart->legend()->setAlignment(Qt::AlignRight);

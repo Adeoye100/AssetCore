@@ -394,14 +394,46 @@ void AssetFormDialog::onSave()
         ok = m_assetService.update(a);
     }
 
-    if (ok) {
-        accept();
-    } else {
+    if (!ok) {
         const QString reason = m_assetService.lastError().isEmpty()
             ? "Failed to save asset. Please try again."
             : m_assetService.lastError();
         QMessageBox::warning(this, "Could Not Save Asset", reason);
+        return;
     }
+
+    // ── Sync the assignments table ────────────────────────────────────────
+    // The assets table tracks status; assignments tracks the relational link.
+    // Without this, ASSIGNED TO always shows "Unassigned" even when
+    // assets.status = 'assigned', because the JOIN finds no matching row.
+    const int assetId  = (m_editAssetId < 0) ? newId : m_editAssetId;
+    const int empId    = a.assigned_employee_id;
+
+    QSqlDatabase db = QSqlDatabase::database();
+    QSqlQuery q(db);
+
+    // Always clear any prior active assignment for this asset first
+    q.prepare("UPDATE assignments SET returned_date = date('now') "
+              "WHERE asset_id = :aid "
+              "  AND (returned_date IS NULL OR returned_date = '')");
+    q.bindValue(":aid", assetId);
+    q.exec(); // non-fatal if no rows affected
+
+    if (empId > 0 && a.status == "assigned") {
+        // Insert fresh assignment row
+        q.prepare("INSERT INTO assignments "
+                  "  (asset_id, employee_id, assigned_date, notes, created_at) "
+                  "VALUES "
+                  "  (:aid, :eid, date('now'), '', datetime('now'))");
+        q.bindValue(":aid", assetId);
+        q.bindValue(":eid", empId);
+        if (!q.exec())
+            qWarning() << "AssetFormDialog: assignment INSERT failed:"
+                       << q.lastError().text();
+    }
+    // ─────────────────────────────────────────────────────────────────────
+
+    accept();
 }
 
 void AssetFormDialog::onCancel() { reject(); }

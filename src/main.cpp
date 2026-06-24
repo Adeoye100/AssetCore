@@ -20,10 +20,23 @@ int main(int argc, char* argv[])
     app.setOrganizationName("YourCompany");
 
     // Fonts
+    // ITC Garamond Std — display/heading font
     QFontDatabase::addApplicationFont(":/fonts/ITCGaramondStd-LtCond.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/ITCGaramondStd-LtNarrow.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/ITCGaramondStd-BkCondIta.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/ITCGaramondStd-BkNarrow.ttf");
+    // Poppins — UI body font (all weights)
     QFontDatabase::addApplicationFont(":/fonts/Poppins-Regular.ttf");
     QFontDatabase::addApplicationFont(":/fonts/Poppins-Medium.ttf");
     QFontDatabase::addApplicationFont(":/fonts/Poppins-SemiBold.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/Poppins-Bold.ttf");
+    QFontDatabase::addApplicationFont(":/fonts/Poppins-Light.ttf");
+    // DEBUG — print registered font families
+    for (const QString& fam : QFontDatabase::families())
+        if (fam.contains("Garamond",Qt::CaseInsensitive)||
+            fam.contains("Poppins",Qt::CaseInsensitive)||
+            fam.contains("ITC",Qt::CaseInsensitive))
+            qDebug() << "FONT REGISTERED:" << fam;
 
     // Set application-wide UI font (Helvetica Neue fallback)
     QFont appFont("Helvetica Neue");
