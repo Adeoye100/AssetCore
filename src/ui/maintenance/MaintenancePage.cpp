@@ -53,6 +53,8 @@ void MaintenancePage::setupUi()
 
     // Table
     m_view = new QTableView(this);
+    m_view->setAlternatingRowColors(true);
+    m_view->setShowGrid(false);
     m_model = new QSqlQueryModel(this);
     m_view->setModel(m_model);
     m_view->setSelectionBehavior(QAbstractItemView::SelectRows);

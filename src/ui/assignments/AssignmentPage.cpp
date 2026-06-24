@@ -43,10 +43,12 @@ void AssignmentPage::setupUi()
     m_statusFilter->addItem(tr("Active"), "active");
     m_statusFilter->addItem(tr("Returned"), "returned");
     m_statusFilter->setFixedWidth(150);
+    m_statusFilter->setObjectName("SettingsInput");
     
     m_employeeFilter = new QComboBox(this);
     m_employeeFilter->addItem(tr("All Employees"), 0);
     m_employeeFilter->setFixedWidth(200);
+    m_employeeFilter->setObjectName("SettingsInput");
 
     filterRow->addWidget(m_statusFilter);
     filterRow->addWidget(m_employeeFilter);
@@ -55,6 +57,8 @@ void AssignmentPage::setupUi()
 
     // Table
     m_view = new QTableView(this);
+    m_view->setAlternatingRowColors(true);
+    m_view->setShowGrid(false);
     m_model = new QSqlQueryModel(this);
     m_view->setModel(m_model);
     m_view->setSelectionBehavior(QAbstractItemView::SelectRows);

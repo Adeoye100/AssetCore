@@ -79,6 +79,20 @@ QHeaderView::section {
     padding: 6px 12px;
 }
 
+QTableView, QTableWidget {
+    background-color: #2A2E2A;
+    alternate-background-color: #2D312D;
+    gridline-color: #3A3E3A;
+    border: 1px solid #3A3E3A;
+    border-radius: 4px;
+    color: #F5F5F5;
+}
+
+QTableView::item:selected, QTableWidget::item:selected {
+    background-color: #163300;
+    color: #9FE870;
+}
+
 /* ── Sidebar ─────────────────────────────────────────────────────────────── */
 #Sidebar {
     background-color: #163300;
@@ -121,16 +135,29 @@ QListWidget#SettingsMenu::item:selected {
 }
 
 /* ── Input fields ─────────────────────────────────── */
-QLineEdit#SettingsInput, QLineEdit#SearchInput {
+QLineEdit#SettingsInput, QLineEdit#SearchInput, QComboBox#SettingsInput {
     background: #1E221E;
     border: 1px solid #3A3E3A;
     color: #F5F5F5;
     font-size: 13px;
 }
 
-QLineEdit#SettingsInput {
+QLineEdit#SettingsInput, QComboBox#SettingsInput {
     border-radius: 4px;
     padding: 4px 10px;
+}
+
+QComboBox#SettingsInput::drop-down {
+    border: none;
+    background: transparent;
+}
+
+QComboBox#SettingsInput QAbstractItemView {
+    background: #1E221E;
+    color: #F5F5F5;
+    border: 1px solid #3A3E3A;
+    selection-background-color: #163300;
+    selection-color: #9FE870;
 }
 
 QLineEdit#SearchInput {

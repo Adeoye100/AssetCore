@@ -151,11 +151,7 @@ void ReportsPage::setupUi()
     m_categoryFilter->addItem(tr("All Categories"), "");
     m_categoryFilter->setFixedHeight(34);
     m_categoryFilter->setMinimumWidth(150);
-    m_categoryFilter->setStyleSheet(
-        "QComboBox { background:#2A2C2A; color:#F5F5F5; border:1px solid #4A4C4A;"
-        "border-radius:6px; padding:0 10px; font-size:12px; }"
-        "QComboBox QAbstractItemView { background:#2A2C2A; color:#F5F5F5;"
-        "selection-background-color:#1F4A00; selection-color:#9FE870; }");
+    m_categoryFilter->setObjectName("SettingsInput");
 
     m_dateRangeFilter = new QComboBox(this);
     m_dateRangeFilter->addItem(tr("Year to Date"), "ytd");
@@ -164,7 +160,7 @@ void ReportsPage::setupUi()
     m_dateRangeFilter->addItem(tr("All Time"), "all");
     m_dateRangeFilter->setFixedHeight(34);
     m_dateRangeFilter->setMinimumWidth(130);
-    m_dateRangeFilter->setStyleSheet(m_categoryFilter->styleSheet());
+    m_dateRangeFilter->setObjectName("SettingsInput");
 
     connect(m_categoryFilter, QOverload<int>::of(&QComboBox::currentIndexChanged),
             this, &ReportsPage::onFilterChanged);
@@ -174,19 +170,13 @@ void ReportsPage::setupUi()
     m_exportCsvBtn = new QPushButton(tr("EXPORT CSV"), this);
     m_exportCsvBtn->setCursor(Qt::PointingHandCursor);
     m_exportCsvBtn->setFixedHeight(34);
-    m_exportCsvBtn->setStyleSheet(
-        "QPushButton { border:1px solid #5A8A40; background:transparent; color:#9FE870;"
-        "padding:0 14px; border-radius:6px; font-size:12px; font-weight:600; }"
-        "QPushButton:hover { background:#1F4A00; }");
+    m_exportCsvBtn->setObjectName("PrimaryButton");
     connect(m_exportCsvBtn, &QPushButton::clicked, this, &ReportsPage::onExportCsv);
 
     m_generatePdfBtn = new QPushButton(tr("GENERATE PDF"), this);
     m_generatePdfBtn->setCursor(Qt::PointingHandCursor);
     m_generatePdfBtn->setFixedHeight(34);
-    m_generatePdfBtn->setStyleSheet(
-        "QPushButton { background:#9FE870; color:#163300; border:none;"
-        "padding:0 14px; border-radius:6px; font-size:12px; font-weight:600; }"
-        "QPushButton:hover { background:#B5F285; }");
+    m_generatePdfBtn->setObjectName("PrimaryButton");
     connect(m_generatePdfBtn, &QPushButton::clicked, this, &ReportsPage::onGeneratePdf);
 
     filterRow->addWidget(m_categoryFilter);
@@ -201,6 +191,7 @@ void ReportsPage::setupUi()
     m_kpiLayout = new QHBoxLayout(kpiContainer);
     m_kpiLayout->setContentsMargins(0, 0, 0, 0);
     m_kpiLayout->setSpacing(12);
+    m_kpiLayout->addStretch();
     mainLayout->addWidget(kpiContainer);
 
     // ---------- Chart row: bar (category dist) + donut (status breakdown) --
@@ -340,21 +331,21 @@ void ReportsPage::populateKpis()
     // Card 1: TOTAL ASSET VALUE
     auto* card1 = new KpiCard(tr("TOTAL ASSET VALUE"), 0, tr("Current book value"), ColorAssigned, this);
     card1->setValueText(formatMoney(totalValue)); // Set text since it's money
-    m_kpiLayout->addWidget(card1);
+    m_kpiLayout->insertWidget(m_kpiLayout->count() - 1, card1);
 
     // Card 2: ACTIVE ASSETS
     auto* card2 = new KpiCard(tr("ACTIVE ASSETS"), activeAssets, tr("Ready for use"), ColorAccent, this);
-    m_kpiLayout->addWidget(card2);
+    m_kpiLayout->insertWidget(m_kpiLayout->count() - 1, card2);
 
     // Card 3: MAINTENANCE COST
     auto* card3 = new KpiCard(tr("MAINTENANCE COST"), 0, tr("Year to date"), ColorMaintenance, this);
     card3->setValueText(formatMoney(maintenanceCost));
-    m_kpiLayout->addWidget(card3);
+    m_kpiLayout->insertWidget(m_kpiLayout->count() - 1, card3);
 
     // Card 4: DEPRECIATION (YTD)
     auto* card4 = new KpiCard(tr("DEPRECIATION (YTD)"), 0, tr("Estimated"), ColorRetired, this);
     card4->setValueText(formatMoney(totalValue * 0.05)); // Placeholder: 5% depreciation
-    m_kpiLayout->addWidget(card4);
+    m_kpiLayout->insertWidget(m_kpiLayout->count() - 1, card4);
 }
 
 // ---------------------------------------------------------------------------

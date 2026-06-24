@@ -333,6 +333,8 @@ CMakeFiles/AssetCore.dir/src/ui/assets/assetformdialog.cpp.o: \
  /usr/include/c++/13/ratio /usr/include/c++/13/ctime \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlDatabase \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqldatabase.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlError \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlerror.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/assets/assetformdialog.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QDialog \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qdialog.h \

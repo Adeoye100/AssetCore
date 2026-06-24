@@ -61,6 +61,7 @@ set(HEADERS
     src/core/seed_database.h
     src/core/AppSettings.h
     src/core/Types.h
+    src/core/Theme.h
     src/services/AssetService.h
 
     src/models/assettablemodel.h
@@ -99,6 +100,7 @@ qt_add_executable(AssetCore
     src/core/AppSettings.cpp
     src/core/AppSettings.h
     src/core/Types.h
+    src/core/Theme.h
     src/services/CategoryService.h src/services/CategoryService.cpp
     src/services/employeeservice.h src/services/EmployeeService.cpp
     src/services/AssignmentService.h src/services/AssignmentService.cpp

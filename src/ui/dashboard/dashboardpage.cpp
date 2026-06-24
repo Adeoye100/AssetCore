@@ -236,9 +236,6 @@ void DashboardPage::setupUi()
 
     QHBoxLayout *buttonsLayout = new QHBoxLayout;
     buttonsLayout->setSpacing(8);
-    // generateReportBtn is currently disabled — only add if non-null
-    if (generateReportBtn)
-        buttonsLayout->addWidget(generateReportBtn);
     buttonsLayout->addWidget(addAssetBtn);
 
     QHBoxLayout *welcomeRow = new QHBoxLayout;
@@ -328,11 +325,10 @@ void DashboardPage::setupUi()
         QStringList() << tr("ASSET ID") << tr("TYPE") << tr("ASSIGNEE") << tr("STATUS"));
     recentTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
     recentTable->setAlternatingRowColors(true);
-    recentTable->setStyleSheet(
-        "QTableWidget { gridline-color: #4A4C4A; background-color: #2A2C2A; "
-        "selection-background-color: #5A8A40; border: none; }");
+    recentTable->setShowGrid(false);
     recentTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
     recentTable->verticalHeader()->hide();
+    recentTable->horizontalHeader()->setHighlightSections(false);
     recentCardLayout->addWidget(recentTable);
 
     // ---------- Scrollable content wrap ----------
@@ -362,10 +358,9 @@ void DashboardPage::setupUi()
     outerLayout->setContentsMargins(0, 0, 0, 0);
     outerLayout->addWidget(scrollArea);
 
-    QPalette pal;
-    pal.setColor(QPalette::Window, ColorSurfaceDark);
-    setPalette(pal);
-    setAutoFillBackground(true);
+    // Background now comes from #dashboardScrollContent in QSS --
+    // no hardcoded QPalette here, so theme toggling works correctly.
+    setObjectName("DashboardPage");
 }
 
 // ---------------------------------------------------------------------------

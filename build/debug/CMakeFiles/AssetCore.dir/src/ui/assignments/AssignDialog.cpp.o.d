@@ -389,10 +389,17 @@ CMakeFiles/AssetCore.dir/src/ui/assignments/AssignDialog.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QFormLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qformlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QLabel \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlabel.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpicture.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qiodevice.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtextdocument.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qurl.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qtsqlglobal.h \

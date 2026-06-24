@@ -1,6 +1,7 @@
 #include <utility>
 #include <QSqlQuery>
 #include <QSqlDatabase>
+#include <QSqlError>
 #include "assetformdialog.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
@@ -419,7 +420,7 @@ void AssetFormDialog::onSave()
     q.bindValue(":aid", assetId);
     q.exec(); // non-fatal if no rows affected
 
-    if (empId > 0 && a.status == "assigned") {
+    if (empId > 0 && a.status == AssetStatus::Assigned) {
         // Insert fresh assignment row
         q.prepare("INSERT INTO assignments "
                   "  (asset_id, employee_id, assigned_date, notes, created_at) "
