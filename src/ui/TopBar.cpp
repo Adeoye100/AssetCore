@@ -1,13 +1,18 @@
 #include "TopBar.h"
 #include "components/SearchDropdown.h"
+#include "components/IconHelper.h"
 #include "../services/AssetService.h"
 #include "../core/AppSettings.h"
 #include "../core/Session.h"
 #include <QHBoxLayout>
+#include <QVBoxLayout>
 #include <QTimer>
 #include <QEvent>
 #include <QMouseEvent>
 #include <QCursor>
+#include <QPushButton>
+#include <QApplication>
+#include <QFile>
 
 TopBar::TopBar(QWidget* parent) : QWidget(parent)
 {
@@ -37,12 +42,30 @@ TopBar::TopBar(QWidget* parent) : QWidget(parent)
     m_userBadge->setCursor(Qt::PointingHandCursor);
     m_userBadge->installEventFilter(this);
 
+    m_themeBtn = new QPushButton(this);
+    m_themeBtn->setFixedSize(20, 20);
+    m_themeBtn->setObjectName("ThemeToggleButton");
+    m_themeBtn->setCursor(Qt::PointingHandCursor);
+    m_themeBtn->setStyleSheet(
+        "QPushButton#ThemeToggleButton {"
+        "  background: transparent; border: none; padding: 0; }"
+        "QPushButton#ThemeToggleButton:hover { opacity: 0.8; }");
+    
     updateBadgeInitials();
+    updateThemeIcon();
+
+    connect(m_themeBtn, &QPushButton::clicked, this, &TopBar::onThemeToggleClicked);
+
+    auto* userArea = new QVBoxLayout();
+    userArea->setSpacing(2);
+    userArea->setContentsMargins(0, 4, 0, 4);
+    userArea->addWidget(m_userBadge, 0, Qt::AlignCenter);
+    userArea->addWidget(m_themeBtn, 0, Qt::AlignCenter);
 
     layout->addWidget(m_pageTitle);
     layout->addStretch();
     layout->addWidget(m_searchInput);
-    layout->addWidget(m_userBadge);
+    layout->addLayout(userArea);
 
     m_debounceTimer = new QTimer(this);
     m_debounceTimer->setSingleShot(true);
@@ -136,4 +159,39 @@ void TopBar::onDebounceTimeout()
 
     m_dropdown->positionBelow(m_searchInput);
     m_dropdown->showMatches(matches);
+}
+
+void TopBar::onThemeToggleClicked()
+{
+    QString current = AppSettings::instance().theme();
+    QString next = (current == "light") ? "dark" : "light";
+    
+    AppSettings::instance().setTheme(next);
+    
+    // Apply theme globally
+    const QString qssPath = (next == "dark") ? ":/styles/dark.qss" : ":/styles/light.qss";
+    QFile f(qssPath);
+    if (f.open(QFile::ReadOnly)) {
+        qApp->setStyleSheet(QString::fromUtf8(f.readAll()));
+        f.close();
+    }
+    
+    updateThemeIcon();
+    emit themeToggled(next);
+}
+
+void TopBar::updateThemeIcon()
+{
+    QString current = AppSettings::instance().theme();
+    if (current.isEmpty()) current = "dark";
+    
+    // Use moon for dark theme (to switch to light) and sun for light theme (to switch to dark)
+    // Or just show current theme status. Let's show the icon of the theme it WILL switch to, or current?
+    // Usually, toggle buttons show the target state or a symbolic icon.
+    // Let's use sun.svg for light and moon.svg for dark.
+    if (current == "light") {
+        m_themeBtn->setIcon(AssetIcon::icon(":/icons/sun.svg", 16));
+    } else {
+        m_themeBtn->setIcon(AssetIcon::icon(":/icons/moon.svg", 16));
+    }
 }

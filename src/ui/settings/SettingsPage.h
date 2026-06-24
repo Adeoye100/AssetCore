@@ -60,8 +60,9 @@ private:
     QWidget* buildAppearancePanel();
 
     void loadSettings();
+public:
     void applyTheme(const QString& theme);
-
+private:
     static QLabel* sectionTitle(const QString& text);
     static QLabel* fieldLabel(const QString& text);
 };

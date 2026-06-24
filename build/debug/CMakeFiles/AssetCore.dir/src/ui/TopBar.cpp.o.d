@@ -381,6 +381,11 @@ CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qstringlist.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QList \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qlist.h \
+ /home/ad/Documents/CPP/QT/AMS/src/ui/components/IconHelper.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QPixmap \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qpixmap.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QIcon \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qicon.h \
  /home/ad/Documents/CPP/QT/AMS/src/ui/../services/AssetService.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/QSqlQuery \
  /home/ad/Qt/6.5.3/gcc_64/include/QtSql/qsqlquery.h \
@@ -405,6 +410,7 @@ CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qlayoutitem.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qgridlayout.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QVBoxLayout \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QTimer \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qtimer.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qbasictimer.h \
@@ -432,4 +438,39 @@ CMakeFiles/AssetCore.dir/src/ui/TopBar.cpp.o: \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qtransform.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qnativeinterface.h \
  /home/ad/Qt/6.5.3/gcc_64/include/QtGui/QCursor \
- /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qcursor.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QPushButton \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qpushbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/QApplication \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtWidgets/qapplication.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qeventloop.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qcoreapplication_platform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qinputmethod.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtGui/qguiapplication_platform.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/QFile \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfile.h \
+ /home/ad/Qt/6.5.3/gcc_64/include/QtCore/qfiledevice.h \
+ /usr/include/c++/13/filesystem /usr/include/c++/13/bits/fs_fwd.h \
+ /usr/include/c++/13/bits/fs_path.h /usr/include/c++/13/locale \
+ /usr/include/c++/13/bits/locale_facets.h /usr/include/c++/13/cwctype \
+ /usr/include/wctype.h /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h \
+ /usr/include/c++/13/bits/locale_facets.tcc \
+ /usr/include/c++/13/bits/locale_facets_nonio.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h \
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h \
+ /usr/include/libintl.h /usr/include/c++/13/bits/codecvt.h \
+ /usr/include/c++/13/bits/locale_facets_nonio.tcc \
+ /usr/include/c++/13/bits/locale_conv.h /usr/include/c++/13/iomanip \
+ /usr/include/c++/13/bits/quoted_string.h /usr/include/c++/13/sstream \
+ /usr/include/c++/13/istream /usr/include/c++/13/ios \
+ /usr/include/c++/13/bits/basic_ios.h \
+ /usr/include/c++/13/bits/basic_ios.tcc /usr/include/c++/13/ostream \
+ /usr/include/c++/13/bits/ostream.tcc \
+ /usr/include/c++/13/bits/istream.tcc \
+ /usr/include/c++/13/bits/sstream.tcc /usr/include/c++/13/codecvt \
+ /usr/include/c++/13/bits/fs_dir.h /usr/include/c++/13/bits/fs_ops.h

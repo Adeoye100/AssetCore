@@ -81,6 +81,12 @@ void MainWindow::setupConnections()
     });
     connect(m_dashboardPage, &DashboardPage::kpiClicked, this, &MainWindow::onKpiClicked);
     connect(m_topBar, &TopBar::profileClicked, this, &MainWindow::onProfileClicked);
+    connect(m_topBar, &TopBar::themeToggled, this, [this](const QString& theme) {
+        if (m_settingsPage) {
+            // Force SettingsPage to refresh its theme tiles if it's currently loaded
+            m_settingsPage->applyTheme(theme);
+        }
+    });
 }
 
 void MainWindow::onPageChanged(int index)
